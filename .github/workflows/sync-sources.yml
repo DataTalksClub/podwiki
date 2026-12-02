@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: [self-hosted, contabo]
+    runs-on: ${{ fromJSON(vars.CI_RUNNER_MODE == 'contabo' && '["self-hosted","contabo"]' || '["ubuntu-24.04"]') }}
     steps:
       - name: Checkout podwiki
         uses: actions/checkout@v6
