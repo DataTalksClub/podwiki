@@ -6,7 +6,7 @@ Use it before opening full podcast source files.
 ## Counts
 
 - Episodes: 215
-- People: 460
+- People: 459
 - Topic candidates: 1094
 
 ## Episode Summaries
@@ -5909,7 +5909,6 @@ Use it before opening full podcast source files.
 - [Simon Thompson](https://datatalks.club/people/simonthompson.html): No podcast appearances found.
 - [Sivan Biham](https://datatalks.club/people/sivanbiham.html): No podcast appearances found.
 - [Slawomir Tulski](https://datatalks.club/people/slawomirtulski.html): [https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html](https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html)
-- [Sofiia Hordiienko](https://datatalks.club/people/sofiiahordiienko.html): No podcast appearances found.
 - [Sofya Yulpatova](https://datatalks.club/people/sofyayulpatova.html): [https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html](https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html)
 - [Soledad Galli](https://datatalks.club/people/soledadgalli.html): No podcast appearances found.
 - [Sonal Goyal](https://datatalks.club/people/sonalgoyal.html): [https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html](https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html)
