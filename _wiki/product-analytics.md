@@ -202,6 +202,27 @@ Adoption also depends on organizational behavior. Narrow slices, internal
 advocates, and measurable wins help teams prove impact. Practical proxy metrics
 help when product analytics changes how other teams make decisions.[[cite:last-mile-data-delivery-and-data-product-adoption-modern-data-stack=>Last-Mile Data Delivery]]
 
+## Activation, Retention, and Session Replay
+
+Activation is the product's aha moment, the point where a user is more likely to
+be retained. [[person:ianvanagas=>Ian Vanagas]] describes it that way when he
+recommends narrowing an early product's metrics to signups and
+activation.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@43:43=>The Real Cost of a Useful AI Feature]]
+The definition has to come from retention data, because the right pattern
+differs by product. Vanagas says a product people rarely return to needs a
+different retention measure, and a product with upfront payment may care more
+about cost per customer than about repeat use.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@45:04=>The Real Cost of a Useful AI Feature]]
+
+Session replays check the metrics against behavior. Vanagas describes a replay
+as a view through the user's eyes, showing clicks, scrolling, and points of
+confusion, and says early-stage founders often find it among the most useful
+features.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@46:43=>The Real Cost of a Useful AI Feature]]
+Replays rebuild the page from captured DOM history rather than recording video,
+and privacy masking can be configured.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@47:07=>The Real Cost of a Useful AI Feature]]
+PostHog's Replay Vision goes further: it converts replays to video, and a video
+model scans them with scanners the user defines, looking for frustration or
+bugs.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@47:26=>The Real Cost of a Useful AI Feature]]
+
 ## Boundaries
 
 Product analytics focuses on product behavior. That includes events and

@@ -154,6 +154,44 @@ with [[ai-infrastructure-cost-and-ownership=>AI infrastructure ownership]]. Trac
 product and team spend first. Then separate prompt, retrieval, and evaluation
 costs before optimizing the model layer.
 
+## Spend Guardrails for AI Features
+
+AI features make bills hard to predict, because cost depends on how users and
+their agents call the feature rather than on a fixed plan. [[person:ianvanagas=>Ian Vanagas]]
+describes one AI cost that doubled overnight, from $5K to $10K, and a setup
+wizard with thousands of monthly runs at about $7 each, where the volume adds up
+quickly.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@14:27=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@14:54=>The Real Cost of a Useful AI Feature]]
+
+The first guardrail is observability from the start. Vanagas describes an AI
+observability layer that captures traces, costs, tokens, and latency
+automatically, with alerts on top. He recalls PostHog wishing it had this when it
+built its first AI features, because the logs did not connect to cost
+data.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@21:02=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@22:13=>The Real Cost of a Useful AI Feature]]
+With that data, a team can measure cost per user and cost per session, then
+compare them with conversion rates and tune the spend.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@37:05=>The Real Cost of a Useful AI Feature]]
+
+Limits come next. Vanagas says PostHog sets rate limits and billing limits on
+some AI features, and that a spend limit with the model provider gives a team a
+known ceiling on what the feature can cost.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@16:37=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@37:05=>The Real Cost of a Useful AI Feature]]
+The limit has to cover the whole usage meter. Vanagas notes that PostHog's accidental
+overruns mostly came from captured events rather than AI calls, so an AI cap
+alone would not have stopped them.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@19:08=>The Real Cost of a Useful AI Feature]]
+
+Protecting the endpoints is the third guardrail. Vanagas names abuse as a cost
+risk, because users will try to call an API to get arbitrary answers, and he
+suggests cheaper models wherever they are good enough.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@34:46=>The Real Cost of a Useful AI Feature]]
+PostHog's Slack integration routes each request through a decision model that
+picks the model to use, so simple requests go to a cheaper model.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@35:38=>The Real Cost of a Useful AI Feature]]
+This is the same routing lever described above, applied at the product's front
+door.
+
+Pricing is the part PostHog has not settled. Vanagas says the team is still
+working out AI pricing, uses a 20% markup on AI tokens for now, and finds that
+pricing by output fails when a one-line fix and a large pull request cost the
+same to price.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@27:10=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@28:20=>The Real Cost of a Useful AI Feature]]
+PostHog's plans cap AI spend at $5 and allow no overages, a rule he ties to how
+quickly AI usage can run up a large bill.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@37:55=>The Real Cost of a Useful AI Feature]]
+
 ## Cost Considerations in Product Patterns
 
 In the proprietary-versus-open-source decision, cost sits alongside latency, IP,

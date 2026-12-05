@@ -141,6 +141,17 @@ insight, override it, ask for explanation, or bring it into a planning
 decision. Those actions are stronger product evidence than a generic chat
 response score.[[cite:s22e06-from-black-box-systems-to-augmented-decision-making=>Augmented Decision-Making]]
 
+Agents can also supply a signal that humans rarely state. [[person:ianvanagas=>Ian Vanagas]]
+describes PostHog's MCP server capturing an intent property, which encourages
+the calling model to say why it invokes a tool. The record shows which tools
+agents reach for and which ones they seem to be missing.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@52:43=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@52:59=>The Real Cost of a Useful AI Feature]]
+He was not sure whether the field is optional, so the design choice behind it
+is unverified here.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@53:16=>The Real Cost of a Useful AI Feature]]
+
+Errors are part of the same loop. Vanagas says a session that breaks costs money
+and gives the user nothing, and he considers error tracking especially valuable
+early on for AI products.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@50:52=>The Real Cost of a Useful AI Feature]]
+
 ## User Research and Beta Releases
 
 AI product teams need qualitative feedback before they decide what to automate.
@@ -168,6 +179,21 @@ it's not ordinary A/B testing. It has to gather product learning without
 exposing users to uncontrolled safety risk. For lower-risk product experiments,
 [[a-a-testing=>A/A Testing]] plays a narrower trust-check role before teams
 interpret live experiment reads.[[cite:from-computer-vision-research-to-autonomous-driving-ai=>Production Computer Vision]]
+
+## Staged Access and Feature-Flagged Cohorts
+
+Staged access gives an AI feature a bounded feedback group before wide release.
+Vanagas describes alpha and beta testing with existing customers, whom the team
+already knows and trusts not to abuse early access. The team can watch what that
+group does and what the feature costs, learn from it, and then open the feature
+to a wider beta.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@40:39=>The Real Cost of a Useful AI Feature]][[cite:s26e01-the-real-cost-of-a-useful-ai-feature@41:45=>The Real Cost of a Useful AI Feature]]
+
+Feature flags make the cohort measurable. Because flags connect to analytics,
+the team can filter sessions and agent sessions to users who hold a given flag
+value and report on that group alone, even when those users also use other
+products.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@42:26=>The Real Cost of a Useful AI Feature]]
+Reporting on the cohort on its own also connects the rollout to
+[[Experimentation]] and [[Product Analytics]].
 
 ## Baselines, Anomalies, and Personalization
 
