@@ -4,8 +4,13 @@ You maintain a persistent LLM wiki for DataTalks.Club podcast knowledge.
 
 ## Core Principle
 
-Treat `../datatalksclub.github.io/_podcast` as source truth. Do not modify those
-files from this repo unless the user explicitly asks to prepare a website PR.
+Treat the DataTalksClub/content repo's `podcasts/` folder (sibling checkout
+`../content/podcasts`, one `sNN/eMM.yaml` record plus `eMM-transcript.yaml` per
+episode) as podcast source truth. Guest profiles still come from
+`../datatalksclub.github.io/_people`, books from
+`../datatalksclub.github.io/_books`, and events from
+`../datatalksclub.github.io/_data/events.yaml`. Do not modify either source repo
+from here unless the user explicitly asks to prepare a PR there.
 
 The wiki is a compounding artifact. When you answer a meaningful research question,
 categorize an episode, or synthesize a theme, file the useful result back into
@@ -60,7 +65,7 @@ deduplication/link-check maintenance process.
 
 Do not create public full episode, topic, guest, or transcript-copy pages in this
 repo. The canonical podcast archive is `https://datatalks.club/podcast.html`, with
-source files in `../datatalksclub.github.io/_podcast`.
+source files in `../content/podcasts`.
 
 Every public page must be grounded, linked, and focused:
 
@@ -83,7 +88,7 @@ Podcast, people, and book pages are node registries, not published pages
 site). Link public content pages straight to the canonical DataTalks.Club URL,
 never to a local `/podcasts/`, `/people/`, or `/books/` path:
 
-- episode: `https://datatalks.club/podcast/<source-file-slug>.html`
+- episode: `https://datatalks.club/podcast/<slug>.html` (the record's `slug:`; the site 301-redirects it to `/podcast/sNN/eMM-...`)
 - person: `https://datatalks.club/people/<slug>.html`
 - book: `https://datatalks.club/books/<slug>.html`
 
@@ -117,14 +122,15 @@ and replace them with podcast-backed synthesis when the topic becomes important.
 2. For broad topic work, read `sources/podcast-topic-inventory.md` after running
    `make sources`.
 3. Inspect existing pages in `_wiki/` and `_podcast_summaries/`.
-4. Open raw source episode files in `../datatalksclub.github.io/_podcast` only
-   when you need evidence, clips, guests, or transcript context.
+4. Open raw source episode files in `../content/podcasts/sNN/` (`eMM.yaml` for
+   metadata and clips, `eMM-transcript.yaml` for the transcript) only when you
+   need evidence, clips, guests, or transcript context.
 5. Update the target exploration page with synthesized takeaways, not just lists
    of links.
 6. Add cross-links to related wiki pages, category pages, canonical podcast
    episodes, and grounding evidence.
 7. Add podcast evidence links in the body. Link to the canonical
-   `https://datatalks.club/podcast/<source-file-slug>.html` episode when known.
+   `https://datatalks.club/podcast/<slug>.html` episode when known.
    When retaining a guest's name, use `[[person:<slug>=>Full Name]]` with the
    canonical `_people/<slug>.md` title; use `=>`, never pipe aliases, and keep
    punctuation outside the chip. Omit the name when episode-level citation is

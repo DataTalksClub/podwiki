@@ -1,13 +1,21 @@
 # Episode Integration Process
 
 This process turns one canonical podcast episode into grounded improvements to
-the public wiki. It uses only Podwiki, its sibling podcast source directory, and
+the public wiki. It uses only Podwiki, its sibling podcast source checkout, and
 the search index already shipped by this repository.
 
-Only public source episodes are eligible. Files in the sibling `_podcast/`
-collection whose names begin with `_` are drafts/private records and must be
-ignored; never create summaries, person appearances, citations, graph nodes,
-or search entries for them.
+Episodes are published in the DataTalksClub/content repo, checked out next to
+this one as `../content`. Each episode is `podcasts/sNN/eMM.yaml` (slug, title,
+guests, links, topics, clips, description) with the transcript in
+`podcasts/sNN/eMM-transcript.yaml`. Pull that checkout before syncing
+(`git -C ../content pull`), or point the scripts at another checkout with
+`PODWIKI_PODCAST_SOURCE=/path/to/content/podcasts`. The retired
+`../datatalksclub.github.io/_podcast` collection is no longer read; guest
+profiles still come from `../datatalksclub.github.io/_people`.
+
+The episode slug is the record's `slug:` field, and it stays the citation key:
+`[[cite:<slug>=>...]]` and `https://datatalks.club/podcast/<slug>.html` both
+keep resolving (the site redirects that legacy URL to `/podcast/sNN/eMM-...`).
 
 The process has three durable outcomes:
 
@@ -57,7 +65,10 @@ Create a temporary worksheet:
 
 ```bash
 make episode-plan EPISODE=s24e04-from-genai-pilots-to-production
+make episode-plan EPISODE=s26e01
 ```
+
+`EPISODE` accepts the full slug, an `sNNeMM` id, or a unique slug substring.
 
 The worksheet contains the source location, canonical URL, chapter navigation,
 and search-ranked matches from existing wiki pages, wiki sections, and related
@@ -76,7 +87,7 @@ matching pages and confirm that their scope actually fits the evidence.
 
 ## 3. Decompose the transcript
 
-Read the relevant transcript ranges in the canonical source file. Convert only
+Read the relevant transcript ranges in the episode's `eMM-transcript.yaml`. Convert only
 useful material into atomic evidence blocks in the worksheet. Each block must
 contain one statement and preserve:
 
