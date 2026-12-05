@@ -14,7 +14,7 @@
     "events": 221,
     "topics": 61,
     "nodes": 1748,
-    "links": 27802
+    "links": 27808
   },
   "nodes": [
     {
@@ -119724,6 +119724,12 @@
     },
     {
       "source": "wiki:ai-product-feedback-loops",
+      "target": "person:ianvanagas",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-product-feedback-loops",
       "target": "podcast:ai-ml-product-design-and-experimentation",
       "kind": "wiki-chip",
       "weight": 1
@@ -119761,6 +119767,12 @@
     {
       "source": "wiki:ai-product-feedback-loops",
       "target": "podcast:s24e03-from-notebook-to-production-building-end-to-end-ai-systems",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-product-feedback-loops",
+      "target": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -156000,6 +156012,12 @@
     },
     {
       "source": "wiki:llm-cost-optimization",
+      "target": "person:ianvanagas",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:llm-cost-optimization",
       "target": "person:migueloteropedrido",
       "kind": "wiki-chip",
       "weight": 1
@@ -156067,6 +156085,12 @@
     {
       "source": "wiki:llm-cost-optimization",
       "target": "podcast:s25e08-navigating-the-maze-of-production-machine-learning",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:llm-cost-optimization",
+      "target": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -173682,6 +173706,12 @@
     },
     {
       "source": "wiki:product-analytics",
+      "target": "person:ianvanagas",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:product-analytics",
       "target": "podcast:ab-testing-and-product-experimentation",
       "kind": "wiki-chip",
       "weight": 1
@@ -173731,6 +173761,12 @@
     {
       "source": "wiki:product-analytics",
       "target": "podcast:product-designer-to-data-product-manager",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:product-analytics",
+      "target": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
       "kind": "wiki-chip",
       "weight": 1
     },
