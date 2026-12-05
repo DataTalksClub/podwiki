@@ -12,6 +12,9 @@
     {% elsif page.collection == "course_wiki" %}
       {% comment %} Course-wiki notes have no page on datatalks.club: the apex /podwiki/course-wiki/<slug>/ redirects here, so the archive is the canonical home and must not point back at the redirect. {% endcomment %}
       {% assign canonical_url = "https://datatalksclub.github.io" | append: site.baseurl | append: page.url %}
+    {% elsif page.path contains "skills/" %}
+      {% comment %} The agent skill page is archive-only too: the apex /podwiki/skills/... redirects here. {% endcomment %}
+      {% assign canonical_url = "https://datatalksclub.github.io" | append: site.baseurl | append: page.url %}
     {% elsif page.source_url and page.collection == "podcast_summaries" %}
       {% assign canonical_url = page.source_url %}
     {% elsif page.source_url and page.collection == "people" %}

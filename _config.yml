@@ -73,6 +73,12 @@ collections:
     permalink: /course-wiki/:title/
 
 defaults:
+  # The agent skill page keeps its own front matter untouched; the layout only
+  # gives it a head so the archive can state its self-canonical.
+  - scope:
+      path: "skills"
+    values:
+      layout: "default"
   - scope:
       path: ""
       type: "podcast_summaries"
