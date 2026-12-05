@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building a Sustainable Data Community: 3 Years of DataTalks.Club Growth and Evolution"
-source_episode: "datatalksclub.github.io/_podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.md"
+source_episode: "content/podcasts/s16/e01.yaml"
 source_url: "https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html"
 season: 16
 episode: 1
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/datatalks-club-anniversary-int
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.md`
+- `content/podcasts/s16/e01.yaml`

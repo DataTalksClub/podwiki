@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Find a Mentor and Become One: Mentoring Strategies for Tech Careers"
-source_episode: "datatalksclub.github.io/_podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.md.md"
+source_episode: "content/podcasts/s01/e05.yaml"
 source_url: "https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html"
 season: 1
 episode: 5
@@ -63,4 +63,4 @@ youtube_url: "https://www.youtube.com/watch?v=LQvwTNQbPg4"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.md.md`
+- `content/podcasts/s01/e05.yaml`

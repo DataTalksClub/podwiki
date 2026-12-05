@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Land Junior Data Jobs: CVs, Interviews, Transferable Skills & Overcome Imposter Syndrome"
-source_episode: "datatalksclub.github.io/_podcast/get-junior-data-job-and-transferable-skills.md"
+source_episode: "content/podcasts/s07/e04.yaml"
 source_url: "https://datatalks.club/podcast/get-junior-data-job-and-transferable-skills.html"
 season: 7
 episode: 4
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/career-coaching-lindsay-mcquad
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/get-junior-data-job-and-transferable-skills.md`
+- `content/podcasts/s07/e04.yaml`

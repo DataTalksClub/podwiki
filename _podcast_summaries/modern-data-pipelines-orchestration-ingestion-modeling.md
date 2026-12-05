@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Modern Data Pipeline Architecture: Ingestion, Orchestration, Transformation & MLOps Systems"
-source_episode: "datatalksclub.github.io/_podcast/modern-data-pipelines-orchestration-ingestion-modeling.md"
+source_episode: "content/podcasts/s14/e07.yaml"
 source_url: "https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html"
 season: 14
 episode: 7
@@ -42,13 +42,13 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-mlops-to-dataops-santona-
 ## Chapter Headers
 
 - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=0)
-- 1:30 - [Career journey: CERN researcher → NLP, ML engineering, Python, Astronomer,](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=90)
+- 1:30 - [Career journey: CERN researcher → NLP, ML engineering, Python, Astronomer, Upsolver](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=90)
 - 7:08 - [Transition to workflow authoring and orchestration (Airflow, Astronomer)](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=428)
 - 10:48 - [Upsolver vs DBT: pipeline authoring, execution engine, and ingestion focus](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=648)
 - 13:25 - [Comparing ML pipelines and analytics data pipelines](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=805)
 - 18:44 - [MLOps vs DataOps: operationalizing models vs business data](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1124)
 - 24:57 - [Analytics engineering and DBT's role in the modern data workflow](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1497)
-- 26:43 - [Tooling landscape: orchestrators, Spark, Kafka/Kinesis, feature stores, vector](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1603)
+- 26:43 - [Tooling landscape: orchestrators, Spark, Kafka/Kinesis, feature stores, vector DBs](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1603)
 - 29:16 - [Modern data stack choices: Upsolver, Snowflake, Databricks, build vs buy](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1756)
 - 32:57 - [Data staging and lakehouse patterns; managed ingestion hiding the stage](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1977)
 - 37:10 - [Ingestion pre-processing: deduplication, ordering guarantees, PII masking](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=2230)
@@ -59,8 +59,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-mlops-to-dataops-santona-
 - 52:54 - [Persona-driven pipeline design and real use-case examples](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=3174)
 - 55:56 - [Career advice: value of being a generalist and closing skill gaps](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=3356)
 - 56:49 - [Learning strategy: vetting sources, networking, and engineering blogs](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=3409)
-- 59:16 - [Recommended resources: Fundamentals of Data Engineering, Airflow guides,](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=3556)
+- 59:16 - [Recommended resources: Fundamentals of Data Engineering, Airflow guides, whitepapers](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=3556)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/modern-data-pipelines-orchestration-ingestion-modeling.md`
+- `content/podcasts/s14/e07.yaml`

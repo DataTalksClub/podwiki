@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Break into Data Analytics: Networking, Portfolio, SQL & Interview Prep"
-source_episode: "datatalksclub.github.io/_podcast/from-math-graduate-to-data-analytics.md"
+source_episode: "content/podcasts/s07/e09.yaml"
 source_url: "https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html"
 season: 7
 episode: 9
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-math-teacher-to-analytics
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-math-graduate-to-data-analytics.md`
+- `content/podcasts/s07/e09.yaml`

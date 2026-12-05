@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build a Personal Brand: Publish on LinkedIn/Medium, Grow Audience, Monetize with Online Courses"
-source_episode: "datatalksclub.github.io/_podcast/personal-brand-for-data-professionals.md"
+source_episode: "content/podcasts/s02/e08.yaml"
 source_url: "https://datatalks.club/podcast/personal-brand-for-data-professionals.html"
 season: 2
 episode: 8
@@ -62,4 +62,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/personal-branding-admond-lee-k
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/personal-brand-for-data-professionals.md`
+- `content/podcasts/s02/e08.yaml`

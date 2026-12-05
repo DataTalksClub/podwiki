@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Grow Your ML Engineering Career: Platform Work, LLM Workflows & Debugging Skills"
-source_episode: "datatalksclub.github.io/_podcast/how-to-grow-your-ml-engineering-career.md"
+source_episode: "content/podcasts/s12/e07.yaml"
 source_url: "https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html"
 season: 12
 episode: 7
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/navigating-career-changes-in-m
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/how-to-grow-your-ml-engineering-career.md`
+- `content/podcasts/s12/e07.yaml`

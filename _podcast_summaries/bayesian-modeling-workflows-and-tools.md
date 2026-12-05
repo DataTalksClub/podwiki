@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Bayesian Modeling: PyMC, Stan and Probabilistic Programming Workflows"
-source_episode: "datatalksclub.github.io/_podcast/bayesian-modeling-workflows-and-tools.md"
+source_episode: "content/podcasts/s17/e04.yaml"
 source_url: "https://datatalks.club/podcast/bayesian-modeling-workflows-and-tools.html"
 season: 17
 episode: 4
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/bayesian-modeling-and-probabil
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/bayesian-modeling-workflows-and-tools.md`
+- `content/podcasts/s17/e04.yaml`

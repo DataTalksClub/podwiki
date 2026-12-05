@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Inside Scaling DataTalks.Club: How We Built Free Data Engineering, MLOps & LLM Courses"
-source_episode: "datatalksclub.github.io/_podcast/datatalksclub-scaling-and-free-courses.md"
+source_episode: "content/podcasts/s19/e03.yaml"
 source_url: "https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html"
 season: 19
 episode: 3
@@ -50,14 +50,14 @@ apple_url: "https://podcasts.apple.com/us/podcast/datatalks-club-4th-anniversary
 - 2:29 - [Origin Story: Founding DataTalks.Club during COVID](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=149)
 - 3:52 - [Career Shift: Transition to running DataTalks.Club full-time](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=232)
 - 4:06 - [Financial Decision: Leaving corporate work and early sustainability](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=246)
-- 5:07 - [Course Portfolio: Machine Learning, Data Engineering, MLOps, LLMs, Stock](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=307)
+- 5:07 - [Course Portfolio: Machine Learning, Data Engineering, MLOps, LLMs, Stock Analytics](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=307)
 - 8:13 - [Organic Growth: Word-of-mouth success of Data Engineering Zoomcamp](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=493)
 - 9:22 - [Community Safety: Upwork scam awareness and moderation tips](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=562)
 - 12:04 - [Mission: Free-to-learn education inspired by Open Data Science](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=724)
 - 16:27 - [Community Impact: Student success stories and donations](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=987)
 - 17:56 - [Sponsorship Dynamics: Revenue volatility and runway management](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1076)
 - 20:14 - [Taxes & Cashflow: Prepaid tax system in Germany](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1214)
-- 24:03 - [Staying Technical: Pet projects, LLM experiments, and automated storytelling](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1443)
+- 24:03 - [Staying Technical: Pet projects, LLM experiments, and automated storytelling pipeline](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1443)
 - 26:43 - [Product Work: Building the course platform in Django to scale courses](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1603)
 - 29:14 - [LLMs & RAG: From skepticism to launching an LLM course](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1754)
 - 31:50 - [Life Update: Reflections on full-time community work and no regrets](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1910)
@@ -65,7 +65,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/datatalks-club-4th-anniversary
 - 36:37 - [Community Longevity: Active engagement, investment, and self-organization](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2197)
 - 39:14 - [AI and Roles: Impact of AutoML/LLMs on data analysts and data scientists](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2354)
 - 42:24 - [AI in Healthcare: Human touch versus automated assistance](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2544)
-- 45:44 - [Scaling Challenges: Time investment, loneliness, and rejecting acquisition](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2744)
+- 45:44 - [Scaling Challenges: Time investment, loneliness, and rejecting acquisition offers](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2744)
 - 48:02 - [Networking Benefits: Masterminds, meetups, and personal connections](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2882)
 - 49:49 - [Growth Objectives: More sponsors, new courses, and instructor autonomy](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=2989)
 - 51:38 - [How to Help: Be a guest, mentor in Slack, and join Project of the Week](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=3098)
@@ -78,4 +78,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/datatalks-club-4th-anniversary
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/datatalksclub-scaling-and-free-courses.md`
+- `content/podcasts/s19/e03.yaml`

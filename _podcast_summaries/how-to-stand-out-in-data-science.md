@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Career Playbook: Build Unique IoT Portfolios, Explainable AI, OSINT & LinkedIn Growth"
-source_episode: "datatalksclub.github.io/_podcast/how-to-stand-out-in-data-science.md"
+source_episode: "content/podcasts/s08/e02.yaml"
 source_url: "https://datatalks.club/podcast/how-to-stand-out-in-data-science.html"
 season: 8
 episode: 2
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/hacking-your-data-career-marij
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/how-to-stand-out-in-data-science.md`
+- `content/podcasts/s08/e02.yaml`

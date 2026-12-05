@@ -1,22 +1,24 @@
 # Sources
 
-Raw podcast sources live in the neighboring website repository:
+Raw podcast sources live in the neighboring DataTalksClub/content checkout:
 
 ```text
-../datatalksclub.github.io/_podcast
+../content/podcasts/sNN/eMM.yaml             # episode record
+../content/podcasts/sNN/eMM-transcript.yaml  # transcript
 ```
 
-Each source file is a Markdown episode page with YAML-like frontmatter containing:
+Each episode record is YAML containing:
 
-- title, season, episode, date, duration, links, and image
-- guest IDs
-- existing broad topics
+- slug (the Podwiki key and citation slug), title, short, season, episode
+- guest IDs, links (YouTube, Spotify, Apple), and image
+- description, intro, summary, notes, and existing broad topics
 - quotable clips with start and end offsets
-- transcript lines with speaker and timestamp
+- `transcript:` naming the sibling transcript file, whose `segments:` hold
+  section headers and lines with speaker and timestamp
 
-Only public episode files are ingested. Source filenames beginning with `_`
-are drafts/private records and are intentionally excluded from summaries,
-people appearances, graph nodes, and search indexes.
+Guest profiles are still read from `../datatalksclub.github.io/_people`, books
+from `../datatalksclub.github.io/_books`. Set `PODWIKI_PODCAST_SOURCE` to read
+podcasts from another checkout.
 
 This directory intentionally does not copy those files. The source scripts read
 them in place and generate local podcast summaries, people records, book

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Software Engineering to Machine Learning: 7 Lessons, Tools, MLOps & Project Roadmap"
-source_episode: "datatalksclub.github.io/_podcast/from-software-engineer-to-machine-learning.md"
+source_episode: "content/podcasts/s04/e01.yaml"
 source_url: "https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html"
 season: 4
 episode: 1
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-software-engineering-to-m
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-software-engineer-to-machine-learning.md`
+- `content/podcasts/s04/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Agentic AI Systems: Pragmatic Agent Engineering, Tooling, Retrieval & Evaluation"
-source_episode: "datatalksclub.github.io/_podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.md"
+source_episode: "content/podcasts/s22/e01.yaml"
 source_url: "https://datatalks.club/podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.html"
 season: 22
 episode: 1
@@ -76,4 +76,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-reliable-ai-products-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.md`
+- `content/podcasts/s22/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Hiring Data Engineers in Europe: Nicolas Rassam on Interviews, Skills & Career Switches"
-source_episode: "datatalksclub.github.io/_podcast/hiring-for-data-engineering-jobs-in-europe.md"
+source_episode: "content/podcasts/s08/e06.yaml"
 source_url: "https://datatalks.club/podcast/hiring-for-data-engineering-jobs-in-europe.html"
 season: 8
 episode: 6
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/recruiting-data-engineers-nico
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/hiring-for-data-engineering-jobs-in-europe.md`
+- `content/podcasts/s08/e06.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Transition from QA to Machine Learning & Data Engineering: Projects, Cloud & Interview Prep"
-source_episode: "datatalksclub.github.io/_podcast/how-to-transition-into-ml-and-data-engineering-from-qa.md"
+source_episode: "content/podcasts/s11/e01.yaml"
 source_url: "https://datatalks.club/podcast/how-to-transition-into-ml-and-data-engineering-from-qa.html"
 season: 11
 episode: 1
@@ -47,13 +47,13 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-testing-phones-to-managin
 - 1:15 - [Early Life & Informatics Engineering; phone industry beginnings](https://www.youtube.com/watch?v=-xumbiXOlA8&t=75)
 - 3:41 - [Phone prototyping and field testing: QA checklists, CTS & RF testing](https://www.youtube.com/watch?v=-xumbiXOlA8&t=221)
 - 8:35 - [Career pivot: quitting QA, gap year, and discovering machine learning](https://www.youtube.com/watch?v=-xumbiXOlA8&t=515)
-- 13:32 - [Structured learning path: postgraduate course, Neuromatch Academy, ML & Data](https://www.youtube.com/watch?v=-xumbiXOlA8&t=812)
+- 13:32 - [Structured learning path: postgraduate course, Neuromatch Academy, ML & Data Engineering Zoomcamps](https://www.youtube.com/watch?v=-xumbiXOlA8&t=812)
 - 17:57 - [Job search strategy: improving soft skills, hiring a coach, and CV redesign](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1077)
 - 22:38 - [Interview soft skills: role-play, confidence building, and behavioral prep](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1358)
 - 24:57 - [Zoomcamp projects: speed-dating EDA and vegetable image-classification](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1497)
 - 27:16 - [Project deployment experience: Google Cloud, AWS exercises, and cloud credits](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1636)
 - 28:52 - [Presenting projects objectively: avoid underselling and focus on facts](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1732)
-- 31:38 - [Interview formats encountered: take-home tasks, time-series exercise, and](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1898)
+- 31:38 - [Interview formats encountered: take-home tasks, time-series exercise, and NLP-focused hiring](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1898)
 - 34:01 - [Cloud familiarity in interviews: Google Cloud, Azure, AWS-what mattered](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2041)
 - 35:02 - [Creating technical notes: long-form Markdown, GitHub gists, and screenshots](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2102)
 - 37:18 - [Note-taking workflow: video pause-write method, indexes, and VS Code](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2238)
@@ -61,10 +61,10 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-testing-phones-to-managin
 - 47:39 - [Skill distinction: math-heavy research ML vs. tooling-focused data engineering](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2859)
 - 49:32 - [Technical interview prep: tailor study to role, projects, and hands-on exercises](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2972)
 - 51:53 - [Typical workday as an ML project manager: planning, Teams, and task coordination](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3113)
-- 54:12 - [Production tech stack: Azure, Databricks, AutoKeras, Azure Data Factory,](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3252)
-- 56:11 - [Transition advice: programming background, math, and transferable skills](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3371)
+- 54:12 - [Production tech stack: Azure, Databricks, AutoKeras, Azure Data Factory, and SQL](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3252)
+- 56:11 - [Transition advice: programming background, math, and transferable skills for ML careers](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3371)
 - 1:00:26 - [CV and portfolio tips: visual résumé, GitHub visibility, and sample CV link](https://www.youtube.com/watch?v=-xumbiXOlA8&t=3626)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/how-to-transition-into-ml-and-data-engineering-from-qa.md`
+- `content/podcasts/s11/e01.yaml`

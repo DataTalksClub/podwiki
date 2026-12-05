@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Fairness in AI/ML Engineering: Interpretability, Metrics and Sociotechnical Design"
-source_episode: "datatalksclub.github.io/_podcast/fairness-in-ai-ml-engineering.md"
+source_episode: "content/podcasts/s19/e09.yaml"
 source_url: "https://datatalks.club/podcast/fairness-in-ai-ml-engineering.html"
 season: 19
 episode: 9
@@ -45,7 +45,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/linguistics-and-fairness-tamar
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction & Episode Overview](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=0)
-- 2:31 - [Guest Introduction: Tamara's Open-Source Roles (Fairlearn, scikit-learn,](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=151)
+- 2:31 - [Guest Introduction: Tamara's Open-Source Roles (Fairlearn, scikit-learn, Skope-Rules)](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=151)
 - 3:18 - [Career Overview: Software Engineering to Computational Linguistics](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=198)
 - 4:37 - [Music Tech Experience: Ableton and Push 2 Instrument Design](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=277)
 - 6:41 - [Device Architecture: Laptop Computation vs Standalone Hardware](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=401)
@@ -80,4 +80,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/linguistics-and-fairness-tamar
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/fairness-in-ai-ml-engineering.md`
+- `content/podcasts/s19/e09.yaml`

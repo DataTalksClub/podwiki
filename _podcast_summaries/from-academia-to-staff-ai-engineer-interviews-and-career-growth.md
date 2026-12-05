@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Transitioning from Academia to Industry as a Staff AI Engineer: Interview Prep, MLOps & Onboarding"
-source_episode: "datatalksclub.github.io/_podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.md"
+source_episode: "content/podcasts/s12/e09.yaml"
 source_url: "https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html"
 season: 12
 episode: 9
@@ -49,7 +49,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/staff-ai-engineer-tatiana-gabr
 - 3:24 - [Onboarding shock at LinkedIn and industry mindset shift](https://www.youtube.com/watch?v=_xr1_xb736E&t=204)
 - 5:43 - [Ramping up technical stack as a tech lead (Scala, Spark, Kubernetes)](https://www.youtube.com/watch?v=_xr1_xb736E&t=343)
 - 7:30 - [Staff AI Engineer role: opinion, strategy, and cross-functional influence](https://www.youtube.com/watch?v=_xr1_xb736E&t=450)
-- 11:04 - [Staff engineer archetypes: deep specialist, cross-team advisor, hands-on](https://www.youtube.com/watch?v=_xr1_xb736E&t=664)
+- 11:04 - [Staff engineer archetypes: deep specialist, cross-team advisor, hands-on mentor](https://www.youtube.com/watch?v=_xr1_xb736E&t=664)
 - 14:41 - [Transferring academic skills to industry leadership and roadmapping](https://www.youtube.com/watch?v=_xr1_xb736E&t=881)
 - 16:47 - [Onboarding priorities: common mistakes and faster learning](https://www.youtube.com/watch?v=_xr1_xb736E&t=1007)
 - 17:45 - [Mentorship importance for onboarding and career growth](https://www.youtube.com/watch?v=_xr1_xb736E&t=1065)
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/staff-ai-engineer-tatiana-gabr
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.md`
+- `content/podcasts/s12/e09.yaml`

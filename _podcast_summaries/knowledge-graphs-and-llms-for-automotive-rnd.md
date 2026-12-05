@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Using Knowledge Graphs & LLMs for Automotive R&D: RAG, Graph ML & Crash Simulation"
-source_episode: "datatalksclub.github.io/_podcast/knowledge-graphs-and-llms-for-automotive-rnd.md"
+source_episode: "content/podcasts/s18/e02.yaml"
 source_url: "https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html"
 season: 18
 episode: 2
@@ -54,17 +54,17 @@ apple_url: "https://podcasts.apple.com/us/podcast/knowledge-graphs-and-llms-acro
 - 20:32 - [Graph vs Tabular Representations: visualization, clustering, load-path detection](https://www.youtube.com/watch?v=YncdlUscUOo&t=1232)
 - 26:15 - [From Knowledge Graphs to Computational Graphs (NetworkX & graph analytics)](https://www.youtube.com/watch?v=YncdlUscUOo&t=1575)
 - 28:00 - [Graph Data Science & Graph ML: similarity measures and SimRank](https://www.youtube.com/watch?v=YncdlUscUOo&t=1680)
-- 33:43 - [Combining Knowledge Graphs & LLMs: grounding and retrieval-augmented generation](https://www.youtube.com/watch?v=YncdlUscUOo&t=2023)
+- 33:43 - [Combining Knowledge Graphs & LLMs: grounding and retrieval-augmented generation (RAG)](https://www.youtube.com/watch?v=YncdlUscUOo&t=2023)
 - 38:10 - [Text Chunking, Embeddings & Vector Databases vs Knowledge Graph Semantics](https://www.youtube.com/watch?v=YncdlUscUOo&t=2290)
 - 39:56 - [Prompt Templates & KG-driven Retrieval (Cypher-based examples)](https://www.youtube.com/watch?v=YncdlUscUOo&t=2396)
 - 40:23 - [RAG vs Transfer Learning: embeddings, fine-tuning, and distinctions](https://www.youtube.com/watch?v=YncdlUscUOo&t=2423)
 - 42:42 - [Trust, Hallucination & Verification Limits of LLM-extracted Knowledge](https://www.youtube.com/watch?v=YncdlUscUOo&t=2562)
-- 44:13 - [ADPT-LRN-PHYS Project Overview: LLM + KG for adaptive learning and paper](https://www.youtube.com/watch?v=YncdlUscUOo&t=2653)
-- 47:10 - [Paper Parsing & KG Visualization: sections, keywords, PageRank and reference](https://www.youtube.com/watch?v=YncdlUscUOo&t=2830)
+- 44:13 - [ADPT-LRN-PHYS Project Overview: LLM + KG for adaptive learning and paper reading](https://www.youtube.com/watch?v=YncdlUscUOo&t=2653)
+- 47:10 - [Paper Parsing & KG Visualization: sections, keywords, PageRank and reference mapping](https://www.youtube.com/watch?v=YncdlUscUOo&t=2830)
 - 54:18 - [Project Challenges: automating graph generation and scoping the demo](https://www.youtube.com/watch?v=YncdlUscUOo&t=3258)
-- 55:36 - [Deployment & Frontend Issues: Streamlit limits and state management for graph](https://www.youtube.com/watch?v=YncdlUscUOo&t=3336)
-- 57:46 - [Learning Resources: graph ML courses, Jure Leskovec, Graph Conference and](https://www.youtube.com/watch?v=YncdlUscUOo&t=3466)
+- 55:36 - [Deployment & Frontend Issues: Streamlit limits and state management for graph UIs](https://www.youtube.com/watch?v=YncdlUscUOo&t=3336)
+- 57:46 - [Learning Resources: graph ML courses, Jure Leskovec, Graph Conference and KG+LLM courses](https://www.youtube.com/watch?v=YncdlUscUOo&t=3466)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/knowledge-graphs-and-llms-for-automotive-rnd.md`
+- `content/podcasts/s18/e02.yaml`

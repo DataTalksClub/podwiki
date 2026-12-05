@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical Data Journalism: Sourcing, Storytelling, Visualization & Tools (Python, Tableau)"
-source_episode: "datatalksclub.github.io/_podcast/data-journalism-python-visualization-storytelling.md"
+source_episode: "content/podcasts/s11/e08.yaml"
 source_url: "https://datatalks.club/podcast/data-journalism-python-visualization-storytelling.html"
 season: 11
 episode: 8
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/technical-writing-and-data-jou
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-journalism-python-visualization-storytelling.md`
+- `content/podcasts/s11/e08.yaml`

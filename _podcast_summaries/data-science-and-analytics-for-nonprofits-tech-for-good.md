@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Analytics for Nonprofits: Build Data Maturity, Teams, Tools & Optimization Strategies"
-source_episode: "datatalksclub.github.io/_podcast/data-science-and-analytics-for-nonprofits-tech-for-good.md"
+source_episode: "content/podcasts/s13/e02.yaml"
 source_url: "https://datatalks.club/podcast/data-science-and-analytics-for-nonprofits-tech-for-good.html"
 season: 13
 episode: 2
@@ -67,8 +67,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/analytics-for-a-better-world-p
 - 52:50 - [Partnerships & Staffing: Ortec, academic partners, and on-demand talent network](https://www.youtube.com/watch?v=b6x5zZ3C6sQ&t=3170)
 - 54:07 - [Organizational Model: Small core team and large extended research network](https://www.youtube.com/watch?v=b6x5zZ3C6sQ&t=3247)
 - 55:38 - [Becoming Data-Driven: Strategy plus investments in people, processes, technology](https://www.youtube.com/watch?v=b6x5zZ3C6sQ&t=3338)
-- 58:22 - [Recommended Reading & Daily Resources: Culture Map, 7 Habits, Towards Data](https://www.youtube.com/watch?v=b6x5zZ3C6sQ&t=3502)
+- 58:22 - [Recommended Reading & Daily Resources: Culture Map, 7 Habits, Towards Data Science](https://www.youtube.com/watch?v=b6x5zZ3C6sQ&t=3502)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-and-analytics-for-nonprofits-tech-for-good.md`
+- `content/podcasts/s13/e02.yaml`

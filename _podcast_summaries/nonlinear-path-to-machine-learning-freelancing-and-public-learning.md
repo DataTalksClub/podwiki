@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Medicine to Machine Learning: Skill Stacking, Public Learning & Freelance-Driven Career Building"
-source_episode: "datatalksclub.github.io/_podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.md"
+source_episode: "content/podcasts/s21/e03.yaml"
 source_url: "https://datatalks.club/podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.html"
 season: 21
 episode: 3
@@ -44,7 +44,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-rebuild-data-trust-mind
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction & Event Announcements](https://www.youtube.com/watch?v=5km62e4nDaw&t=0)
-- 1:34 - [Guest Overview: Transition from Medicine and Criminology to Machine Learning](https://www.youtube.com/watch?v=5km62e4nDaw&t=94)
+- 1:34 - [Guest Overview: Transition from Medicine and Criminology to Machine Learning Career](https://www.youtube.com/watch?v=5km62e4nDaw&t=94)
 - 3:21 - [Career Trajectory: Statistician → Data Analyst → Data Engineer](https://www.youtube.com/watch?v=5km62e4nDaw&t=201)
 - 5:51 - [Skill Progression: SPSS, Excel, R, and Transition to Python](https://www.youtube.com/watch?v=5km62e4nDaw&t=351)
 - 6:05 - [Freelancing Beginnings: First Upwork Gigs and Early Projects](https://www.youtube.com/watch?v=5km62e4nDaw&t=365)
@@ -59,10 +59,10 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-rebuild-data-trust-mind
 - 35:16 - [Handling Critique: Social Media Feedback and Community Engagement](https://www.youtube.com/watch?v=5km62e4nDaw&t=2116)
 - 41:03 - [Portfolio Building: Notes, Notion, and Structured Content Workflow](https://www.youtube.com/watch?v=5km62e4nDaw&t=2463)
 - 47:48 - [Capstone Projects: Healthcare Datasets, Dockerized Models, and AWS Deployment](https://www.youtube.com/watch?v=5km62e4nDaw&t=2868)
-- 50:53 - [Community Contribution: Mentoring with DeepLearning.AI and Stanford Coding](https://www.youtube.com/watch?v=5km62e4nDaw&t=3053)
+- 50:53 - [Community Contribution: Mentoring with DeepLearning.AI and Stanford Coding Place](https://www.youtube.com/watch?v=5km62e4nDaw&t=3053)
 - 57:00 - [Time Management: Productivity Strategies for Medical Students and ML Learners](https://www.youtube.com/watch?v=5km62e4nDaw&t=3420)
 - 1:00:00 - [Final Reflections: Consistency, Career Next Steps, and Motivation](https://www.youtube.com/watch?v=5km62e4nDaw&t=3600)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.md`
+- `content/podcasts/s21/e03.yaml`

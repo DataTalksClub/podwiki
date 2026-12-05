@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "AI Product Design: Algorithm-Ready UX, Rapid Experiments & Data-Driven Roadmaps"
-source_episode: "datatalksclub.github.io/_podcast/ai-ml-product-design-and-experimentation.md"
+source_episode: "content/podcasts/s08/e03.yaml"
 source_url: "https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html"
 season: 8
 episode: 3
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/innovation-and-design-for-mach
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ai-ml-product-design-and-experimentation.md`
+- `content/podcasts/s08/e03.yaml`

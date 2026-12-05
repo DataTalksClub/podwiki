@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "KPI Design & Metrics Strategy: Prioritize Impact, Avoid Vanity Metrics, and Prove ROI"
-source_episode: "datatalksclub.github.io/_podcast/ml-engineering-kpis-and-metrics-strategy.md"
+source_episode: "content/podcasts/s05/e03.yaml"
 source_url: "https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html"
 season: 5
 episode: 3
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/defining-success-metrics-and-k
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ml-engineering-kpis-and-metrics-strategy.md`
+- `content/podcasts/s05/e03.yaml`

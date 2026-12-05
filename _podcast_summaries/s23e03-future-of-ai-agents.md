@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "The Future of AI Agents"
-source_episode: "datatalksclub.github.io/_podcast/s23e03-future-of-ai-agents.md"
+source_episode: "content/podcasts/s23/e03.yaml"
 source_url: "https://datatalks.club/podcast/s23e03-future-of-ai-agents.html"
 season: 23
 episode: 3
@@ -54,4 +54,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-future-of-ai-agents-aditya
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e03-future-of-ai-agents.md`
+- `content/podcasts/s23/e03.yaml`

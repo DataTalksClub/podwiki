@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "MLOps at Scale: CI/CD, Reproducibility, Model Monitoring & Adoption Strategies"
-source_episode: "datatalksclub.github.io/_podcast/mlops-at-scale-reproducibility-adoption.md"
+source_episode: "content/podcasts/s19/e04.yaml"
 source_url: "https://datatalks.club/podcast/mlops-at-scale-reproducibility-adoption.html"
 season: 19
 episode: 4
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mlops-as-a-team-rapha%C3%ABl-h
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mlops-at-scale-reproducibility-adoption.md`
+- `content/podcasts/s19/e04.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Interpretable Machine Learning: SHAP, Conformal Prediction and Model Trust"
-source_episode: "datatalksclub.github.io/_podcast/interpretable-machine-learning.md"
+source_episode: "content/podcasts/s16/e07.yaml"
 source_url: "https://datatalks.club/podcast/interpretable-machine-learning.html"
 season: 16
 episode: 7
@@ -55,7 +55,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/cracking-the-code-machine-lear
 - 13:57 - [Choosing Book Topics: Audience Data and Personal Curiosity](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=837)
 - 15:55 - [Publishing in Public: Chapter-by-Chapter Workflow](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=955)
 - 17:07 - [Self-Publishing vs Publishers: Control, Editors, Royalties](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1027)
-- 18:58 - [Book Overview: Interpretable ML; Modeling Mindsets; Conformal Prediction;](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1138)
+- 18:58 - [Book Overview: Interpretable ML; Modeling Mindsets; Conformal Prediction; SHAP](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1138)
 - 20:27 - [Conformal Prediction: Calibrated Uncertainty and Prediction Sets](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1227)
 - 23:44 - [SHAP Deep Dive: Practical Guide and Python Examples](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1424)
 - 26:17 - [Terminology: Explainable AI vs Interpretable Machine Learning](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1577)
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/cracking-the-code-machine-lear
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/interpretable-machine-learning.md`
+- `content/podcasts/s16/e07.yaml`

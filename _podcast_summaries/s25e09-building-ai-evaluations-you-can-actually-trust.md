@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building AI Evaluations You Can Actually Trust"
-source_episode: "datatalksclub.github.io/_podcast/s25e09-building-ai-evaluations-you-can-actually-trust.md"
+source_episode: "content/podcasts/s25/e09.yaml"
 source_url: "https://datatalks.club/podcast/s25e09-building-ai-evaluations-you-can-actually-trust.html"
 season: 25
 episode: 9
@@ -10,6 +10,7 @@ topics: ["ai engineering", "ai engineer"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=oWVmQDqZ7tw"
 spotify_url: "https://open.spotify.com/episode/7kBm1cbAlWxKeclurWgz7b"
+apple_url: "https://podcasts.apple.com/us/podcast/building-ai-evaluations-you-can-actually-trust-tejas-kumar/id1541710331?i=1000797818987"
 ---
 
 # Episode: Building AI Evaluations You Can Actually Trust
@@ -19,6 +20,7 @@ spotify_url: "https://open.spotify.com/episode/7kBm1cbAlWxKeclurWgz7b"
 - [DataTalks.Club episode](https://datatalks.club/podcast/s25e09-building-ai-evaluations-you-can-actually-trust.html)
 - [Watch on YouTube](https://www.youtube.com/watch?v=oWVmQDqZ7tw)
 - [Listen on Spotify](https://open.spotify.com/episode/7kBm1cbAlWxKeclurWgz7b)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/building-ai-evaluations-you-can-actually-trust-tejas-kumar/id1541710331?i=1000797818987)
 
 ## People
 
@@ -50,4 +52,4 @@ spotify_url: "https://open.spotify.com/episode/7kBm1cbAlWxKeclurWgz7b"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e09-building-ai-evaluations-you-can-actually-trust.md`
+- `content/podcasts/s25/e09.yaml`

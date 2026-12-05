@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Postdoc to Data Science Lead: ML Foundations, Docker Deployment & Hiring Tips"
-source_episode: "datatalksclub.github.io/_podcast/postdoc-to-data-science-lead-career-transition.md"
+source_episode: "content/podcasts/s06/e06.yaml"
 source_url: "https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html"
 season: 6
 episode: 6
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/moving-from-academia-to-indust
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/postdoc-to-data-science-lead-career-transition.md`
+- `content/podcasts/s06/e06.yaml`

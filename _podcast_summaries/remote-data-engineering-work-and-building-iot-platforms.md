@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Remote Data Engineering Life: Building IoT Platforms, Career Transitions & Newsletter-Driven Personal Growth"
-source_episode: "datatalksclub.github.io/_podcast/remote-data-engineering-work-and-building-iot-platforms.md"
+source_episode: "content/podcasts/s15/e05.yaml"
 source_url: "https://datatalks.club/podcast/remote-data-engineering-work-and-building-iot-platforms.html"
 season: 15
 episode: 5
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mastering-data-engineering-as-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/remote-data-engineering-work-and-building-iot-platforms.md`
+- `content/podcasts/s15/e05.yaml`

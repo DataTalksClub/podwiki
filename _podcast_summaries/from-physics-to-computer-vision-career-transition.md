@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Switch to Computer Vision & Deep Learning: Roadmap, Kaggle Projects, Mentors & Interview Prep"
-source_episode: "datatalksclub.github.io/_podcast/from-physics-to-computer-vision-career-transition.md"
+source_episode: "content/podcasts/s03/e06.yaml"
 source_url: "https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html"
 season: 3
 episode: 6
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-physics-to-machine-learni
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-physics-to-computer-vision-career-transition.md`
+- `content/podcasts/s03/e06.yaml`

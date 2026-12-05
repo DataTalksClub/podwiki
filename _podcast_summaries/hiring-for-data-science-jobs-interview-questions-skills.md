@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Hire Data Scientists: Interview Questions, MLOps, AutoML Limits & Inclusive Hiring"
-source_episode: "datatalksclub.github.io/_podcast/hiring-for-data-science-jobs-interview-questions-skills.md.md"
+source_episode: "content/podcasts/s09/e09.yaml"
 source_url: "https://datatalks.club/podcast/hiring-for-data-science-jobs-interview-questions-skills.html"
 season: 9
 episode: 9
@@ -65,4 +65,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/hiring-data-science-talent-olg
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/hiring-for-data-science-jobs-interview-questions-skills.md.md`
+- `content/podcasts/s09/e09.yaml`

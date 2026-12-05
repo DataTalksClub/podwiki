@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build and Scale Data Engineering Systems for Fraud Detection: Feature Pipelines, Real-Time Inference, Graph Databases & Production Debugging"
-source_episode: "datatalksclub.github.io/_podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.md"
+source_episode: "content/podcasts/s15/e09.yaml"
 source_url: "https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html"
 season: 15
 episode: 9
@@ -44,7 +44,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-engineering-for-fraud-pre
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction & Guest Overview (Angela Ramirez)](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=0)
-- 2:41 - [Career Journey: Sephora to Sam''s Club](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=161)
+- 2:41 - [Career Journey: Sephora to Sam's Club](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=161)
 - 3:45 - [Fraud Detection in Retail: Stolen Cards & Return Abuse](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=225)
 - 6:22 - [Data Engineering for Fraud: Pipelines, Features, Dashboards](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=382)
 - 8:24 - [Feature Engineering Workflow: Daily Batches + Real-Time Scoring](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=504)
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-engineering-for-fraud-pre
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.md`
+- `content/podcasts/s15/e09.yaml`

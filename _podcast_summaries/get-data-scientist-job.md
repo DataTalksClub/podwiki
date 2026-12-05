@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Land Data Scientist Roles: Resumes, Portfolios, Interviews & Recruiter Workflow"
-source_episode: "datatalksclub.github.io/_podcast/get-data-scientist-job.md"
+source_episode: "content/podcasts/s01/e04.yaml"
 source_url: "https://datatalks.club/podcast/get-data-scientist-job.html"
 season: 1
 episode: 4
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/standing-out-as-a-data-scienti
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/get-data-scientist-job.md`
+- `content/podcasts/s01/e04.yaml`

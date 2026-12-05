@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Machine Learning & Data Science Interviews: Recruiter-Proven Stages, Prep & Resources"
-source_episode: "datatalksclub.github.io/_podcast/machine-learning-data-science-interview-prep.md"
+source_episode: "content/podcasts/s12/e06.yaml"
 source_url: "https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html"
 season: 12
 episode: 6
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/preparing-for-a-data-science-i
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/machine-learning-data-science-interview-prep.md`
+- `content/podcasts/s12/e06.yaml`

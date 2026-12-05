@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Search Systems: Dense Embeddings, MLOps and Evaluation Metrics"
-source_episode: "datatalksclub.github.io/_podcast/building-production-search-systems.md"
+source_episode: "content/podcasts/s17/e09.yaml"
 source_url: "https://datatalks.club/podcast/building-production-search-systems.html"
 season: 17
 episode: 9
@@ -82,4 +82,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-production-search-sys
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-production-search-systems.md`
+- `content/podcasts/s17/e09.yaml`

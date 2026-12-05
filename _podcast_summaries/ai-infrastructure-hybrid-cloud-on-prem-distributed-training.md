@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Post-ChatGPT AI Infrastructure: Open Source Orchestration, On-Prem Economics & Distributed Training at Scale"
-source_episode: "datatalksclub.github.io/_podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.md"
+source_episode: "content/podcasts/s20/e01.yaml"
 source_url: "https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html"
 season: 20
 episode: 1
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/redefining-ai-infrastructure-o
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.md`
+- `content/podcasts/s20/e01.yaml`

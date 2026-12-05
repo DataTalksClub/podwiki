@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Competitions: Beyond the Kaggle Leaderboard"
-source_episode: "datatalksclub.github.io/_podcast/s24e01-competitions-beyond-kaggle-leaderboard.md"
+source_episode: "content/podcasts/s24/e01.yaml"
 source_url: "https://datatalks.club/podcast/s24e01-competitions-beyond-kaggle-leaderboard.html"
 season: 24
 episode: 1
@@ -58,4 +58,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/competitions-beyond-the-kaggle
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e01-competitions-beyond-kaggle-leaderboard.md`
+- `content/podcasts/s24/e01.yaml`

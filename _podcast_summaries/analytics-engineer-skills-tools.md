@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Analytics Engineering: Skills, Toolstack, Career Roadmap"
-source_episode: "datatalksclub.github.io/_podcast/analytics-engineer-skills-tools.md"
+source_episode: "content/podcasts/s03/e11.yaml"
 source_url: "https://datatalks.club/podcast/analytics-engineer-skills-tools.html"
 season: 3
 episode: 11
@@ -47,22 +47,22 @@ apple_url: "https://podcasts.apple.com/us/podcast/analytics-engineer-new-role-in
 - 10:04 - [Analytics Toolstack: DBT, Snowflake, Adlib ETL, Looker](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=604)
 - 11:48 - [Transition Story: From BI/ERP work to analytics engineering](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=708)
 - 14:34 - [Role Comparison: Analytics Engineer vs Data Analyst vs Data Engineer](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=874)
-- 16:54 - [Role Origins & Purpose: Spotify, reducing analysts'' cleaning workload](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1014)
+- 16:54 - [Role Origins & Purpose: Spotify, reducing analysts' cleaning workload](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1014)
 - 20:52 - [Job Expectations: Example posting traits (pipelines, auditing, dashboards)](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1252)
 - 26:10 - [Core Skills: SQL, dimensional modeling, Snowflake and tooling variance](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1570)
-- 30:06 - [DBT Ecosystem: DBT''s role in the analytics engineer movement](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1806)
+- 30:06 - [DBT Ecosystem: DBT's role in the analytics engineer movement](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1806)
 - 31:09 - [Organizational Variability: Team setups and role definitions across companies](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1869)
 - 33:02 - [Cross-functional Collaboration: Working with analysts, data scientists, backend](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1982)
 - 36:44 - [Managing Bad Data & Schema Changes: DBT cleaning, macros, limitations](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2204)
 - 38:53 - [Data Testing Strategy: DBT tests, upstream checks, warnings vs errors](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2333)
 - 40:42 - [BI Roles vs Analytics Engineering: Overlaps with BI developer and analyst](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2442)
 - 42:05 - [Pathway to Analytics Engineering: Software practices, Kimball, DBT learning](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2525)
-- 43:39 - [Learning Resources: DBT tutorials and ''Analytics readings'' Notion list](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2619)
+- 43:39 - [Learning Resources: DBT tutorials and 'Analytics readings' Notion list](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2619)
 - 44:52 - [Role Fit Signals: Enjoy modeling, quality, and best practices](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2692)
 - 46:28 - [Job Frustrations: Enforcing guidelines, ad-hoc firefights, limited raw control](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2788)
 - 48:36 - [Team Scale & Placement: Platform teams vs embedded analytics engineers](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=2916)
-- 50:46 - [Data Documentation & Profiling: DBT docs strengths and profiling tools (Datafold,](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=3046)
+- 50:46 - [Data Documentation & Profiling: DBT docs strengths and profiling tools (Datafold, Monte Carlo)](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=3046)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/analytics-engineer-skills-tools.md`
+- `content/podcasts/s03/e11.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Software Engineering for ML: Prevent Hidden Technical Debt with MLOps, Documentation & Team Alignment"
-source_episode: "datatalksclub.github.io/_podcast/software-engineering-for-machine-learning.md"
+source_episode: "content/podcasts/s13/e05.yaml"
 source_url: "https://datatalks.club/podcast/software-engineering-for-machine-learning.html"
 season: 13
 episode: 5
@@ -52,18 +52,18 @@ apple_url: "https://podcasts.apple.com/us/podcast/se4ml-software-engineering-for
 - 15:17 - [Artifact Analysis: building an open-source ML product dataset](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=917)
 - 19:05 - [Open-Source ML Products: dataset size (~300 repos) and availability issues](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1145)
 - 21:54 - [Product Criteria: distinguishing ML products from models and APIs](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1314)
-- 24:03 - [Dataset Research Questions: development order, collaboration, testing, ops,](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1443)
+- 24:03 - [Dataset Research Questions: development order, collaboration, testing, ops, responsible AI](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1443)
 - 26:02 - [Analysis Approach: manual review augmented by scripts (commits & code)](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1562)
-- 29:42 - [Failure Modes: discontinuation, unmet requirements, poor data, deployment](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1782)
-- 34:22 - [Process Gap: CRISP-DM, Agile mismatch, and the need for integrated ML+SW](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2062)
-- 36:28 - [Team Structures & Integration Patterns: siloing, APIs, all-in-one teams,](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2188)
-- 39:05 - [Practical Remedies: workshops, shared vocabularies, documentation, engineering](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2345)
+- 29:42 - [Failure Modes: discontinuation, unmet requirements, poor data, deployment gaps](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1782)
+- 34:22 - [Process Gap: CRISP-DM, Agile mismatch, and the need for integrated ML+SW processes](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2062)
+- 36:28 - [Team Structures & Integration Patterns: siloing, APIs, all-in-one teams, ML engineers](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2188)
+- 39:05 - [Practical Remedies: workshops, shared vocabularies, documentation, engineering support (MLOps)](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2345)
 - 42:47 - [Documentation Practices: Model Cards, Datasheets, factsheets, and checklists](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2567)
 - 47:16 - [Responsible AI Research: explainability requirements in healthcare and education](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=2836)
-- 50:03 - [Explainability Use Case: classroom game predicting smoking risk and stakeholder](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=3003)
+- 50:03 - [Explainability Use Case: classroom game predicting smoking risk and stakeholder needs](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=3003)
 - 54:16 - [Responsible AI Governance: product-centric fairness and team accountability](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=3256)
 - 56:55 - [Agile Integration: involving ML practitioners from requirements through testing](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=3415)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/software-engineering-for-machine-learning.md`
+- `content/podcasts/s13/e05.yaml`

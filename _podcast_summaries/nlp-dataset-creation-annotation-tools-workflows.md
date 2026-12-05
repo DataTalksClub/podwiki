@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical Guide to Dataset Creation & Annotation for NLP: Active Learning, Weak Supervision, Tools"
-source_episode: "datatalksclub.github.io/_podcast/nlp-dataset-creation-annotation-tools-workflows.md"
+source_episode: "content/podcasts/s10/e07.yaml"
 source_url: "https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html"
 season: 10
 episode: 7
@@ -63,4 +63,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/dataset-creation-and-curation-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/nlp-dataset-creation-annotation-tools-workflows.md`
+- `content/podcasts/s10/e07.yaml`

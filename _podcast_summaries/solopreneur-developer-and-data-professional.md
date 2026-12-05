@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Solopreneur Guide: Diversify Income with Courses, Consulting, Books & Side-Gigs"
-source_episode: "datatalksclub.github.io/_podcast/solopreneur-developer-and-data-professional.md"
+source_episode: "content/podcasts/s06/e01.yaml"
 source_url: "https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html"
 season: 6
 episode: 1
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-solopreneur-in-data
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/solopreneur-developer-and-data-professional.md`
+- `content/podcasts/s06/e01.yaml`

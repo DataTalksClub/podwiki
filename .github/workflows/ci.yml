@@ -16,11 +16,17 @@ jobs:
         uses: actions/checkout@v6
         with:
           path: podwiki
-      - name: Checkout website source
+      - name: Checkout website source (people, books, events)
         uses: actions/checkout@v6
         with:
           repository: DataTalksClub/datatalksclub.github.io
           path: datatalksclub.github.io
+      - name: Checkout podcast source
+        uses: actions/checkout@v6
+        with:
+          repository: DataTalksClub/content
+          path: content
+          sparse-checkout: podcasts
       - name: Set up Python
         uses: actions/setup-python@v5
         with:

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Using Visualizations to Explain Machine Learning: Build Intuition with kDimensions, Figma & Templates"
-source_episode: "datatalksclub.github.io/_podcast/visualizing-machine-learning-concepts-to-explain-ml.md"
+source_episode: "content/podcasts/s08/e01.yaml"
 source_url: "https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html"
 season: 8
 episode: 1
@@ -59,10 +59,10 @@ apple_url: "https://podcasts.apple.com/us/podcast/visualising-machine-learning-m
 - 44:47 - [Monetization: Visual Design Services for Startups & Content Creators](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=2687)
 - 49:00 - [Content Design: Turn Articles into Key Visuals (Extract 4-5 Keywords)](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=2940)
 - 50:56 - [Visualization Techniques: Contrast, Balance & Slider Metaphors](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=3056)
-- 54:06 - [Mapping ML Problems to Visual Templates: Classification, Regression, Anomaly,](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=3246)
+- 54:06 - [Mapping ML Problems to Visual Templates: Classification, Regression, Anomaly, Clustering, RL](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=3246)
 - 56:01 - [Book Overview: Visual Introduction to Deep Learning (Neuron-by-Neuron)](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=3361)
 - 58:56 - [Book Workflow: Visual-first Layout with Concise Text](https://www.youtube.com/watch?v=OuCuk-7RHjM&t=3536)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/visualizing-machine-learning-concepts-to-explain-ml.md`
+- `content/podcasts/s08/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Causal Inference for Real-World ML: Uplift Modeling, Counterfactuals, Treatment Effects & LLM Integration"
-source_episode: "datatalksclub.github.io/_podcast/causal-inference-for-machine-learning.md"
+source_episode: "content/podcasts/s15/e06.yaml"
 source_url: "https://datatalks.club/podcast/causal-inference-for-machine-learning.html"
 season: 15
 episode: 6
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/democratizing-causality-aleksa
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/causal-inference-for-machine-learning.md`
+- `content/podcasts/s15/e06.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build Scalable, Reliable ML Systems (MLOps): Design Docs, Data Strategy & Edge Constraints"
-source_episode: "datatalksclub.github.io/_podcast/building-scalable-and-reliable-machine-learning-systems.md"
+source_episode: "content/podcasts/s14/e01.yaml"
 source_url: "https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html"
 season: 14
 episode: 1
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-scalable-and-reliable
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-scalable-and-reliable-machine-learning-systems.md`
+- `content/podcasts/s14/e01.yaml`

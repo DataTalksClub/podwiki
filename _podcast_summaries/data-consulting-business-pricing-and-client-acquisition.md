@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build a Data Consulting Business: Customer Validation, User Interviews & Pricing Strategy"
-source_episode: "datatalksclub.github.io/_podcast/data-consulting-business-pricing-and-client-acquisition.md"
+source_episode: "content/podcasts/s13/e04.yaml"
 source_url: "https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html"
 season: 13
 episode: 4
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/starting-a-consultancy-in-the-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-consulting-business-pricing-and-client-acquisition.md`
+- `content/podcasts/s13/e04.yaml`

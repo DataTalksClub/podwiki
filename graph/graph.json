@@ -8,13 +8,13 @@
     "roadmaps": 12,
     "transitions": 16,
     "how_tos": 4,
-    "podcasts": 215,
+    "podcasts": 216,
     "persons": 460,
     "books": 100,
     "events": 221,
-    "topics": 60,
-    "nodes": 1746,
-    "links": 27795
+    "topics": 61,
+    "nodes": 1748,
+    "links": 27753
   },
   "nodes": [
     {
@@ -9806,7 +9806,7 @@
       "title": "Ian Vanagas",
       "url": "https://datatalks.club/people/ianvanagas.html",
       "count": 1,
-      "search": "Ian Vanagas Ian Vanagas's DataTalks.Club profile."
+      "search": "Ian Vanagas Ian Vanagas's DataTalks.Club person index record."
     },
     {
       "id": "person:igordemidov",
@@ -13209,6 +13209,16 @@
       "search": "Building Healthcare ML Systems: From Sepsis Prediction to Low Resource Clinical Deployment"
     },
     {
+      "id": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews",
+      "title": "Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews",
+      "url": "https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html",
+      "count": 1,
+      "search": "Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews"
+    },
+    {
       "id": "podcast:s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data",
       "type": "podcast",
       "collection": "podcast",
@@ -13527,6 +13537,16 @@
       "url": "https://datatalks.club/podcast/dataops-for-data-engineering.html",
       "count": 1,
       "search": "DataOps for Data Engineering: Automation, Observability, CI/CD & Reliable ML Deployments"
+    },
+    {
+      "id": "podcast:dataops-automation-and-reliable-data-pipelines",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines",
+      "title": "DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines",
+      "url": "https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html",
+      "count": 1,
+      "search": "DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines"
     },
     {
       "id": "podcast:datatalksclub-building-scaling-data-community",
@@ -14389,36 +14409,6 @@
       "search": "Master Technical Writing: 7 Day Workflow to Accelerate Your Data Science Career"
     },
     {
-      "id": "podcast:dataops-automation-and-reliable-data-pipelines",
-      "type": "podcast",
-      "collection": "podcast",
-      "label": "Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines",
-      "title": "Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines",
-      "url": "https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html",
-      "count": 1,
-      "search": "Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines"
-    },
-    {
-      "id": "podcast:mlops-kubeflow-model-monitoring",
-      "type": "podcast",
-      "collection": "podcast",
-      "label": "Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining",
-      "title": "Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining",
-      "url": "https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html",
-      "count": 1,
-      "search": "Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining"
-    },
-    {
-      "id": "podcast:chief-data-officer-data-strategy-and-org-design",
-      "type": "podcast",
-      "collection": "podcast",
-      "label": "Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI",
-      "title": "Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI",
-      "url": "https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html",
-      "count": 1,
-      "search": "Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI"
-    },
-    {
       "id": "podcast:mindful-data-strategy-for-business-impact",
       "type": "podcast",
       "collection": "podcast",
@@ -14487,6 +14477,16 @@
       "url": "https://datatalks.club/podcast/mlops-and-ml-engineering-in-finance.html",
       "count": 1,
       "search": "MLOps in Finance: Regulated Deployment, CI/CD and Model Governance"
+    },
+    {
+      "id": "podcast:mlops-kubeflow-model-monitoring",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining",
+      "title": "MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining",
+      "url": "https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html",
+      "count": 1,
+      "search": "MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining"
     },
     {
       "id": "podcast:trends-in-modern-data-engineering",
@@ -14679,16 +14679,6 @@
       "search": "Production AI Engineering: Data Pipelines, Prompt Optimization and Caching"
     },
     {
-      "id": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
-      "type": "podcast",
-      "collection": "podcast",
-      "label": "Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing",
-      "title": "Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing",
-      "url": "https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html",
-      "count": 1,
-      "search": "Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing"
-    },
-    {
       "id": "podcast:public-speaking-for-data-scientists",
       "type": "podcast",
       "collection": "podcast",
@@ -14829,6 +14819,16 @@
       "search": "Tech Job Search Strategy: Portfolio Projects, Resume Tips and Networking"
     },
     {
+      "id": "podcast:chief-data-officer-data-strategy-and-org-design",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "The Chief Data Officer Role: Build Data Strategy, Org Design & AI",
+      "title": "The Chief Data Officer Role: Build Data Strategy, Org Design & AI",
+      "url": "https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html",
+      "count": 1,
+      "search": "The Chief Data Officer Role: Build Data Strategy, Org Design & AI"
+    },
+    {
       "id": "podcast:s25e02-data-consultant-playbook-from-code-to-business-impact",
       "type": "podcast",
       "collection": "podcast",
@@ -14847,6 +14847,16 @@
       "url": "https://datatalks.club/podcast/s23e03-future-of-ai-agents.html",
       "count": 1,
       "search": "The Future of AI Agents"
+    },
+    {
+      "id": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "The Real Cost of a Useful AI Feature",
+      "title": "The Real Cost of a Useful AI Feature",
+      "url": "https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html",
+      "count": 1,
+      "search": "The Real Cost of a Useful AI Feature"
     },
     {
       "id": "podcast:s24e08-thriving-in-ai-era-with-human-skills",
@@ -15225,6 +15235,15 @@
       "url": "/search/?q=geospatial-data",
       "count": 1,
       "search": "geospatial-data"
+    },
+    {
+      "id": "topic:hr-tech",
+      "type": "topic",
+      "label": "HR tech",
+      "title": "HR tech",
+      "url": "/search/?q=HR%20tech",
+      "count": 1,
+      "search": "HR tech"
     },
     {
       "id": "topic:indie-hacking",
@@ -105862,6 +105881,12 @@
       "weight": 4
     },
     {
+      "source": "person:ianvanagas",
+      "target": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "kind": "person-podcast",
+      "weight": 4
+    },
+    {
       "source": "person:ioannismesionis",
       "target": "podcast:building-data-products-lead-data-scientist",
       "kind": "person-podcast",
@@ -113291,7 +113316,19 @@
     },
     {
       "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
-      "target": "wiki:data-engineering",
+      "target": "topic:hr-tech",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
+      "target": "wiki:career-transitions-in-data",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
+      "target": "wiki:data-science",
       "kind": "podcast-topic",
       "weight": 2
     },
@@ -113304,18 +113341,6 @@
     {
       "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
       "target": "wiki:machine-learning",
-      "kind": "podcast-topic",
-      "weight": 2
-    },
-    {
-      "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
-      "target": "wiki:mlops",
-      "kind": "podcast-topic",
-      "weight": 2
-    },
-    {
-      "source": "podcast:production-ml-search-vector-search-embeddings-hybrid-search",
-      "target": "wiki:nlp",
       "kind": "podcast-topic",
       "weight": 2
     },
@@ -113584,6 +113609,18 @@
       "weight": 4
     },
     {
+      "source": "podcast:s22e07-reinventing-career-in-tech",
+      "target": "wiki:data-science",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:s22e07-reinventing-career-in-tech",
+      "target": "wiki:leadership",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
       "source": "podcast:s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data",
       "target": "person:sofyayulpatova",
       "kind": "podcast-link",
@@ -113790,6 +113827,12 @@
     {
       "source": "podcast:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for",
       "target": "wiki:data-engineering",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for",
+      "target": "wiki:hiring",
       "kind": "podcast-topic",
       "weight": 2
     },
@@ -114402,6 +114445,24 @@
     {
       "source": "podcast:s25e09-building-ai-evaluations-you-can-actually-trust",
       "target": "wiki:ai-engineering",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "target": "person:ianvanagas",
+      "kind": "podcast-link",
+      "weight": 1
+    },
+    {
+      "source": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "target": "person:ianvanagas",
+      "kind": "podcast-person",
+      "weight": 4
+    },
+    {
+      "source": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "target": "wiki:product-analytics",
       "kind": "podcast-topic",
       "weight": 2
     },
@@ -116369,24 +116430,6 @@
     },
     {
       "source": "wiki:agent-ops",
-      "target": "person:dewangsultania",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
-      "target": "person:pauldomanski",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
-      "target": "person:suhassuresha",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
       "target": "podcast:building-agentic-ai-engineering-tooling-retrieval-evaluation",
       "kind": "wiki-chip",
       "weight": 1
@@ -116436,24 +116479,6 @@
     {
       "source": "wiki:agent-ops",
       "target": "podcast:s23e09-starting-data-conference-data-makers-fest-story",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
-      "target": "podcast:s25e03-running-company-on-multi-agent-dispatch-system",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
-      "target": "podcast:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:agent-ops",
-      "target": "podcast:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -117035,12 +117060,6 @@
     },
     {
       "source": "wiki:ai-coding-tools",
-      "target": "person:philipchristos",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-coding-tools",
       "target": "person:revathyramalingam",
       "kind": "wiki-chip",
       "weight": 1
@@ -117114,12 +117133,6 @@
     {
       "source": "wiki:ai-coding-tools",
       "target": "podcast:s24e09-engineering-your-own-ai-assistant",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-coding-tools",
-      "target": "podcast:s25e04-how-ai-agents-reshaping-modern-work",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -117293,12 +117306,6 @@
     },
     {
       "source": "wiki:ai-engineer-role",
-      "target": "person:migueloteropedrido",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineer-role",
       "target": "person:pauliusztin",
       "kind": "wiki-chip",
       "weight": 1
@@ -117366,12 +117373,6 @@
     {
       "source": "wiki:ai-engineer-role",
       "target": "podcast:s24e07-building-career-in-ai-from-real-estate-to-ai-engineering",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineer-role",
-      "target": "podcast:s25e08-navigating-the-maze-of-production-machine-learning",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -121967,12 +121968,6 @@
     },
     {
       "source": "wiki:apache-iceberg",
-      "target": "person:sahilwalia",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:apache-iceberg",
       "target": "podcast:cloud-data-governance",
       "kind": "wiki-chip",
       "weight": 1
@@ -121980,12 +121975,6 @@
     {
       "source": "wiki:apache-iceberg",
       "target": "podcast:dataops-principles-and-scalable-data-platforms",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:apache-iceberg",
-      "target": "podcast:s25e05-decoding-open-lakehouse",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -127061,12 +127050,6 @@
     },
     {
       "source": "wiki:context-engineering",
-      "target": "person:dewangsultania",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:context-engineering",
       "target": "person:pauliusztin",
       "kind": "wiki-chip",
       "weight": 1
@@ -127116,12 +127099,6 @@
     {
       "source": "wiki:context-engineering",
       "target": "podcast:s24e09-engineering-your-own-ai-assistant",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:context-engineering",
-      "target": "podcast:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -133835,12 +133812,6 @@
     },
     {
       "source": "wiki:data-freelancing-strategy",
-      "target": "person:tonyzeljkovic",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-freelancing-strategy",
       "target": "podcast:becoming-data-freelancer",
       "kind": "wiki-chip",
       "weight": 1
@@ -133890,12 +133861,6 @@
     {
       "source": "wiki:data-freelancing-strategy",
       "target": "podcast:production-ready-ai-engineering",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-freelancing-strategy",
-      "target": "podcast:s25e02-data-consultant-playbook-from-code-to-business-impact",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -134117,12 +134082,6 @@
     },
     {
       "source": "wiki:data-governance",
-      "target": "person:radovanbacovic",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-governance",
       "target": "podcast:ai-for-ecology-biodiversity-and-conservation",
       "kind": "wiki-chip",
       "weight": 1
@@ -134196,12 +134155,6 @@
     {
       "source": "wiki:data-governance",
       "target": "podcast:responsible-explainable-ai-bias-detection",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-governance",
-      "target": "podcast:s25e01-engineering-ai-powered-data-products",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -137448,12 +137401,6 @@
     {
       "source": "wiki:data-products",
       "target": "podcast:s22e06-from-black-box-systems-to-augmented-decision-making",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-products",
-      "target": "podcast:s25e01-engineering-ai-powered-data-products",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -143669,12 +143616,6 @@
     },
     {
       "source": "wiki:data-warehouse-vs-data-lakehouse",
-      "target": "podcast:s25e05-decoding-open-lakehouse",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-warehouse-vs-data-lakehouse",
       "target": "podcast:trends-in-modern-data-engineering",
       "kind": "article-chip",
       "weight": 1
@@ -145889,12 +145830,6 @@
     },
     {
       "source": "wiki:delta-lake-vs-apache-iceberg",
-      "target": "person:sahilwalia",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:delta-lake-vs-apache-iceberg",
       "target": "podcast:big-data-engineer-vs-data-scientist",
       "kind": "article-chip",
       "weight": 1
@@ -145932,12 +145867,6 @@
     {
       "source": "wiki:delta-lake-vs-apache-iceberg",
       "target": "podcast:s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:delta-lake-vs-apache-iceberg",
-      "target": "podcast:s25e05-decoding-open-lakehouse",
       "kind": "article-chip",
       "weight": 1
     },
@@ -147005,12 +146934,6 @@
     },
     {
       "source": "wiki:duckdb",
-      "target": "person:radovanbacovic",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:duckdb",
       "target": "podcast:big-data-engineer-vs-data-scientist",
       "kind": "wiki-chip",
       "weight": 1
@@ -147024,12 +146947,6 @@
     {
       "source": "wiki:duckdb",
       "target": "podcast:production-ml-pipelines-with-aws-and-kafka",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:duckdb",
-      "target": "podcast:s25e01-engineering-ai-powered-data-products",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -148391,12 +148308,6 @@
     },
     {
       "source": "wiki:evaluation",
-      "target": "person:tejaskumar",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:evaluation",
       "target": "podcast:ab-testing-and-product-experimentation",
       "kind": "wiki-chip",
       "weight": 1
@@ -148476,12 +148387,6 @@
     {
       "source": "wiki:evaluation",
       "target": "podcast:production-ml-mlops-and-data-team-building",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:evaluation",
-      "target": "podcast:s25e09-building-ai-evaluations-you-can-actually-trust",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -150671,12 +150576,6 @@
     },
     {
       "source": "wiki:freelance-data-and-ml-careers",
-      "target": "person:tonyzeljkovic",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:freelance-data-and-ml-careers",
       "target": "person:verenaweber",
       "kind": "wiki-chip",
       "weight": 1
@@ -150714,12 +150613,6 @@
     {
       "source": "wiki:freelance-data-and-ml-careers",
       "target": "podcast:practical-llm-engineering-and-rag",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:freelance-data-and-ml-careers",
-      "target": "podcast:s25e02-data-consultant-playbook-from-code-to-business-impact",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -155939,12 +155832,6 @@
     },
     {
       "source": "wiki:llm-cost-optimization",
-      "target": "person:migueloteropedrido",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-cost-optimization",
       "target": "podcast:building-agentic-ai-engineering-tooling-retrieval-evaluation",
       "kind": "wiki-chip",
       "weight": 1
@@ -156000,12 +155887,6 @@
     {
       "source": "wiki:llm-cost-optimization",
       "target": "podcast:s24e06-how-to-build-ai-that-actually-ships-in-production",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-cost-optimization",
-      "target": "podcast:s25e08-navigating-the-maze-of-production-machine-learning",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -156389,12 +156270,6 @@
     },
     {
       "source": "wiki:llm-evaluation-workflows",
-      "target": "person:dewangsultania",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-evaluation-workflows",
       "target": "podcast:building-agentic-ai-engineering-tooling-retrieval-evaluation",
       "kind": "wiki-chip",
       "weight": 1
@@ -156438,24 +156313,6 @@
     {
       "source": "wiki:llm-evaluation-workflows",
       "target": "podcast:s24e06-how-to-build-ai-that-actually-ships-in-production",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-evaluation-workflows",
-      "target": "podcast:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-evaluation-workflows",
-      "target": "podcast:s25e08-navigating-the-maze-of-production-machine-learning",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-evaluation-workflows",
-      "target": "podcast:s25e09-building-ai-evaluations-you-can-actually-trust",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -156617,12 +156474,6 @@
     },
     {
       "source": "wiki:llm-production-patterns",
-      "target": "person:suhassuresha",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-production-patterns",
       "target": "podcast:applied-llm-research-and-career-growth-in-practice",
       "kind": "wiki-chip",
       "weight": 1
@@ -156702,12 +156553,6 @@
     {
       "source": "wiki:llm-production-patterns",
       "target": "podcast:s24e03-from-notebook-to-production-building-end-to-end-ai-systems",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:llm-production-patterns",
-      "target": "podcast:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -164495,12 +164340,6 @@
     },
     {
       "source": "wiki:ml-platforms",
-      "target": "person:suhassuresha",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ml-platforms",
       "target": "podcast:ai-infrastructure-hybrid-cloud-on-prem-distributed-training",
       "kind": "wiki-chip",
       "weight": 1
@@ -164544,12 +164383,6 @@
     {
       "source": "wiki:ml-platforms",
       "target": "podcast:pragmatic-and-standardized-mlops",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ml-platforms",
-      "target": "podcast:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -168623,18 +168456,6 @@
     },
     {
       "source": "wiki:multi-agent-systems",
-      "target": "person:dewangsultania",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:multi-agent-systems",
-      "target": "person:pauldomanski",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:multi-agent-systems",
       "target": "podcast:building-agentic-ai-engineering-tooling-retrieval-evaluation",
       "kind": "wiki-chip",
       "weight": 1
@@ -168660,18 +168481,6 @@
     {
       "source": "wiki:multi-agent-systems",
       "target": "podcast:s23e03-future-of-ai-agents",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:multi-agent-systems",
-      "target": "podcast:s25e03-running-company-on-multi-agent-dispatch-system",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:multi-agent-systems",
-      "target": "podcast:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -168714,12 +168523,6 @@
     {
       "source": "wiki:multi-agent-systems",
       "target": "wiki:ai-red-teaming",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:multi-agent-systems",
-      "target": "wiki:context-engineering",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -170555,12 +170358,6 @@
     },
     {
       "source": "wiki:open-source-contributor-roadmap",
-      "target": "person:sahilwalia",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:open-source-contributor-roadmap",
       "target": "podcast:developer-personal-brand-learn-in-public",
       "kind": "article-chip",
       "weight": 1
@@ -170610,12 +170407,6 @@
     {
       "source": "wiki:open-source-contributor-roadmap",
       "target": "podcast:practical-devrel-demofirst-education-and-open-source",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:open-source-contributor-roadmap",
-      "target": "podcast:s25e05-decoding-open-lakehouse",
       "kind": "article-chip",
       "weight": 1
     },
@@ -176669,12 +176460,6 @@
     },
     {
       "source": "wiki:recommendation-systems",
-      "target": "person:migueloteropedrido",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:recommendation-systems",
       "target": "podcast:ai-in-healthcare-and-digital-therapeutics",
       "kind": "wiki-chip",
       "weight": 1
@@ -176724,12 +176509,6 @@
     {
       "source": "wiki:recommendation-systems",
       "target": "podcast:pragmatic-and-standardized-mlops",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:recommendation-systems",
-      "target": "podcast:s25e08-navigating-the-maze-of-production-machine-learning",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -180233,12 +180012,6 @@
     },
     {
       "source": "wiki:software-engineering",
-      "target": "person:philipchristos",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:software-engineering",
       "target": "podcast:algorithms-data-structures-for-engineers",
       "kind": "wiki-chip",
       "weight": 1
@@ -180294,12 +180067,6 @@
     {
       "source": "wiki:software-engineering",
       "target": "podcast:s24e03-from-notebook-to-production-building-end-to-end-ai-systems",
-      "kind": "wiki-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:software-engineering",
-      "target": "podcast:s25e04-how-ai-agents-reshaping-modern-work",
       "kind": "wiki-chip",
       "weight": 1
     },

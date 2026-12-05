@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From DevOps to Data Engineering: Automation, Open Source & Volunteering for Career Transitions"
-source_episode: "datatalksclub.github.io/_podcast/from-devops-to-data-engineering-automation-open-source-volunteering.md"
+source_episode: "content/podcasts/s19/e08.yaml"
 source_url: "https://datatalks.club/podcast/from-devops-to-data-engineering-automation-open-source-volunteering.html"
 season: 19
 episode: 8
@@ -76,4 +76,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/career-choices-transitions-and
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-devops-to-data-engineering-automation-open-source-volunteering.md`
+- `content/podcasts/s19/e08.yaml`

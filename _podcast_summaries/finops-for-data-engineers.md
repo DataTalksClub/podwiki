@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "FinOps for Data Engineers: Optimize Cloud Costs, BigQuery & Modern Data Stack"
-source_episode: "datatalksclub.github.io/_podcast/finops-for-data-engineers.md"
+source_episode: "content/podcasts/s20/e06.yaml"
 source_url: "https://datatalks.club/podcast/finops-for-data-engineers.html"
 season: 20
 episode: 6
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-supply-chain-management-t
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/finops-for-data-engineers.md`
+- `content/podcasts/s20/e06.yaml`

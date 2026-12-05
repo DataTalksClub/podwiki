@@ -1,12 +1,12 @@
 ---
 layout: podcast_summary
 title: "Building Pet Health Tech: ML, Sensors, and Dog Behavior Data"
-source_episode: "datatalksclub.github.io/_podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.md"
+source_episode: "content/podcasts/s22/e08.yaml"
 source_url: "https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html"
 season: 22
 episode: 8
 guests: ["sofyayulpatova"]
-topics: ["career growth", "machine learning"]
+topics: ["machine learning", "career growth"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=4bl2TSHD_Fc"
 spotify_url: "https://open.spotify.com/episode/5Ku6cCDpGbtWJjJ2mGtg7O"
@@ -29,8 +29,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-pet-health-tech-ml-se
 
 ## Key Concepts
 
-- career growth
 - machine learning
+- career growth
 
 ## Agent Summary
 
@@ -40,11 +40,11 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-pet-health-tech-ml-se
 
 ## Chapter Headers
 
-- 0:00 - [Sofya's pet tech startup with machine learning sensor data and behavior](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=0)
+- 0:00 - [Sofya's pet tech startup with machine learning sensor data and behavior pattern analytics](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=0)
 - 10:00 - [Journey from programming hobby to full time software development career](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=600)
 - 17:20 - [Career growth after skipping university and building practical experience](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1040)
 - 20:07 - [Puppy adoption story and family influence on pet focused innovation](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1207)
-- 32:04 - [Dog health monitoring framed as anomaly detection in real world machine](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1924)
+- 32:04 - [Dog health monitoring framed as anomaly detection in real world machine learning](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1924)
 - 37:05 - [Collecting canine data with emphasis on sleep patterns and cycle tracking](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2225)
 - 43:35 - [Establishing a dogs normal baseline through long term data observation](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2615)
 - 49:34 - [Startup funding through personal savings and early stage bootstrapping](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2974)
@@ -53,4 +53,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-pet-health-tech-ml-se
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.md`
+- `content/podcasts/s22/e08.yaml`

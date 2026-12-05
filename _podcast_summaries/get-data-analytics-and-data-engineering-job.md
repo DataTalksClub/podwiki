@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How I Landed a Data Engineering Job: Bootcamp, Docker, Airflow, AWS & Interview Tips"
-source_episode: "datatalksclub.github.io/_podcast/get-data-analytics-and-data-engineering-job.md"
+source_episode: "content/podcasts/s08/e09.yaml"
 source_url: "https://datatalks.club/podcast/get-data-analytics-and-data-engineering-job.html"
 season: 8
 episode: 9
@@ -65,4 +65,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-academia-to-data-analytic
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/get-data-analytics-and-data-engineering-job.md`
+- `content/podcasts/s08/e09.yaml`

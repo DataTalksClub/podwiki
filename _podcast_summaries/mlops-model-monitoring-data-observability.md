@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "MLOps Architect Guide: Production Model Monitoring, Data Observability & Tooling"
-source_episode: "datatalksclub.github.io/_podcast/mlops-model-monitoring-data-observability.md"
+source_episode: "content/podcasts/s10/e03.yaml"
 source_url: "https://datatalks.club/podcast/mlops-model-monitoring-data-observability.html"
 season: 10
 episode: 3
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mlops-architect-danny-leybzon/
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mlops-model-monitoring-data-observability.md`
+- `content/podcasts/s10/e03.yaml`

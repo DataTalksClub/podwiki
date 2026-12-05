@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building a Career in AI: From Real Estate to AI Engineering"
-source_episode: "datatalksclub.github.io/_podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.md"
+source_episode: "content/podcasts/s24/e07.yaml"
 source_url: "https://datatalks.club/podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.html"
 season: 24
 episode: 7
@@ -60,4 +60,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-a-career-in-ai-from-r
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.md`
+- `content/podcasts/s24/e07.yaml`

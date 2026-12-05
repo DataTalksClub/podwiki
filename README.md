@@ -3,8 +3,9 @@
 An LLM-maintained exploration wiki for the DataTalks.Club podcast archive.
 
 This project applies Andrej Karpathy's LLM wiki pattern to the podcast content in
-`../datatalksclub.github.io/_podcast`: raw episode files stay in the website
-repo, while this repo holds exploration pages that help agents and readers
+the [DataTalksClub/content](https://github.com/DataTalksClub/content) repo
+(checked out as `../content`, episodes under `podcasts/`): raw episode files
+stay in that repo, while this repo holds exploration pages that help agents and readers
 understand, connect, and reuse the podcast archive. Public podcast links should
 point to canonical `https://datatalks.club/podcast/<slug>.html` pages on the
 main website.
@@ -135,8 +136,12 @@ Optional repository variable:
 
 ## Adding New Episodes
 
-1. Add or update the source episode Markdown in
-   `../datatalksclub.github.io/_podcast`.
+1. Publish the episode in the DataTalksClub/content repo as
+   `podcasts/sNN/eMM.yaml` with its `eMM-transcript.yaml`, then pull it into
+   the sibling checkout (`git -C ../content pull`). Point the scripts at
+   another checkout with `PODWIKI_PODCAST_SOURCE=/path/to/content/podcasts`
+   or a script's `--source`/`--podcast-source` flag. Guest profiles (`_people`)
+   and books (`_books`) are still read from `../datatalksclub.github.io`.
 2. Run `make sources` to regenerate `_podcast_summaries/`, `_people/`,
    `_books/`, `artifacts/podcast/source-index.json`, and
    `sources/podcast-archive-summary.md`.
@@ -159,7 +164,7 @@ rules.
 ## Recommended Workflow
 
 1. Ask the LLM to synthesize one wiki page at a time using existing exploration
-   pages plus source transcript excerpts from `../datatalksclub.github.io`.
+   pages plus source transcript excerpts from `../content/podcasts`.
 2. File durable public synthesis into `_wiki/<topic>.md`; use `tags:` for
    keyword-driven editorial pages.
 3. Cross-link editorial pages to relevant wiki pages, canonical podcast episode

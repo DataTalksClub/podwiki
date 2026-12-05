@@ -88,7 +88,7 @@ seo-audit: ## Report on-page SEO issues (title/description length, duplicate H1)
 
 check: graph-explorer-check lambda-package graph-audit podcast-summary-audit content-audit seo-audit links ## Build search index/package, static HTML, graph audit, and link check
 
-sync-sources: ## Sync source-derived registries from the sibling website checkout
+sync-sources: ## Sync source-derived registries from the sibling content and website checkouts
 	python scripts/sync_podcast_pages.py
 	python scripts/sync_people_pages.py
 	python scripts/sync_event_pages.py

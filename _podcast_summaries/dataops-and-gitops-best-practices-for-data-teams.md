@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "DataOps & GitOps for Data Teams: Onboarding, IaC, Reproducibility & Production Best Practices"
-source_episode: "datatalksclub.github.io/_podcast/dataops-and-gitops-best-practices-for-data-teams.md"
+source_episode: "content/podcasts/s11/e03.yaml"
 source_url: "https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html"
 season: 11
 episode: 3
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-data-science-to-dataops-t
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/dataops-and-gitops-best-practices-for-data-teams.md`
+- `content/podcasts/s11/e03.yaml`

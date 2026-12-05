@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Lean MLOps for Startups: SaaS-First MVP Stack, Avoid Vendor Lock-In & Manage Tech Debt"
-source_episode: "datatalksclub.github.io/_podcast/lean-mlops-for-startups.md"
+source_episode: "content/podcasts/s20/e04.yaml"
 source_url: "https://datatalks.club/podcast/lean-mlops-for-startups.html"
 season: 20
 episode: 4
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mlops-in-corporations-and-star
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/lean-mlops-for-startups.md`
+- `content/podcasts/s20/e04.yaml`

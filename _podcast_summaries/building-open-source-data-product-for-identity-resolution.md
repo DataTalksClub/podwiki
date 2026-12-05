@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building an Open-Source ML-Powered Identity Resolution Tool in the Modern Data Stack"
-source_episode: "datatalksclub.github.io/_podcast/building-open-source-data-product-for-identity-resolution.md"
+source_episode: "content/podcasts/s11/e04.yaml"
 source_url: "https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html"
 season: 11
 episode: 4
@@ -79,4 +79,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/large-scale-entity-resolution-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-open-source-data-product-for-identity-resolution.md`
+- `content/podcasts/s11/e04.yaml`

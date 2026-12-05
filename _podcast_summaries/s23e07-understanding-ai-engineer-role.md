@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Understanding the AI Engineer Role"
-source_episode: "datatalksclub.github.io/_podcast/s23e07-understanding-ai-engineer-role.md"
+source_episode: "content/podcasts/s23/e07.yaml"
 source_url: "https://datatalks.club/podcast/s23e07-understanding-ai-engineer-role.html"
 season: 23
 episode: 7
@@ -59,4 +59,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/understanding-the-ai-engineer-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e07-understanding-ai-engineer-role.md`
+- `content/podcasts/s23/e07.yaml`

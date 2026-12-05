@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Community Building and Teaching in AI & Tech: Project-to-Course Model for AI Education"
-source_episode: "datatalksclub.github.io/_podcast/community-building-and-teaching-in-ai-tech.md"
+source_episode: "content/podcasts/s18/e05.yaml"
 source_url: "https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html"
 season: 18
 episode: 5
@@ -66,12 +66,12 @@ apple_url: "https://podcasts.apple.com/us/podcast/community-building-and-teachin
 - 42:50 - [Boosting Attendance: Clear takeaways and live event value](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=2570)
 - 46:33 - [Curriculum Design: Basic, intermediate, and advanced course tiers](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=2793)
 - 48:20 - [Talent Market Dynamics: Standing out amid data science competition](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=2900)
-- 50:56 - [Hiring Integrity & Tools: Originality, plagiarism, and responsible ChatGPT](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3056)
+- 50:56 - [Hiring Integrity & Tools: Originality, plagiarism, and responsible ChatGPT use](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3056)
 - 52:27 - [How to Apply: Becoming an Omdena Academy instructor (Omdena.com/Omdena-Academy)](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3147)
 - 53:23 - [Monetization Options: Volunteer teaching vs selling courses on platforms](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3203)
-- 54:49 - [Access & Scholarship Resources: Courses, GitHub projects, and women-focused](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3289)
+- 54:49 - [Access & Scholarship Resources: Courses, GitHub projects, and women-focused support](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3289)
 - 56:39 - [Recommended Readings: AI ethics newsletter and curated resources](https://www.youtube.com/watch?v=7SLd5V7z3xQ&t=3399)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/community-building-and-teaching-in-ai-tech.md`
+- `content/podcasts/s18/e05.yaml`

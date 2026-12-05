@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical Algorithms for Engineers: Bloom Filters, Approximate Nearest-Neighbor & Performance"
-source_episode: "datatalksclub.github.io/_podcast/algorithms-data-structures-for-engineers.md"
+source_episode: "content/podcasts/s05/e01.yaml"
 source_url: "https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html"
 season: 5
 episode: 1
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mastering-algorithms-and-data-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/algorithms-data-structures-for-engineers.md`
+- `content/podcasts/s05/e01.yaml`

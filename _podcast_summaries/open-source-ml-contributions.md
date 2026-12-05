@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Contribute to Open Source ML: scikit-learn Pipelines, PRs, Docs & Rasa Conversational AI"
-source_episode: "datatalksclub.github.io/_podcast/open-source-ml-contributions.md"
+source_episode: "content/podcasts/s02/e03.yaml"
 source_url: "https://datatalks.club/podcast/open-source-ml-contributions.html"
 season: 2
 episode: 3
@@ -48,7 +48,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/getting-started-with-open-sour
 - 1:10 - [Guest Background: From Design Student to Data Scientist](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=70)
 - 4:20 - [Career Pivot: Teaching, Consulting, and Early AI Courses](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=260)
 - 6:10 - [Role Explained: Research Advocate Responsibilities](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=370)
-- 8:00 - [Company Overview: Rasa''s Open Source Conversational AI](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=480)
+- 8:00 - [Company Overview: Rasa's Open Source Conversational AI](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=480)
 - 9:30 - [Defining Open Source: Pragmatism and Community Reciprocity](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=570)
 - 11:45 - [Common Mistakes: Publishing to PyPI Prematurely](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=705)
 - 13:10 - [Origin Stories: How Small Tools and Curiosity Spark Projects](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=790)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/getting-started-with-open-sour
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/open-source-ml-contributions.md`
+- `content/podcasts/s02/e03.yaml`

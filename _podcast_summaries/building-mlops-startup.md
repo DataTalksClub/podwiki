@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build a Successful ML Startup: MLOps, Model Monitoring, Open Source & Founder Fit"
-source_episode: "datatalksclub.github.io/_podcast/building-mlops-startup.md"
+source_episode: "content/podcasts/s04/e04.yaml"
 source_url: "https://datatalks.club/podcast/building-mlops-startup.html"
 season: 4
 episode: 4
@@ -78,4 +78,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/i-want-to-build-a-machine-lear
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-mlops-startup.md`
+- `content/podcasts/s04/e04.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Open Source and Volunteering: Building AI Projects and Career Momentum"
-source_episode: "datatalksclub.github.io/_podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.md"
+source_episode: "content/podcasts/s17/e07.yaml"
 source_url: "https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html"
 season: 17
 episode: 7
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/make-an-impact-through-volunte
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.md`
+- `content/podcasts/s17/e07.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Starting a Data Conference: The Data Makers Fest Story"
-source_episode: "datatalksclub.github.io/_podcast/s23e09-starting-data-conference-data-makers-fest-story.md"
+source_episode: "content/podcasts/s23/e09.yaml"
 source_url: "https://datatalks.club/podcast/s23e09-starting-data-conference-data-makers-fest-story.html"
 season: 23
 episode: 9
@@ -48,7 +48,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/starting-a-data-conference-the
 - 10:18 - [Data Lead Club and Executive Networking Retreats](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=618)
 - 14:03 - [AI Observability and R&D at Their Data](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=843)
 - [Professional Growth through Community Organizing](https://www.youtube.com/watch?v=6Zx1jDQQScA)
-- 19:19 - [I would say a little bit. You get to know a lot of people and you get to](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1159)
+- 19:19 - [I would say a little bit. You get to know a lot of people and you get to talk to a lot of people. I think people see your work and how you work. I really like to believe so that a lot of people who organize communities and work in communities especially when it is sacrificing free time really believe in it.](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1159)
 - 27:57 - [Logistical Challenges of In-Person Conferences](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1677)
 - 31:24 - [Strategic Event Scheduling and Venue Selection](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1884)
 - 36:52 - [Automated Timetable Optimization with Custom Code](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=2212)
@@ -60,4 +60,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/starting-a-data-conference-the
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e09-starting-data-conference-data-makers-fest-story.md`
+- `content/podcasts/s23/e09.yaml`

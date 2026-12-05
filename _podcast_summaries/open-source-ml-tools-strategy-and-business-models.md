@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Open Source ML Tools: Scikit-Learn Governance, Sustainability and Business Models"
-source_episode: "datatalksclub.github.io/_podcast/open-source-ml-tools-strategy-and-business-models.md"
+source_episode: "content/podcasts/s18/e04.yaml"
 source_url: "https://datatalks.club/podcast/open-source-ml-tools-strategy-and-business-models.html"
 season: 18
 episode: 4
@@ -76,4 +76,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/working-in-open-source-probabl
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/open-source-ml-tools-strategy-and-business-models.md`
+- `content/podcasts/s18/e04.yaml`

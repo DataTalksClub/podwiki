@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Career Guide: ABC Framework (Analyst, Builder, Consultant) & Transition Tips"
-source_episode: "datatalksclub.github.io/_podcast/data-science-career-abc-framework.md"
+source_episode: "content/podcasts/s02/e07.yaml"
 source_url: "https://datatalks.club/podcast/data-science-career-abc-framework.html"
 season: 2
 episode: 7
@@ -70,8 +70,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-abcs-of-data-science-danny
 - 1:12:26 - [Bootcamps & Intensives: Benefits, Limits & Realistic Expectations](https://www.youtube.com/watch?v=HVQ0DZOQcts&t=4346)
 - 1:14:37 - [Serious SQL Course: Curriculum, Case Studies & Apprenticeship Model](https://www.youtube.com/watch?v=HVQ0DZOQcts&t=4477)
 - 1:19:05 - [Data Science Roadmap: SQL → Visualization → ML → Deep Learning](https://www.youtube.com/watch?v=HVQ0DZOQcts&t=4745)
-- 1:23:04 - [Advanced Degrees: When Master''s/PhD Matter in Data Science Roles](https://www.youtube.com/watch?v=HVQ0DZOQcts&t=4984)
+- 1:23:04 - [Advanced Degrees: When Master's/PhD Matter in Data Science Roles](https://www.youtube.com/watch?v=HVQ0DZOQcts&t=4984)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-career-abc-framework.md`
+- `content/podcasts/s02/e07.yaml`

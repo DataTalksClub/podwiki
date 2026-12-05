@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "ML System Design Interviews: Production ML, Fraud Detection, Features, A/B Testing & MLOps"
-source_episode: "datatalksclub.github.io/_podcast/machine-learning-system-design-interview.md"
+source_episode: "content/podcasts/s07/e05.yaml"
 source_url: "https://datatalks.club/podcast/machine-learning-system-design-interview.html"
 season: 7
 episode: 5
@@ -48,7 +48,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-system-design
 - 9:12 - [Candidate Targeting: Who Faces ML System Design Interviews](https://www.youtube.com/watch?v=0RsmRjar66E&t=552)
 - 11:23 - [Interview Structure: 45-Minute Narrative and Evaluation Goals](https://www.youtube.com/watch?v=0RsmRjar66E&t=683)
 - 13:58 - [Contrast: Software System Design Versus ML System Design](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
-- 13:58 - [Fraud Detection Case Study: Probabilities, Loss Functions, and Real-Time](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
+- 13:58 - [Fraud Detection Case Study: Probabilities, Loss Functions, and Real-Time Needs](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
 - 16:43 - [Labeling, Class Imbalance, and Feature Engineering Tradeoffs](https://www.youtube.com/watch?v=0RsmRjar66E&t=1003)
 - 20:33 - [Interview Tactics: Stating Assumptions and Getting Alignment](https://www.youtube.com/watch?v=0RsmRjar66E&t=1233)
 - 22:05 - [Example: Points-of-Interest System vs Personalized Recommender](https://www.youtube.com/watch?v=0RsmRjar66E&t=1325)
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-system-design
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/machine-learning-system-design-interview.md`
+- `content/podcasts/s07/e05.yaml`

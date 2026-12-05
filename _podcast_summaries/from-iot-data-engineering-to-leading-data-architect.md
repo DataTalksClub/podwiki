@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Hands-On IoT Data Engineering to Leading Data Architecture: Pipelines, Cloud Adaptation & Analytics Modeling"
-source_episode: "datatalksclub.github.io/_podcast/from-iot-data-engineering-to-leading-data-architect.md"
+source_episode: "content/podcasts/s15/e08.yaml"
 source_url: "https://datatalks.club/podcast/from-iot-data-engineering-to-leading-data-architect.html"
 season: 15
 episode: 8
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-data-manager-to-data-arch
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-iot-data-engineering-to-leading-data-architect.md`
+- `content/podcasts/s15/e08.yaml`

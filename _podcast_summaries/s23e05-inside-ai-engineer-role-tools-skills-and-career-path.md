@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Inside the AI Engineer Role: Tools, Skills, and Career Path"
-source_episode: "datatalksclub.github.io/_podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.md"
+source_episode: "content/podcasts/s23/e05.yaml"
 source_url: "https://datatalks.club/podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.html"
 season: 23
 episode: 5
@@ -59,4 +59,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/inside-the-ai-engineer-role-to
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.md`
+- `content/podcasts/s23/e05.yaml`

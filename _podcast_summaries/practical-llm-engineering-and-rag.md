@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical LLM Engineering and RAG: Prompting, Evaluation and Real-World Workflows"
-source_episode: "datatalksclub.github.io/_podcast/practical-llm-engineering-and-rag.md"
+source_episode: "content/podcasts/s22/e04.yaml"
 source_url: "https://datatalks.club/podcast/practical-llm-engineering-and-rag.html"
 season: 22
 episode: 4
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-build-and-evaluate-ai-s
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/practical-llm-engineering-and-rag.md`
+- `content/podcasts/s22/e04.yaml`

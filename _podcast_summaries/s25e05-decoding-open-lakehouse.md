@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Decoding the Open Lakehouse"
-source_episode: "datatalksclub.github.io/_podcast/s25e05-decoding-open-lakehouse.md"
+source_episode: "content/podcasts/s25/e05.yaml"
 source_url: "https://datatalks.club/podcast/s25e05-decoding-open-lakehouse.html"
 season: 25
 episode: 5
@@ -53,4 +53,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/decoding-the-open-lakehouse-sa
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e05-decoding-open-lakehouse.md`
+- `content/podcasts/s25/e05.yaml`

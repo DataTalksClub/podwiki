@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build a Data Engineering Career: Bootcamp Curriculum, SQL Mastery & Interview Prep"
-source_episode: "datatalksclub.github.io/_podcast/data-engineering-career-path-and-skills.md"
+source_episode: "content/podcasts/s08/e08.yaml"
 source_url: "https://datatalks.club/podcast/data-engineering-career-path-and-skills.html"
 season: 8
 episode: 8
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/teaching-data-engineers-jeff-k
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-engineering-career-path-and-skills.md`
+- `content/podcasts/s08/e08.yaml`

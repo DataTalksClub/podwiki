@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Career Playbook: Job Hunt, Portfolios, DALL·E 2 & Overcoming FOMO"
-source_episode: "datatalksclub.github.io/_podcast/how-to-break-into-data-science.md"
+source_episode: "content/podcasts/s09/e05.yaml"
 source_url: "https://datatalks.club/podcast/how-to-break-into-data-science.html"
 season: 9
 episode: 5
@@ -54,16 +54,16 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-scientists-at-work-m%C4%B
 - 27:39 - [Staying Updated: Value of Industry Conferences over Social Media](https://www.youtube.com/watch?v=oUycqtMoYr8&t=1659)
 - 30:11 - [Major Challenge: Communicating Data Science Value to Stakeholders](https://www.youtube.com/watch?v=oUycqtMoYr8&t=1811)
 - 35:31 - [FOMA and Imposter Syndrome: Causes and Coping Strategies](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2131)
-- 40:12 - [Learning a New Framework: Knowing When It''s "Good Enough"](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2412)
+- 40:12 - [Learning a New Framework: Knowing When It's "Good Enough"](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2412)
 - 42:47 - [Preferred Setup: Advantages of In-House Data Science Roles](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2567)
 - 47:33 - [Career Tradeoffs: Generalist Versus Specialist Paths](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2853)
 - 50:32 - [Breaking In: Job-Hunting Strategies for Entry-Level Data Scientists](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3032)
 - 54:31 - [Catching Recruiter Attention: Research, Questions, and Relevant Projects](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3271)
 - 57:09 - [Portfolio Projects: What Hiring Managers Really Look For](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3429)
 - 58:14 - [Real-World Datasets: Using NYC Open Data and Dirty Data Examples](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3494)
-- 1:01:42 - [Degrees vs Experience: When a Master''s or PhD Matters](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3702)
+- 1:01:42 - [Degrees vs Experience: When a Master's or PhD Matters](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3702)
 - 1:04:28 - [Where to Find Misra Online and Recommended Resources](https://www.youtube.com/watch?v=oUycqtMoYr8&t=3868)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/how-to-break-into-data-science.md`
+- `content/podcasts/s09/e05.yaml`

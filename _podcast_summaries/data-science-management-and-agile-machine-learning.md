@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Data Science Management: Agile ML, Debrief Culture, Metrics & Scale to Production"
-source_episode: "datatalksclub.github.io/_podcast/data-science-management-and-agile-machine-learning.md"
+source_episode: "content/podcasts/s13/e06.yaml"
 source_url: "https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html"
 season: 13
 episode: 6
@@ -57,9 +57,9 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-secret-sauce-of-data-scien
 - 44:18 - [Agile for ML: Two-week Sprints, Exploration Tasks and Grooming Practices](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=2658)
 - 45:36 - [Scoping ML Work: Exploration Sprints, Design Stories and Iterative Milestones](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=2736)
 - 49:54 - [Core Manager Skills: Communication, Strategic Clarity and Growth Mindset](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=2994)
-- 54:59 - [POC to Production: Customer-focused Metrics, A/B Testing and Incremental](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=3299)
+- 54:59 - [POC to Production: Customer-focused Metrics, A/B Testing and Incremental Rollout](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=3299)
 - 58:18 - [Resources & Further Reading: Shir's Talks and Blog Posts](https://www.youtube.com/watch?v=gcxP0qRO-MY&t=3498)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-management-and-agile-machine-learning.md`
+- `content/podcasts/s13/e06.yaml`

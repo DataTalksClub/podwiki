@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Algorithmic Trading with Python: Backtesting, Risk Management and Deployment"
-source_episode: "datatalksclub.github.io/_podcast/algorithmic-trading-with-python-and-machine-learning.md"
+source_episode: "content/podcasts/s17/e03.yaml"
 source_url: "https://datatalks.club/podcast/algorithmic-trading-with-python-and-machine-learning.html"
 season: 17
 episode: 3
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/stock-market-analysis-with-pyt
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/algorithmic-trading-with-python-and-machine-learning.md`
+- `content/podcasts/s17/e03.yaml`

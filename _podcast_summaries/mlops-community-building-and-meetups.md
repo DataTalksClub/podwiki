@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "MLOps Community Playbook: Launch, Grow & Retain Meetups, Members, and Contributors"
-source_episode: "datatalksclub.github.io/_podcast/mlops-community-building-and-meetups.md"
+source_episode: "content/podcasts/s02/e12.yaml"
 source_url: "https://datatalks.club/podcast/mlops-community-building-and-meetups.html"
 season: 2
 episode: 12
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-online-tech-communiti
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mlops-community-building-and-meetups.md`
+- `content/podcasts/s02/e12.yaml`

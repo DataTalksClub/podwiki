@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build Data Science Programs, Democratize HPC & Scale Graph Analytics with Arkouda"
-source_episode: "datatalksclub.github.io/_podcast/building-data-science-programs-and-democratizing-high-performance-computing.md"
+source_episode: "content/podcasts/s10/e08.yaml"
 source_url: "https://datatalks.club/podcast/building-data-science-programs-and-democratizing-high-performance-computing.html"
 season: 10
 episode: 8
@@ -51,7 +51,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/leading-data-research-david-ba
 - 13:55 - [Academic Ranks: Assistant, Associate, Full, and Distinguished Professor](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=835)
 - 17:41 - [Career Pathways: PhD, Postdoc, and Faculty Entry](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1061)
 - 19:03 - [Academic CV vs. Industry Resume: Documentation and Expectations](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1143)
-- 24:10 - [Arkouda & ARACHNE: Interactive, Massive-scale Python Analytics and Graph](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1450)
+- 24:10 - [Arkouda & ARACHNE: Interactive, Massive-scale Python Analytics and Graph Tools](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1450)
 - 27:35 - [Backend Performance: Chapel, Supercomputing, and Democratizing HPC](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1655)
 - 29:32 - [Research Lab as Startup: Open Source, Code Release, and Student Output](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1772)
 - 30:30 - [Finding Datasets: Synthetic Data, SNAP, and Industry Collaboration](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1830)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/leading-data-research-david-ba
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-data-science-programs-and-democratizing-high-performance-computing.md`
+- `content/podcasts/s10/e08.yaml`
