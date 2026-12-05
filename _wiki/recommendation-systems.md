@@ -133,6 +133,17 @@ Session context brings recommendation systems close to [[vector databases]],
 [[production search evaluation]],
 and [[information retrieval]].
 
+[[person:migueloteropedrido=>Miguel Otero Pedrido]] describes a production
+recommender as a four-stage pipeline. Candidate generation uses cheap models,
+such as matrix factorization, word2vec-style embeddings, or NLP models that
+predict a session's next item, to pull a broad set of items. Filtering then
+removes duplicates and unsuitable items, such as violent titles for a teenage
+audience. A ranking stage is slower but more accurate, and it orders the
+survivors. In his experiments, gradient-boosted trees often work better for
+learning to rank, though a neural network or transformer can also fit that
+stage. A final business layer can reorder results, for example to promote items
+on sale.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@22:15=>Four-Stage Recommender Pipeline]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@23:57=>Ranking Stage]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@25:36=>Business Layer]]
+
 ## Data Pipelines and Feature Freshness
 
 Recommendations depend on current and historical data at the same time. A
@@ -181,6 +192,31 @@ the recommendation problem closer to a treatment plan than a media feed.
 [[cite:ai-in-healthcare-and-digital-therapeutics=>AI in Healthcare and Digital Therapeutics]].
 It links recommender design to [[data products]]
 and [[data product management]].
+
+For a new catalog with no interaction data, Otero Pedrido starts with a
+content-based approach. Asking users for attributes such as age or color
+preferences, and matching them to item attributes, works before any behavior
+exists. As interactions accumulate, he moves to collaborative filtering, probably
+simple matrix factorization on implicit feedback, which places users and items in
+a shared vector space.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@13:49=>Content-Based Cold Start]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@15:02=>Collaborative Filtering Next]]
+
+For ongoing exploration he favors contextual bandits. A model that learns only
+from its own recommendations forms an echo chamber: clicks on what it showed
+become the preference signal for the next training run, and users stop seeing
+anything new. Randomized exploration breaks that loop. A contextual bandit learns
+how often to route each user's request through each candidate recommender, such
+as a learned ranker, a recency model, or a random one, and updates those
+probabilities in real time.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@15:43=>Echo Chambers]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@19:48=>Contextual Bandits]]
+Most of the feedback is implicit. Users scroll past items or leave them, which is
+far more common than an explicit thumbs-down, so the system has to infer dislikes
+from those signals.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@20:40=>Implicit Feedback]]
+
+Otero Pedrido sees LLMs as useful in recommenders for two jobs. One is generating
+synthetic data. The other is explaining a recommendation in plain language, which
+matters when collaborative filtering only yields a vector with no readable reason.
+He also flags the costs. LLM ranking is expensive, and even with RAG or
+fine-tuning, outputs are not guaranteed to stay inside the catalog, so checks
+remain necessary.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@27:38=>LLMs in Recommenders]]
 
 ## Evaluation and Experimentation
 

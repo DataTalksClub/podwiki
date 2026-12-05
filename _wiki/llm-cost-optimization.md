@@ -112,6 +112,17 @@ deciding that a newer or larger model is worth its cost. A cheaper model can be
 the right choice when the task-specific evaluation remains acceptable.
 [[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@40:12=>Cheaper Models for Routine Work]][[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@48:35=>Measure Before Changing Models]]
 
+Routing is another cost lever. A classifier can decide whether a request needs a
+large model at all, and it can send most traffic to a cheaper path. [[person:migueloteropedrido=>Miguel Otero Pedrido]]
+describes starting with an off-the-shelf decision model to reach production
+quickly, then logging its predictions and training a small BERT-style classifier
+on those labels. At high request volume, a specialized model optimized in a
+Rust-based framework can cut costs heavily compared with calling a large model
+for each request.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@49:59=>Semantic Routing Cost]]
+His general pattern is to let a foundation model supply answers that would
+otherwise need manual annotation from day one, then distill that behavior into an
+in-house model.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@60:44=>Distilling Routing Labels]]
+
 Groq as a low-latency provider offers 1-2 second response times compared to 4-5
 seconds for GPT-4.[[cite:from-game-ai-to-modern-ai-agents=>From Game AI to LLM Agents]]
 Latency directly affects cost because longer inference times consume more compute

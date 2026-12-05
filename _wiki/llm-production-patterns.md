@@ -113,6 +113,19 @@ latency, proprietary data, and IP concerns drive those choices.[[cite:practical-
 Model choice therefore depends on [[AI infrastructure]] and
 [[data governance]], not only on benchmark scores.
 
+[[person:suhassuresha=>Suhas Suresha]] describes a model service that application
+code calls instead of a provider SDK, and argues that routing alone is not enough. The service also has to fail over to
+another provider within the request flow and manage rate limits, so one
+provider's failure does not fail the application.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@27:34=>Building an AI Platform]]
+
+He separates three invocation modes. Synchronous responses suit fast
+classification, streaming suits chat interfaces, and asynchronous polling suits
+long-running deep research jobs that return a status URL.
+Batch execution covers large evaluations and document ingestion.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@51:09=>Building an AI Platform]][[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@53:42=>Building an AI Platform]]
+Durable execution then has to span the services. Retries and failovers belong
+at the model layer, and the gateway needs to retry the user request when the
+orchestration layer fails.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@54:55=>Building an AI Platform]]
+
 ## RAG, Fine-Tuning, and Context
 
 Fine-tuning supports specialization, domain adaptation, tone, and format.

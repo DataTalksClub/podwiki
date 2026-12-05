@@ -73,6 +73,14 @@ benefits, what evidence supports the consultant's claim, and how the rate maps
 to client value. That puts GenAI freelance work next to
 [[ml-consulting-proposals=>ML consulting proposals]], not only next to model building.[[cite:practical-generative-ai-consulting-from-expertise-to-impact@32:07=>Practical Generative AI Consulting]]
 
+Positioning narrows the offer to an industry and an outcome. [[person:tonyzeljkovic=>Tony Zeljkovic]]
+contrasts a pitch as a data engineering consultant, which an e-commerce buyer may
+not map to its goals, with a concrete claim such as 40% more return on a marketing
+budget.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@23:37=>The Data Consultant Playbook From Code to Business Impact]]
+The industry and outcome are found by talking with people in that industry about
+their pain points, reading the publications they use, and learning the terms they
+use in meetings.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@26:28=>The Data Consultant Playbook From Code to Business Impact]][[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@27:34=>The Data Consultant Playbook From Code to Business Impact]]
+
 ## Solo and Agency Forks
 
 Freelancing can stay a one-person lifestyle business when a few good clients,
@@ -237,6 +245,15 @@ loop. Network outreach, LinkedIn messaging, and blog posts compound when the
 message matches the target customer. A blog post can also travel through someone
 else's referral before the consultant ever sees the lead.[[cite:data-consulting-business-pricing-and-client-acquisition@40:55=>Build a Data Consulting Business]].
 
+Platform partner programs are another early channel. Large vendors publish
+implementation-partner paths with certifications and courses, and a partner tier
+can put a consultant in front of the vendor's sales pipeline. [[person:tonyzeljkovic=>Tony Zeljkovic]]
+describes that route as a way to reach clients, since vendors often lack the
+sector expertise needed to bridge their product into a specific industry.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@11:42=>The Data Consultant Playbook From Code to Business Impact]][[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@13:49=>The Data Consultant Playbook From Code to Business Impact]]
+Smaller open-source companies can be approached directly through their founders
+or go-to-market staff. Some pay a referral percentage when a consultant brings them
+a client.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@14:42=>The Data Consultant Playbook From Code to Business Impact]][[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@16:29=>The Data Consultant Playbook From Code to Business Impact]]
+
 Networking for independent work is strongest when it's tied to deep skill and
 visible reliability. The company years can build trusted relationships. The
 strategic asset is being known as the person who can solve the problem, not only
@@ -285,6 +302,13 @@ flexibility risk of being an external consultant instead of an employee.[[cite:d
 That connects pricing to [[ml-consulting-proposals=>ML consulting proposals]]: the quote should explain
 which uncertainty the consultant is absorbing and which discovery still needs
 iterations.
+
+Reserves set how much risk a freelancer can take on. [[person:tonyzeljkovic=>Tony Zeljkovic]]
+suggests one to two years of savings, enough to cover rent and living costs with no
+income, so the freelancer isn't forced to find a client next month.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@51:28=>The Data Consultant Playbook From Code to Business Impact]]
+The same reserve makes it easier to pay for tools and services. He describes losing
+about six months to Dutch tax law and still doing the job worse than his accountant,
+and says the accountant's fee was smaller than the money the accountant recovered for him.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@50:27=>The Data Consultant Playbook From Code to Business Impact]]
 
 Cash flow is a separate risk. Payment delays can come from procurement and
 finance bureaucracy rather than outright non-payment. Larger companies can make

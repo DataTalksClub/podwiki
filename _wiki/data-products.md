@@ -261,6 +261,14 @@ rituals belong in [[Data Product Adoption]]. Narrow wins and behavior-change
 measures belong there too.
 [[cite:last-mile-data-delivery-and-data-product-adoption-modern-data-stack=>Last-Mile Data Delivery]]
 
+Agents are becoming a consumer surface next to dashboards. A modeled production
+layer can back a BI tool, a paid API endpoint, or an MCP server that an agent
+queries. BI tools remain useful where structured reporting matters most, such as
+finance.[[cite:s25e01-engineering-ai-powered-data-products@28:03=>Engineering AI-Powered Data Products]]
+For natural-language questions, a [[text-to-sql=>Text-to-SQL]] layer needs business
+definitions to translate correctly. The guest feeds dbt's generated JSON and HTML
+documentation to the AI as that context.[[cite:s25e01-engineering-ai-powered-data-products@29:27=>Engineering AI-Powered Data Products]]
+
 ## Reliability and Operations
 
 A data product needs operating discipline after launch. DataOps connects data

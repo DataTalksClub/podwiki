@@ -100,6 +100,10 @@ tools and memory, knowledge stores and context engineering. They also include
 planning and outcome-based
 tests.[[cite:building-agentic-ai-engineering-tooling-retrieval-evaluation=>Building Agentic AI Systems]]
 
+[[person:migueloteropedrido=>Miguel Otero Pedrido]] separates the two roles by the work they own. AI engineers build applications on pretrained foundation models, while ML engineers own feature pipelines and model training. Once an ML engineer deploys a model, though, the work looks much like AI engineering. In his own tracking of AI-engineer job postings, the share of companies requiring PyTorch fell from forty percent or more early in the year to below thirty percent.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@41:38=>ML and AI Engineer Boundary]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@43:40=>Job Posting Trend]]
+
+He argues that the strength of both roles has moved to system design. Coding agents can implement a RAG system or a model quickly, but the engineer still decides where a system deploys, whether it runs in streaming or batch, and whether a heuristic or a logistic regression is enough.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@31:02=>Design Over Implementation]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@31:37=>Deployment Decisions]] He warns of comprehension debt, the gap that grows when a team keeps extending a system it does not understand. The system works, but nobody can explain how.[[cite:s25e08-navigating-the-maze-of-production-machine-learning@36:07=>Comprehension Debt]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@36:58=>Losing the Big Picture]]
+
 ## Application Layer Work
 
 AI engineers own the application layer around model behavior. The work is taking

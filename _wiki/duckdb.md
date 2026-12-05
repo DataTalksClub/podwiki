@@ -163,6 +163,13 @@ prototyping and actual pipelines, but tool choice stays secondary to solving the
 client problem.
 [[cite:from-academic-research-to-data-engineering-freelancing=>From Academic Research to Lean Data Consulting]]
 
+Attaching to the source can come before any copy step. [[person:radovanbacovic=>Radovan Bacovic]]
+describes starting with a plain Postgres database, attaching it to DuckDB, and
+joining it with files in object storage so SQL runs without moving the data
+first. The caution is that analytical queries will eventually slow the application
+database. Separating them is the trigger for more infrastructure, not the first
+move.[[cite:s25e01-engineering-ai-powered-data-products@21:28=>Engineering AI-Powered Data Products]][[cite:s25e01-engineering-ai-powered-data-products@23:00=>Engineering AI-Powered Data Products]]
+
 This keeps DuckDB connected to [[Data Pipelines]] rather than isolated as a tool
 preference. Start with the consumer, source behavior, and output. Then decide
 whether local SQL over files is enough or whether the work needs a warehouse,

@@ -100,6 +100,20 @@ serving differently. They may also solve deployment differently. A platform can
 standardize the repeated parts and leave room for use-case-specific code.
 [[cite:building-production-ml-platform-and-mlops-team@17:14=>Production ML Platforms]]
 
+The same build-or-buy question appears for generative AI platforms.
+[[person:suhassuresha=>Suhas Suresha]] argues that a solo founder should not build
+a platform from scratch, but building one teaches what a vendor is doing behind
+the scenes, which makes vendor choices easier to judge. Plug-in points matter
+most: a Postgres-backed vector store can be replaced by Elasticsearch without
+changing the rest of the system, and the same holds for swapping an LLM
+provider.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@21:23=>Building an AI Platform]]
+Buying still has costs. The host notes that integrating a vendor product can take
+as much time as building an in-house tool, which can justify a platform that
+fits the existing ecosystem.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@19:27=>Building an AI Platform]]
+Suresha names lock-in and scale pricing as the tradeoffs of a managed platform,
+using a serverless agent host that becomes expensive at very large customer
+counts as the example.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@20:20=>Building an AI Platform]]
+
 Enablement and adoption matter as much as infrastructure. A platform team earns
 trust by collecting pain points and delivering quick wins. The team improves
 developer experience and measures progress by deployment frequency and

@@ -37,6 +37,24 @@ Framework depth matters more than tool sampling at the learning stage. One
 discussion recommends starting with one known orchestration tool, developing
 depth, and only then comparing alternatives for a specific use case. [[cite:s23e07-understanding-ai-engineer-role=>Understanding the AI Engineer Role]]
 
+[[person:dewangsultania=>Dewang Sultania]] treats the model service as the heart
+of an AI platform. A team building from scratch should build it first, because
+the session, data and workflow services all depend on what goes into and comes out
+of the model.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@06:19=>Model Service First]]
+The session service then decides which chat history, tools and context reach the
+model in a given turn.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@06:57=>Session Service]]
+He also places the orchestrator inside the platform, as the user-facing layer that
+connects those components through a standard SDK rather than wiring each agent by
+hand.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@07:35=>Orchestrator as Platform Layer]]
+
+The orchestration choice is also a build-versus-buy question. Sultania says larger
+enterprises often build to avoid vendor lock-in, while a first application usually
+justifies buying. Even there, abstractions built around frameworks such as
+Pydantic AI or LangGraph are common.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@09:16=>Build Versus Buy]]
+Grigorev recommends implementing the tool-calling loop by hand at least once,
+because one user request becomes many model calls, and Sultania agrees that this
+knowledge helps platform teams judge vendors.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@10:07=>Implement the Tool Loop Once]][[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@10:41=>Judging Vendors]]
+
 Ranjitha Kulkarni gives the production version of that tradeoff. Teams can
 build agent orchestration directly, or they can use libraries and SDKs. The choice
 should follow the workflow's integration and testing needs.
@@ -110,6 +128,16 @@ labels. Human labels calibrate the judge, and production samples detect gaps.
 Ongoing human checks protect against judge drift or bias being replicated in
 production. [[cite:s23e03-future-of-ai-agents@50:18=>The Future of AI Agents]]
 
+Sultania expects the platform to own the eval loop. Teams append to a shared eval
+set, run it on each deployment through smoke or integration tests, report a score,
+and gate deployment on that score. Each team still supplies the inputs, outputs
+and queries its agent should handle.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@28:38=>Platform-Owned Eval Loop]]
+He compares evals to CI/CD for models. Every production failure becomes a test
+case, and without that loop a team has no real release gate.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@22:58=>Production Failures as Tests]]
+Eval sets also need versions. When a new user cohort exposes failures, the earlier
+set stays as the baseline, and the new cohort becomes a new version. A fix for the
+new cohort is then checked against the earlier results too.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@56:32=>Versioned Eval Sets]][[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@57:20=>Regression Against the Old Version]]
+
 ## Monitoring and Feedback
 
 Agent monitoring needs traces, prompts, tool calls, and outcome feedback. The
@@ -127,6 +155,20 @@ Production agent feedback includes explicit signals such as thumbs up or down.
 It also includes implicit signals when users repeat queries or reframe
 questions. Frustration and "why did it do that?" messages identify missing
 cases too.
+
+Tool calls need their own timing and count data. [[person:suhassuresha=>Suhas Suresha]]
+describes coding agents that keep calling tools for up to thirty minutes. Per-call
+traces show which tools run longest and how often one is invoked per query. A
+tool that takes a minute and gets called twenty times is the first optimization
+target, and its description may need rewriting.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@36:01=>Building an AI Platform]][[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@36:19=>Building an AI Platform]]
+Paid external tools belong in the same trace, since an MCP server that charges
+per use adds to the cost of each run.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@48:10=>Building an AI Platform]]
+
+A successful HTTP response does not show that an AI feature helped. Suresha
+argues that teams should sample production requests and score them with
+automated or human scorers. Because traces already exist, the sampled runs can
+show whether the model actually answered the user, and the failures feed
+back into prompt, provider, or orchestration changes.[[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@38:21=>Building an AI Platform]][[cite:s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals@40:14=>Building an AI Platform]]
 
 Those gaps can become evaluation examples, synthetic data, human-labeled data,
 or fine-tuning inputs. [[cite:s23e03-future-of-ai-agents=>The Future of AI Agents]]
@@ -164,6 +206,16 @@ intermediate steps. Governance needs to explain data movement and action
 boundaries. Feedback needs to update both the model-facing evaluation set and
 the workflow rules around the agent.
 [[cite:production-ready-ai-engineering=>Production AI Engineering]][[cite:s23e09-starting-data-conference-data-makers-fest-story@14:03=>AI Observability R&D]]
+
+Attention is an operating constraint too. When many agents run in parallel, the
+operator becomes the bottleneck. [[person:pauldomanski=>Paul Domanski]] built an inbox
+that surfaces only the agents needing a response, because with fast parallel work he
+lost track of what each agent was doing.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@05:18=>Running a Company on a Multi Agent Dispatch System]]
+The same builder turns a code audit into a measuring stick. Findings are queued for
+agents to clear, and a daily report tracks progress toward the audit score. The
+operator watches that trend rather than each individual change.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@48:30=>Running a Company on a Multi Agent Dispatch System]]
+Before adopting an outside idea, he checks its blast radius, meaning whether it could
+break the whole estate, and asks for a cautious version when it could.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@36:37=>Running a Company on a Multi Agent Dispatch System]]
 
 The operating model itself is shifting. A webinar from a long-tenured data
 engineer argues agents are becoming the primary data consumers — machine

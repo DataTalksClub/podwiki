@@ -175,6 +175,63 @@ few-shot examples of human judgments to move an LLM judge toward the desired
 criteria; the number and diversity of examples may matter more than a promise
 of complete agreement.[[cite:s24e04-from-genai-pilots-to-production@33:07=>Judge Alignment]][[cite:s24e04-from-genai-pilots-to-production@33:23=>Few-Shot Judge Examples]]
 
+Error analysis can also work on agent traces rather than single answers. Miguel
+Otero Pedrido annotates a sample of traces, marking whether each one failed or
+hallucinated, and then clusters the failures into groups that share a pattern.
+Each group is represented by one paradigmatic trace, which keeps the evaluation
+set small because every evaluated row costs money. He notes that the clustering
+can use numeric signals such as hallucination scores or failed tool-call counts.
+Hamel Husain called this approach "the revenge of the data scientist."[[cite:s25e08-navigating-the-maze-of-production-machine-learning@51:24=>Error Analysis of Agent Traces]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@53:19=>Representative Trace per Cluster]][[cite:s25e08-navigating-the-maze-of-production-machine-learning@53:42=>Clustering Judge Signals]]
+
+## Calibrating and Refreshing an LLM Judge
+
+Tejas Kumar describes an eval as a fuzzy unit test. The output is
+nondeterministic and the criteria go beyond regular expressions, but the job is
+the same: catch behavior the team did not think to check.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@15:28=>Fuzzy Unit Tests]]
+Word matching breaks down quickly, because a word such as "cannot" appears in
+both refusals and permitted answers. A judge reads the response against policy
+instead.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@18:54=>Word Matching Limits]]
+
+Calibration starts with human labels. Kumar's recipe takes real traffic when a
+product has it, or LLM-generated scenarios when it does not. A trusted reviewer
+labels somewhere between thirty and a hundred samples. The judge is then scored
+against those labels. The reviewers do not see the judge's verdict, because the
+human labels are the standard the judge is measured against.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@24:35=>Golden Dataset Size]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@36:03=>Blind Human Labels]]
+
+Kumar's target for judge-human agreement is about 85 percent. He ties that figure
+to human consistency: a team of support agents agrees with itself at roughly
+that rate, so a judge at that level is about as consistent as people are.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@24:35=>Agreement Target]]
+Agreement that is too high is also a warning sign. A judge that matches every
+labeled case has probably overfit those examples and will miss new ones.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@24:35=>Agreement Above Target]]
+When agreement is low, the usual cause is missing policy or context. The fix is
+more context in the judge prompt, or a judge that retrieves policy and past
+results with tools.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@24:35=>Missing Judge Context]]
+
+Severe cases are pinned into every run rather than weighted. A high-severity
+slice must always pass, and a single failure there blocks the release. The rest
+of the set is held to the agreed rate. Kumar's open-hand and closed-hand split
+makes the same point: some cases can be disputed, but the judge should always
+reject the closed-hand ones, such as adding a recovery email address to an
+account on a customer's request.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@30:14=>Pinned Severe Cases]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@31:43=>Open-Hand and Closed-Hand Evals]]
+Kumar also reports that gating CI/CD on judge runs has value. In his setup, the
+build is red when agreement falls below 85 percent or rises above 95 percent.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@32:59=>Judge Gating in CI]]
+
+Golden sets go stale as users and products change. For production use cases Kumar
+suggests refreshing on a cycle of one to two weeks, depending on sensitivity. For
+high-stakes support he suggests a rolling fourteen-to-twenty-eight-day window with
+human re-review.
+An alert can fire when the newest labeled sample is about a month old.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@28:51=>Refreshing the Golden Set]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@50:36=>Rolling Review Window]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@53:18=>Staleness Alert]]
+A refresh can also push the metric down, because the new cases come from a
+cohort the old set never covered. [[person:dewangsultania=>Dewang Sultania]]
+recommends versioning eval sets. The earlier set keeps its metric, the new
+cohort becomes a new version, and a fix for the new cases must not regress the
+old set.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@56:32=>Versioned Eval Sets]][[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@57:20=>Regression Against the Old Version]]
+
+The metrics answer different questions. Agreement with human reviewers measures
+the judge. The agent is measured by its own outcome, such as customer
+satisfaction or task completion. Kumar's argument is that a weak judge shows up
+in both, and agreement falls first, so it works as an early warning.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@48:43=>Agreement Measures the Judge]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@49:16=>Judge Problems Show in Both Metrics]]
+
 ## Retrieval Boundaries
 
 Teams should triage source-lookup failures without turning this page into the

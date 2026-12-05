@@ -83,6 +83,15 @@ can be risky work with manual steps and long timelines. Production
 delete/rewrite operations are risky too.
 [[cite:big-data-engineer-vs-data-scientist@58:16=>Big Data Engineer vs Data Scientist]][[cite:big-data-engineer-vs-data-scientist@59:29=>Big Data Engineer vs Data Scientist]]
 
+Governance is the other side of the openness argument. [[person:sahilwalia=>Sahil Walia]]
+says Delta commits were largely driven by Databricks, while Iceberg has
+committers from several companies and its founders now work at Databricks. He
+presents Iceberg as a community project under Apache licensing. He also says
+Databricks supports Iceberg, though with some challenges, and he was hesitant to
+say much about Delta given Databricks' investment in it. Those are one
+practitioner's views from a Snowflake architect, not an independent assessment
+of either project's governance.[[cite:s25e05-decoding-open-lakehouse@28:18=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@29:18=>Decoding the Open Lakehouse]]
+
 That's the first practical disagreement. If the team wants portable storage
 across several compute surfaces, the Iceberg case is stronger. If the team
 wants existing Spark work to become auditable and recoverable, the Delta Lake

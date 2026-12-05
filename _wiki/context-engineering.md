@@ -65,6 +65,15 @@ failures. The chunking rule should change when retrieval misses the useful
 passage or when the model receives too much distracting context.
 [[cite:practical-llm-engineering-and-rag@48:20=>Chunking and Context Rot]]
 
+Tool lists add the same kind of noise. Each tool description takes context, and a
+large set can make responses slower and less accurate. [[person:dewangsultania=>Dewang Sultania]]
+suggests treating tool selection like retrieval: index the tool descriptions, match
+them to the query, and evaluate that retrieval step and the generation step
+separately. If retrieval never returns the right tool, the model cannot use
+it.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@34:57=>Tool Selection as Retrieval]]
+The right number of tools depends on the model and the latency budget, so he ties
+the cutoff to representative evals rather than to a fixed count.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@40:19=>Tool Count Tradeoffs]]
+
 ## Long-Context Boundaries
 
 Financial LLM benchmarking adds evaluation evidence for the same boundary.
@@ -85,6 +94,17 @@ each path is reliable. That puts long-context work next to
 [[long-context-llm-evaluation=>long-context LLM evaluation]] and
 [[LLM Evaluation Workflows]].
 [[cite:applied-llm-research-and-career-growth-in-practice@14:54=>Large-Document LLM Strategy]]
+
+Sultania describes lost-in-the-middle as a 2023 finding that models attend more to
+the start and end of a prompt than to its middle. He is not sure how much it still
+holds, since newer models are improving, but the practical advice remains: give
+the model the right context for a query, because that helps accuracy and
+latency.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@58:27=>Lost in the Middle]]
+For debugging, he recommends logging the complete prompt, including tool
+descriptions and loaded skills, for a few representative examples. The logs show
+what the model did not need, such as retriever chunks that miss the question or
+skills loaded into a session that never used them. Removing those is where the
+cost reduction comes from.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@59:08=>Log the Full Prompt]][[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@60:06=>What the Model Did Not Need]]
 
 ## Chunking and Source Structure
 

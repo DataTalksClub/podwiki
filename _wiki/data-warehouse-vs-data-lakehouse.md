@@ -172,6 +172,19 @@ case. The same is true for shared ML tables, lower vendor lock-in, and
 long-lived history.
 [[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101 for Scaling Data Platforms]][[cite:trends-in-modern-data-engineering=>Modern Data Engineering Trends]]
 
+Scale is a weaker trigger than an open-storage requirement. Sahil Walia's rule
+of thumb is that below about ten million records a team should not start with
+Apache Iceberg at all, and a managed offering is the lower-effort route once a
+team does want it.[[cite:s25e05-decoding-open-lakehouse@35:17=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@36:41=>Decoding the Open Lakehouse]]
+The host reached a similar conclusion for his own event and learning-platform
+data, where a separate Postgres database would do until fact tables approach
+that size.[[cite:s25e05-decoding-open-lakehouse@39:18=>Decoding the Open Lakehouse]]
+
+Walia also names two costs of Iceberg for smaller teams. Queries can run slower
+than on a standard engine's native tables, by about 10 to 20 percent in some
+benchmarks, and high-frequency streaming commits can leave more metadata than
+data.[[cite:s25e05-decoding-open-lakehouse@37:19=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@38:27=>Decoding the Open Lakehouse]]
+
 Before choosing, map the workload to the actual consumer because analysts and BI
 users usually point toward warehouse-modeled tables. ML engineers and platform
 engineers may push the architecture toward shared open storage. Product teams

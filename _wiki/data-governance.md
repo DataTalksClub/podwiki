@@ -150,6 +150,16 @@ review, and access controls. Smaller [[data engineering]] teams can start with a
 minimum viable governance strategy and classify the highest-risk or
 highest-value datasets first.[[cite:cloud-data-governance@19:40=>Cloud Data Governance]][[cite:cloud-data-governance@53:21=>Cloud Data Governance]]
 
+Keeping sensitive fields out of the warehouse is a classification decision made
+early. [[person:radovanbacovic=>Radovan Bacovic]] states the default plainly: do
+not put sensitive data into the warehouse unless an analysis needs it. The test
+is whether the analysis needs the identifier itself, such as an email address, or
+only a derived attribute such as a category or email domain.[[cite:s25e01-engineering-ai-powered-data-products@48:39=>Engineering AI-Powered Data Products]]
+Tags carry the same classification forward. They record the source system, the
+business area such as finance, and whether a dataset contains PII.[[cite:s25e01-engineering-ai-powered-data-products@48:04=>Engineering AI-Powered Data Products]]
+For the model-side version of this boundary, see
+[[privacy-engineering-for-ml=>Privacy Engineering for ML]].
+
 ## Catalogs, Lineage, and Ownership
 
 A catalog helps people find data, but it isn't the whole governance program. A
@@ -236,6 +246,13 @@ reviewable way to grant temporary access during an incident, then remove it when
 the investigation ends. This is where governance meets [[GitOps for Data Teams]]:
 access-as-code makes permission changes reviewable, auditable, and easier to
 roll back.[[cite:data-governance-data-access-management=>Data Governance and Data Access Management]]
+
+Least privilege also applies inside the analytics layers. In the same episode's
+layering, the people who build the platform can see everything, while the
+business gets access to the production layer only. Access can be narrowed further
+inside that layer, so one region's analysts see that region's data but not
+salary fields. Encryption at rest and in transit belongs to the same
+baseline.[[cite:s25e01-engineering-ai-powered-data-products@51:00=>Engineering AI-Powered Data Products]][[cite:s25e01-engineering-ai-powered-data-products@51:48=>Engineering AI-Powered Data Products]]
 
 ## Automation and DataOps
 

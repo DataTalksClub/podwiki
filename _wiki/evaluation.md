@@ -217,6 +217,15 @@ It doesn't require one exact trace.
 That connects [[Agent Engineering]], [[Agent Ops]], [[Testing]], and
 [[LLM Evaluation Workflows]].
 
+Teams also disagree about whether the path belongs in the same suite as the
+answer. [[person:tejaskumar=>Tejas Kumar]] wants an eval suite to test end
+behavior: did the agent respond as expected. He keeps latency, looping and tool
+use in a harness concern with its own tests, because those depend on runtime
+conditions that a golden answer does not capture.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@61:12=>Harness Versus Eval]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@62:33=>End Behavior in the Eval Suite]][[cite:s25e09-building-ai-evaluations-you-can-actually-trust@62:53=>Separate Test Suite]]
+The host argued the opposite: the harness is part of the agent, so the whole
+agent should be evaluated, including its trajectory. The two left that question
+open.[[cite:s25e09-building-ai-evaluations-you-can-actually-trust@62:09=>Whole-Agent Evaluation]]
+
 Workshop evidence extends the same picture in two directions. The SWE-bench
 harness scores coding agents inside per-task Docker environments checked out at
 the pre-merge commit, so benchmark results reflect repository-level repair

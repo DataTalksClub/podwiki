@@ -178,6 +178,16 @@ learn what companies were asking about before she finalized the offer. For [[gen
 consulting, client acquisition and offer design moved together rather than
 sequentially. [[cite:practical-generative-ai-consulting-from-expertise-to-impact@41:59=>Generative AI Consulting]]
 
+Some early consulting relationships start with unpaid help. [[person:tonyzeljkovic=>Tony Zeljkovic]]
+began by teaching a colleague to program for about fifteen minutes a day. Her sister
+later needed bioinformatics consulting, and the referral came from that earlier
+generosity rather than a planned sales step.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@57:27=>The Data Consultant Playbook From Code to Business Impact]][[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@58:02=>The Data Consultant Playbook From Code to Business Impact]]
+For a first round of conversations, the same episode suggests asking former
+classmates or colleagues in other roles for five or ten minutes about their work and
+problems.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@34:23=>The Data Consultant Playbook From Code to Business Impact]]
+Its host adds that a mastermind of peers facing the same problems can help more
+than a mentor.[[cite:s25e02-data-consultant-playbook-from-code-to-business-impact@21:42=>The Data Consultant Playbook From Code to Business Impact]]
+
 ## Lean MVP Delivery Comes Before Infrastructure
 
 Orell's delivery habit matters here as practice-building evidence: he turned

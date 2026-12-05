@@ -218,6 +218,16 @@ how code should look and scale.[[cite:s23e01-ai-engineering-skill-stack-agents-l
 Used this way, coding assistants become review targets and learning surfaces,
 not just code printers.
 
+Generated code can run and still miss the design. [[person:philipchristos=>Philip Christos]]
+says AI output gets the job done but has not absorbed the architecture, taste,
+or business context a human brings. He reports that models add unnecessary unit
+tests, extra layers, and dependencies that the business does not
+need.[[cite:s25e04-how-ai-agents-reshaping-modern-work@45:11=>How AI Agents are Reshaping Modern Work]][[cite:s25e04-how-ai-agents-reshaping-modern-work@47:07=>How AI Agents are Reshaping Modern Work]]
+He also argues that a human stays responsible for the output. He compares a
+professional who checks AI work to a driver in a car that is not truly
+autonomous, and notes that a defect in ordinary software often means a short
+outage unless the code is mission critical.[[cite:s25e04-how-ai-agents-reshaping-modern-work@29:24=>How AI Agents are Reshaping Modern Work]][[cite:s25e04-how-ai-agents-reshaping-modern-work@30:04=>How AI Agents are Reshaping Modern Work]]
+
 For software developers adding ML, that review habit belongs with the
 [[software-engineer-to-machine-learning=>software engineer to machine learning]]
 transition. Use

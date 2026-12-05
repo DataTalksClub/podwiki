@@ -175,6 +175,13 @@ and observability stack can include FastAPI, `uv`, and Arize.[[cite:s24e03-from-
 [[AI Engineering]] includes ordinary application engineering rather than only
 model selection. [[ai-coding-tools=>AI coding tools]] bring LLMs into the development workflow.
 
+[[person:philipchristos=>Philip Christos]] attributes the faster pace of AI adoption in
+software engineering to the amount of public data about the work. Engineers publish
+code, discussion, and open-source projects, while accounting and similar work
+stays private. He estimates software engineering might be about half automated
+and most other white-collar work barely one percent, and presents those figures
+as his estimate rather than a measurement.[[cite:s25e04-how-ai-agents-reshaping-modern-work@32:08=>How AI Agents are Reshaping Modern Work]][[cite:s25e04-how-ai-agents-reshaping-modern-work@36:53=>How AI Agents are Reshaping Modern Work]]
+
 ## Production Readiness
 
 A system is production-ready when a team can release it, observe it, explain it,

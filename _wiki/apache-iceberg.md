@@ -36,6 +36,13 @@ files can stay in open storage while engines use shared metadata to read and
 write the data.
 [[cite:trends-in-modern-data-engineering@19:11=>Modern Data Engineering Trends]]
 
+Iceberg's metadata is layered. A top-level metadata file points to the current
+snapshot. Manifest lists record which files changed and how many rows were
+added, and file-level minimum and maximum values let an engine skip files without
+listing object storage on every query. [[person:sahilwalia=>Sahil Walia]] ties
+this design to Netflix's petabyte-scale tables, where a Hive-style directory
+listing made the right files hard to reach.[[cite:s25e05-decoding-open-lakehouse@18:22=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@19:11=>Decoding the Open Lakehouse]]
+
 That makes Iceberg a [[data-engineering-platforms=>platform]] topic, not only a
 file-format topic. Teams still have to name which engines write tables, which
 engines read them, and how jobs create repeatable table changes. If the team is
@@ -52,6 +59,11 @@ raw storage and compute. A catalog maps data to compute, manages access, and may
 also include metadata such as lineage. AWS Glue is one example of this catalog
 layer.
 [[cite:trends-in-modern-data-engineering@21:27=>Modern Data Engineering Trends]][[cite:trends-in-modern-data-engineering@23:41=>Modern Data Engineering Trends]]
+
+The table format and the catalog are separate choices. Iceberg defines how a
+table is laid out and changed. The catalog tracks the latest table state and
+controls access, and Glue, Nessie, or an Iceberg REST catalog can fill that
+role.[[cite:s25e05-decoding-open-lakehouse@44:00=>Decoding the Open Lakehouse]]
 
 An open table format doesn't remove vendor dependency. Vendors can still capture
 value through catalogs, so the dependency boundary moves from files and engines
@@ -81,6 +93,25 @@ serving Delta Lake and moving toward similar Iceberg support.
 That puts Iceberg inside [[modern-data-engineering-trends=>modern data engineering trends]]
 in two settings: governed lakehouses and portable pipelines that still need
 open table semantics.
+
+## Deletes, Compaction, and Small Commits
+
+Iceberg handles deletes at the metadata layer first. A delete file marks
+specific records as removed, and readers combine it with the data files without
+rewriting them. That matters for erasure requests, because the deleted values
+still sit in the physical files until a rewrite removes them. Compaction does
+that rewrite, and [[person:sahilwalia=>Sahil Walia]] says Iceberg handles it
+well.[[cite:s25e05-decoding-open-lakehouse@23:38=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@25:00=>Decoding the Open Lakehouse]]
+
+Orphan files and storage growth are routine maintenance that a managed
+offering can take over. Walia's comparison is paying someone to mow a lawn you
+still own: the data stays yours, and the weekly chore moves
+away.[[cite:s25e05-decoding-open-lakehouse@25:39=>Decoding the Open Lakehouse]]
+
+Frequent commits create their own cost. Each streaming commit adds metadata
+files, so the metadata can grow faster than the Parquet data. Walia's fix is a
+queue such as Kafka with scheduled commits. He advises against Iceberg for small
+datasets with high-frequency commits.[[cite:s25e05-decoding-open-lakehouse@38:27=>Decoding the Open Lakehouse]]
 
 ## Iceberg Scope
 

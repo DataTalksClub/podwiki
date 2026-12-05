@@ -207,6 +207,20 @@ projects can be easier places to learn review norms, while larger projects often
 need discussion before nontrivial changes.
 [[cite:open-source-ml-contributions@29:30=>Contribute to Open Source ML]]
 
+Trust in an open source project is built in stages. [[person:sahilwalia=>Sahil Walia]]
+recommends starting with good first issues, then following the developer mailing
+list to see how the community makes decisions. Contributors then take part in
+proposals and submit pull requests until the community votes on a committer
+role. Committers go on to mentor newer contributors, and he notes that the
+incubating OSI project needs mentors.[[cite:s25e05-decoding-open-lakehouse@55:41=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@56:34=>Decoding the Open Lakehouse]]
+
+AI-assisted pull requests add a maintainer cost. Walia says the Iceberg and OSI
+communities welcome AI-assisted contributions but expect the author to
+understand and own the change. He has seen original authors push back on
+AI-written code, and in his view a flood of low-substance pull requests marks a
+contributor as weak. His suggested use is to ask an AI tool to review a draft or
+propose an approach, while the contributor keeps the project context.[[cite:s25e05-decoding-open-lakehouse@58:08=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@59:04=>Decoding the Open Lakehouse]][[cite:s25e05-decoding-open-lakehouse@59:53=>Decoding the Open Lakehouse]]
+
 ## Hand Off Reproducible Research As A Contribution
 
 Research code often becomes a stronger first contribution when its

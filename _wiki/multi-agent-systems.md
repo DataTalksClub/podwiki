@@ -115,6 +115,23 @@ Reasoning scratchpads are separate from inter-agent communication. An agent may
 use a planning server internally. It normally passes task results to other
 agents rather than exposing every reasoning step. [[cite:from-game-ai-to-modern-ai-agents=>From Game AI to LLM Agents]]
 
+## Dispatch, Account Rotation, and Baton Handoffs
+
+Once several agents share paid capacity, dispatch also decides which agent uses
+which account. [[person:pauldomanski=>Paul Domanski]] runs six Claude accounts and two
+Codex accounts with rules that keep agents from giving the same account to several
+token-heavy agents at once. The rules also make agents use a restricted model's weekly
+allowance before the window closes, and they move an agent to another account when
+its current one nears a limit.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@40:01=>Running a Company on a Multi Agent Dispatch System]][[cite:s25e03-running-company-on-multi-agent-dispatch-system@40:20=>Running a Company on a Multi Agent Dispatch System]]
+The account switch happens by rotating the login in place, so the agent keeps its
+context and its sub-agents.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@40:50=>Running a Company on a Multi Agent Dispatch System]]
+
+Handoffs are automated too. When an agent reaches about 30% of its context window,
+it writes a full handoff for the next agent. The stated reason is that after context
+has churned twice, earlier parts of the session start to degrade. The guest calls the
+threshold partly precautionary.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@41:21=>Running a Company on a Multi Agent Dispatch System]][[cite:s25e03-running-company-on-multi-agent-dispatch-system@42:02=>Running a Company on a Multi Agent Dispatch System]]
+For the context-management side of this, see [[context-engineering=>Context Engineering]].
+
 ## Memory and Context
 
 Multi-agent systems need explicit memory boundaries because each role may see a
@@ -201,6 +218,19 @@ Use a multi-agent system when one agent's planning and tool use become too
 broad to test or reason about as a single role. Memory can create the same
 pressure, but memory alone isn't a reason to add another agent.
 
+[[person:dewangsultania=>Dewang Sultania]] starts from the business problem rather
+than the architecture. A single task, such as ordering a pizza through one
+order function, does not need several agents. Parallel jobs that need different
+tools can justify an orchestrator with subagents. A personal assistant that books
+reservations and manages subscriptions is an example, because the ordering subagent
+should not depend on the reservation subagent.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@42:09=>Start From the Business Problem]][[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@42:59=>Single-Task Rule]]
+In an enterprise setting, an assistant that spans PDF editing and getting documents
+signed has two responsibilities, which is the kind of split that justifies separate
+agents.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@45:55=>Enterprise Split]]
+Grigorev adds the cost of that split: each subagent and the orchestrator needs its own
+eval set. Teams should first ask what single outcome matters most, and only then
+decide whether the extra agents pay for their evaluation work.[[cite:s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent@47:35=>Eval Cost of Each Agent]]
+
 That decision still sits inside product engineering. A vertical finance agent
 can be a full product with a TypeScript UI and FastAPI backend. It may also use
 RAG plus agents. Infrastructure and data pipelines stay in the product.
@@ -210,6 +240,14 @@ Durable workflow tools can provide queues and retries for the agentic world. [[c
 That keeps multi-agent design close to [[ai-engineer-role=>AI Engineer Role]]
 work. Teams still own data and interfaces. They also own tests, traces,
 permissions, and the user-facing product.
+
+Fan-out research is one concrete production pattern. A solo consultant building AI
+operating systems for clients uses a research skill that spawns five or six sub-agents
+on different models. Each gathers public information about a prospect, and the result
+frames the prospect's pain point before a prototype is built.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@18:25=>Running a Company on a Multi Agent Dispatch System]]
+The same builder says a single model working alone on one thread sometimes does
+better than orchestrating many sub-agents, so orchestration is a design choice to test
+rather than a default.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@25:01=>Running a Company on a Multi Agent Dispatch System]]
 
 ## Related Pages
 
