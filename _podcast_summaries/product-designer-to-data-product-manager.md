@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Transition from Design to Data Product Manager: SQL, Customer Discovery & Data Quality"
-source_episode: "datatalksclub.github.io/_podcast/product-designer-to-data-product-manager.md"
+source_episode: "content/podcasts/s06/e04.yaml"
 source_url: "https://datatalks.club/podcast/product-designer-to-data-product-manager.html"
 season: 6
 episode: 4
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-product-manage
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/product-designer-to-data-product-manager.md`
+- `content/podcasts/s06/e04.yaml`

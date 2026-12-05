@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Become an AI Engineer After a Career Break"
-source_episode: "datatalksclub.github.io/_podcast/s23e04-how-to-become-ai-engineer-after-career-break.md"
+source_episode: "content/podcasts/s23/e04.yaml"
 source_url: "https://datatalks.club/podcast/s23e04-how-to-become-ai-engineer-after-career-break.html"
 season: 23
 episode: 4
@@ -50,4 +50,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-become-an-ai-engineer-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e04-how-to-become-ai-engineer-after-career-break.md`
+- `content/podcasts/s23/e04.yaml`

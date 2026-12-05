@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Strategist Guide: Effective Communication to Bridge Data Teams & Management for Data-Driven Growth"
-source_episode: "datatalksclub.github.io/_podcast/data-translator-role-and-data-strategy.md"
+source_episode: "content/podcasts/s03/e04.yaml"
 source_url: "https://datatalks.club/podcast/data-translator-role-and-data-strategy.html"
 season: 3
 episode: 4
@@ -45,7 +45,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/effective-communication-busine
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=gqroEsTyLD0&t=0)
 - 1:31 - [Episode Theme: Bridging Data & Management](https://www.youtube.com/watch?v=gqroEsTyLD0&t=91)
-- 2:30 - [Guest Background: Lior''s data and product journey](https://www.youtube.com/watch?v=gqroEsTyLD0&t=150)
+- 2:30 - [Guest Background: Lior's data and product journey](https://www.youtube.com/watch?v=gqroEsTyLD0&t=150)
 - 4:08 - [Role Defined: Data strategist as translator between business and tech](https://www.youtube.com/watch?v=gqroEsTyLD0&t=248)
 - 7:46 - [Communication Tactics: Proactive alerts to maintain data trust](https://www.youtube.com/watch?v=gqroEsTyLD0&t=466)
 - 10:48 - [Forecast Transparency: Confidence intervals and QA dashboards](https://www.youtube.com/watch?v=gqroEsTyLD0&t=648)
@@ -66,8 +66,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/effective-communication-busine
 - 51:36 - [Book Overview: Purpose of "Data is Like a Plate of Hummus"](https://www.youtube.com/watch?v=gqroEsTyLD0&t=3096)
 - 53:20 - [Strategy Foundations: Build a stable data ground before models](https://www.youtube.com/watch?v=gqroEsTyLD0&t=3200)
 - 55:49 - [Data Chaos: Clearing requests, educating users, and leading growth](https://www.youtube.com/watch?v=gqroEsTyLD0&t=3349)
-- 57:40 - [Resources & Contact: Lior''s LinkedIn, Twitter, and podcast](https://www.youtube.com/watch?v=gqroEsTyLD0&t=3460)
+- 57:40 - [Resources & Contact: Lior's LinkedIn, Twitter, and podcast](https://www.youtube.com/watch?v=gqroEsTyLD0&t=3460)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-translator-role-and-data-strategy.md`
+- `content/podcasts/s03/e04.yaml`

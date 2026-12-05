@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Production ML Platforms: Infrastructure, Workflows, Teams & Governance That Scale"
-source_episode: "datatalksclub.github.io/_podcast/building-production-ml-platform-and-mlops-team.md"
+source_episode: "content/podcasts/s14/e08.yaml"
 source_url: "https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html"
 season: 14
 episode: 8
@@ -67,11 +67,11 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-scratch-to-success-buildi
 - 42:48 - [Metadata & Lineage: Reproducibility, artifact logging, and tracking](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=2568)
 - 45:50 - [Data Governance: GDPR implications of logging and dataset storage](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=2750)
 - 47:08 - [Business-First Strategy: Models before heavy platform investment](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=2828)
-- 49:19 - [Parallelization Strategy: Building minimal platform pieces alongside use](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=2959)
+- 49:19 - [Parallelization Strategy: Building minimal platform pieces alongside use cases](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=2959)
 - 51:41 - [MLOps Skill Focus: When platform engineers should learn model internals](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=3101)
 - 54:15 - [API Design & Logging: Unified prediction schemas for monitoring and analytics](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=3255)
 - 57:32 - [Learning Resources: Books, practical projects, and MLOps training](https://www.youtube.com/watch?v=CB1YIsxQRtc&t=3452)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-production-ml-platform-and-mlops-team.md`
+- `content/podcasts/s14/e08.yaml`

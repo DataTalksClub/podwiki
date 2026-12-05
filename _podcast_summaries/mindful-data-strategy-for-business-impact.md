@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Mindful Data Strategy for Business Impact: Wabi-Sabi Approach, Data Trust & Maintenance-Innovation Balance"
-source_episode: "datatalksclub.github.io/_podcast/mindful-data-strategy-for-business-impact.md"
+source_episode: "content/podcasts/s21/e02.yaml"
 source_url: "https://datatalks.club/podcast/mindful-data-strategy-for-business-impact.html"
 season: 21
 episode: 2
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-rebuild-data-trust-mind
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mindful-data-strategy-for-business-impact.md`
+- `content/podcasts/s21/e02.yaml`

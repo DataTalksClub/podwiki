@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "DataOps for Data Engineering: Automation, Observability, CI/CD & Reliable ML Deployments"
-source_episode: "datatalksclub.github.io/_podcast/dataops-for-data-engineering.md"
+source_episode: "content/podcasts/s18/e09.yaml"
 source_url: "https://datatalks.club/podcast/dataops-for-data-engineering.html"
 season: 18
 episode: 9
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/dataops-observability-and-the-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/dataops-for-data-engineering.md`
+- `content/podcasts/s18/e09.yaml`

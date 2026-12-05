@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Engineering AI-Powered Data Products"
-source_episode: "datatalksclub.github.io/_podcast/s25e01-engineering-ai-powered-data-products.md"
+source_episode: "content/podcasts/s25/e01.yaml"
 source_url: "https://datatalks.club/podcast/s25e01-engineering-ai-powered-data-products.html"
 season: 25
 episode: 1
@@ -55,4 +55,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/engineering-ai-powered-data-pr
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e01-engineering-ai-powered-data-products.md`
+- `content/podcasts/s25/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Kaggle Grandmaster to Production ML: Competition Rigor, System Design & Large-Scale Education"
-source_episode: "datatalksclub.github.io/_podcast/kaggle-grandmaster-to-production-ml-and-education.md"
+source_episode: "content/podcasts/s20/e02.yaml"
 source_url: "https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html"
 season: 20
 episode: 2
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/competitive-machine-leaning-an
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/kaggle-grandmaster-to-production-ml-and-education.md`
+- `content/podcasts/s20/e02.yaml`

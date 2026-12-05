@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Actionable Biohacks to Boost Productivity: Sleep, Circadian Light, Dopamine & Habits"
-source_episode: "datatalksclub.github.io/_podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.md"
+source_episode: "content/podcasts/s13/e03.yaml"
 source_url: "https://datatalks.club/podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.html"
 season: 13
 episode: 3
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/biohacking-for-data-scientists
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.md`
+- `content/podcasts/s13/e03.yaml`

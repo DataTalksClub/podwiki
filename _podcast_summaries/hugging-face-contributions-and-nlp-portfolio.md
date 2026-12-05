@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Contribute to Hugging Face & Build an NLP Portfolio: Open Source, Datasets, Spaces"
-source_episode: "datatalksclub.github.io/_podcast/hugging-face-contributions-and-nlp-portfolio.md"
+source_episode: "content/podcasts/s09/e06.yaml"
 source_url: "https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html"
 season: 9
 episode: 6
@@ -62,11 +62,11 @@ apple_url: "https://podcasts.apple.com/us/podcast/developer-advocacy-engineer-fo
 - 33:23 - [Handling PR Rejections: Discussions, Design Decisions, and Unit Tests](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=2003)
 - 38:02 - [NLP Learning Resources: Courses, spaCy, Keras Examples, and Transfer Learning](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=2282)
 - 43:01 - [Beginner NLP Projects: Sentiment Analysis and Classification Tasks](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=2581)
-- 51:12 - [Portfolio Advice: Deploying Demos with Streamlit, Gradio, and Hugging Face](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=3072)
+- 51:12 - [Portfolio Advice: Deploying Demos with Streamlit, Gradio, and Hugging Face Spaces](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=3072)
 - 55:49 - [Content Creation: Twitch Streaming and Podcast Plans](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=3349)
 - 57:42 - [Contact & Community: Slack, Twitter, and DataTalks.club Outreach](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=3462)
 - 58:14 - [Personal Anecdote: Mario Kart at Hugging Face](https://www.youtube.com/watch?v=SnEYvF-Ztb8&t=3494)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/hugging-face-contributions-and-nlp-portfolio.md`
+- `content/podcasts/s09/e06.yaml`

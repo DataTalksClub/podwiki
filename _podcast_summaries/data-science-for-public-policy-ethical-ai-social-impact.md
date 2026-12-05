@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science for Public Policy — Ethical AI, Climate Justice & Impact Projects"
-source_episode: "datatalksclub.github.io/_podcast/data-science-for-public-policy-ethical-ai-social-impact.md"
+source_episode: "content/podcasts/s10/e01.yaml"
 source_url: "https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html"
 season: 10
 episode: 1
@@ -62,11 +62,11 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-science-for-social-impact
 - 46:25 - [Public Sector Roles: Chief Data Scientist and Government Data Strategy](https://www.youtube.com/watch?v=xWC1HAfekRk&t=2785)
 - 48:19 - [Getting Started: Volunteer Projects, SDGs & Finding a Cause](https://www.youtube.com/watch?v=xWC1HAfekRk&t=2899)
 - 51:23 - [Project Marketplaces & Career Advice: DSSG Projects and 80,000 Hours](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3083)
-- 54:16 - [Research Applications: Satellite Imagery for Poverty Estimation & Census](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3256)
+- 54:16 - [Research Applications: Satellite Imagery for Poverty Estimation & Census Gaps](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3256)
 - 56:22 - [Community Discussion: Ethics in AI Coffee Chats and Emerging Debates](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3382)
 - 58:06 - [Connect with Christine: Website, LinkedIn & Twitter](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3486)
 - 58:23 - [Episode Wrap-up & Resource Links](https://www.youtube.com/watch?v=xWC1HAfekRk&t=3503)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-for-public-policy-ethical-ai-social-impact.md`
+- `content/podcasts/s10/e01.yaml`

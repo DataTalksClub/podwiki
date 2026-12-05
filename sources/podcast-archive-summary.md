@@ -5,9 +5,9 @@ Use it before opening full podcast source files.
 
 ## Counts
 
-- Episodes: 215
+- Episodes: 216
 - People: 459
-- Topic candidates: 1094
+- Topic candidates: 1105
 
 ## Episode Summaries
 
@@ -15,11 +15,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html)
 - Original episode: https://datatalks.club/podcast/data-team-roles.html
-- Source file: `datatalksclub.github.io/_podcast/data-team-roles.md`
+- Source file: `content/podcasts/s01/e01.yaml`
 - Guests: [Alexey Grigorev](https://datatalks.club/people/alexeygrigorev.html)
 - Source topics: team building, data teams, data science, machine learning, data analysis, data engineering, MLOps, product management, leadership
 - Topic candidates: data teams, machine learning, mlops, team building, data science, data analysis, data engineering, product management, leadership, roles data team
-- Short summary: Chapter-derived summary: Podcast Introduction; Topic Introduction: Roles in a Data Team; About Alexey; Overview of the Roles.
+- Short summary: Alexey Grigorev uses an automatic listing-categorization project to explain how product managers, analysts, data scientists, data engineers, ML engineers, and MLOps engineers divide responsibilities and collaborate to ship useful ML products.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=UukjwSIAnpw&t=0)
   - 1:56 - [Topic Introduction: Roles in a Data Team](https://www.youtube.com/watch?v=UukjwSIAnpw&t=116)
@@ -41,7 +41,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/crisp-dm.html](https://datatalks.club/podcast/crisp-dm.html)
 - Original episode: https://datatalks.club/podcast/crisp-dm.html
-- Source file: `datatalksclub.github.io/_podcast/crisp-dm.md`
+- Source file: `content/podcasts/s01/e02.yaml`
 - Guests: [Alexey Grigorev](https://datatalks.club/people/alexeygrigorev.html)
 - Source topics: data science, machine learning, project management
 - Topic candidates: data science, machine learning, project management, recap roles data, roles data team, example auto-categorization marketplace, auto-categorization marketplace listings, iteration continuous improvement, data collection quality, recap roles
@@ -66,7 +66,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html)
 - Original episode: https://datatalks.club/podcast/building-data-team.html
-- Source file: `datatalksclub.github.io/_podcast/building-data-team.md`
+- Source file: `content/podcasts/s01/e03.yaml`
 - Guests: [Dat Tran](https://datatalks.club/people/dattran.html)
 - Source topics: leadership, team building, machine learning, MLOps, startup
 - Topic candidates: machine learning, team building, leadership, mlops, startup, open source, career transition, data teams, data science, hiring
@@ -92,7 +92,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html)
 - Original episode: https://datatalks.club/podcast/get-data-scientist-job.html
-- Source file: `datatalksclub.github.io/_podcast/get-data-scientist-job.md`
+- Source file: `content/podcasts/s01/e04.yaml`
 - Guests: [Luke Whipps](https://datatalks.club/people/lukewhipps.html)
 - Source topics: data science, career growth, job search
 - Topic candidates: data science, career growth, job search, machine learning, hiring, portfolio, search, data scientist, luke whipps recruiter, decade data analytics
@@ -118,7 +118,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html)
 - Original episode: https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html
-- Source file: `datatalksclub.github.io/_podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.md.md`
+- Source file: `content/podcasts/s01/e05.yaml`
 - Guests: [Rahul Jain](https://datatalks.club/people/rahuljain.html)
 - Source topics: mentoring, career development, career transition, leadership, data engineering
 - Topic candidates: data engineering, leadership, mentoring, career development, career transition, cold outreach, career journey mining, journey mining engineering, mining engineering data, engineering data engineering
@@ -144,7 +144,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html)
 - Original episode: https://datatalks.club/podcast/technical-writing-for-data-scientists.html
-- Source file: `datatalksclub.github.io/_podcast/technical-writing-for-data-scientists.md`
+- Source file: `content/podcasts/s02/e01.yaml`
 - Guests: [Eugene Yan](https://datatalks.club/people/eugeneyan.html)
 - Source topics: software engineering, tools, practices, communication, career transition
 - Topic candidates: career transition, software engineering, tools, practices, communication, technical writing, career growth, data science, portfolio, career transition psychology
@@ -170,22 +170,22 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html)
 - Original episode: https://datatalks.club/podcast/devrel-data-science-open-source-tools.html
-- Source file: `datatalksclub.github.io/_podcast/devrel-data-science-open-source-tools.md`
+- Source file: `content/podcasts/s02/e02.yaml`
 - Guests: [Elle O'Brien](https://datatalks.club/people/elleobrien.html)
 - Source topics: developer relations, data science, machine learning, open-source
 - Topic candidates: data science, developer relations, machine learning, open source, career growth, hiring, portfolio, rag, reproducibility, search
 - Short summary: How do you practice developer relations for data science while balancing reproducibility, community growth, and content strategy? In this episode, Elle O’Brien — a data scientist at Iterative (working on DVC and CML) and a lecturer at the University of Michigan with a PhD in neuroscience and computational modeling from UW — walks through practical DevRel for data-focused tools and teaching.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=0)
-  - 2:57 - [Introduction: Developer Advocacy for Data Science — Elle O''Brien (Iterative,](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=177)
+  - 2:57 - [Introduction: Developer Advocacy for Data Science — Elle O'Brien (Iterative, DVC, CML)](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=177)
   - 4:10 - [Background: Neuroscience research, PhD, and computational modeling](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=250)
   - 7:50 - [Teaching focus: Applied Data Science curriculum & research reproducibility](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=470)
   - 9:33 - [Career pivot: Viral StyleGAN project to DevRel role at Iterative](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=573)
   - 12:20 - [Role scope: product work, CML, docs, PRs, videos, and hiring](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=740)
   - 15:02 - [Prioritization as a solo DevRel: scheduling releases vs evergreen content](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=902)
-  - 16:44 - [Release promotion: real-time engagement on Hacker News, Reddit, and social](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1004)
+  - 16:44 - [Release promotion: real-time engagement on Hacker News, Reddit, and social media](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1004)
   - 17:54 - [Managing toxicity: choosing communities and setting boundaries](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1074)
-  - 19:47 - [DevRel job realities: content creation, community management, and support](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1187)
+  - 19:47 - [DevRel job realities: content creation, community management, and support trade-offs](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1187)
   - 23:51 - [Community feedback: being the product signal and user insight channel](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1431)
   - 26:01 - [Community metrics: signals, analytics, and full-time analysis potential](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1561)
   - 27:04 - [Role distinctions: DevRel, developer advocate, and evangelist explained](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1624)
@@ -196,7 +196,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html)
 - Original episode: https://datatalks.club/podcast/open-source-ml-contributions.html
-- Source file: `datatalksclub.github.io/_podcast/open-source-ml-contributions.md`
+- Source file: `content/podcasts/s02/e03.yaml`
 - Guests: [Vincent Warmerdam](https://datatalks.club/people/vincentwarmerdam.html)
 - Source topics: open-source, data science, career development, contributing, machine learning, tools
 - Topic candidates: open source, data science, career development, contributing, machine learning, tools, career growth, hiring, rag, search
@@ -206,7 +206,7 @@ Use it before opening full podcast source files.
   - 1:10 - [Guest Background: From Design Student to Data Scientist](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=70)
   - 4:20 - [Career Pivot: Teaching, Consulting, and Early AI Courses](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=260)
   - 6:10 - [Role Explained: Research Advocate Responsibilities](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=370)
-  - 8:00 - [Company Overview: Rasa''s Open Source Conversational AI](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=480)
+  - 8:00 - [Company Overview: Rasa's Open Source Conversational AI](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=480)
   - 9:30 - [Defining Open Source: Pragmatism and Community Reciprocity](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=570)
   - 11:45 - [Common Mistakes: Publishing to PyPI Prematurely](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=705)
   - 13:10 - [Origin Stories: How Small Tools and Curiosity Spark Projects](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=790)
@@ -218,11 +218,11 @@ Use it before opening full podcast source files.
   - 24:10 - [Community Stewardship: Contribution Guides and Polite Interaction](https://www.youtube.com/watch?v=IxV9EH-tphQ&t=1450)
   - 9 more chapter clips in the source file.
 
-### Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining
+### MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining
 
 - Local page: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html)
 - Original episode: https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-kubeflow-model-monitoring.md`
+- Source file: `content/podcasts/s02/e04.yaml`
 - Guests: [Theofilos Papapanagiotou](https://datatalks.club/people/theofilospapapanagiotou.html)
 - Source topics: MLOps, machine learning, production, tools
 - Topic candidates: mlops, machine learning, production, tools, ml engineering, open source, dataops, model monitoring, orchestration, search
@@ -248,7 +248,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html)
 - Original episode: https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-feature-stores-feature-stores-feast-tecton.md`
+- Source file: `content/podcasts/s02/e05.yaml`
 - Guests: [Willem Pienaar](https://datatalks.club/people/willempienaar.html)
 - Source topics: machine learning, MLOps, feature stores, tools
 - Topic candidates: feature stores, mlops, machine learning, tools, feature store, ml platform, rag, retrieval, use cases, feature stores mlops
@@ -274,7 +274,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-decision-optimization.html](https://datatalks.club/podcast/machine-learning-decision-optimization.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-decision-optimization.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-decision-optimization.md`
+- Source file: `content/podcasts/s02/e06.yaml`
 - Guests: [Dan Becker](https://datatalks.club/people/danbecker.html)
 - Source topics: machine learning, decision optimization
 - Topic candidates: machine learning, decision optimization, data science, software engineering, search, use case, dan becker decision, becker decision optimization, gap machine learning, machine learning predictions
@@ -300,7 +300,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html)
 - Original episode: https://datatalks.club/podcast/data-science-career-abc-framework.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-career-abc-framework.md`
+- Source file: `content/podcasts/s02/e07.yaml`
 - Guests: [Danny Ma](https://datatalks.club/people/dannyma.html)
 - Source topics: career transition, data science, machine learning, data analysis
 - Topic candidates: data science, machine learning, career transition, data analysis, ml engineering, data engineering, experimentation, leadership, mlops, portfolio
@@ -326,7 +326,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/personal-brand-for-data-professionals.html](https://datatalks.club/podcast/personal-brand-for-data-professionals.html)
 - Original episode: https://datatalks.club/podcast/personal-brand-for-data-professionals.html
-- Source file: `datatalksclub.github.io/_podcast/personal-brand-for-data-professionals.md`
+- Source file: `content/podcasts/s02/e08.yaml`
 - Guests: [Admond Lee Kin Lim](https://datatalks.club/people/admondleekinlim.html)
 - Source topics: personal brand, career growth, monetization
 - Topic candidates: personal brand, career growth, monetization, data science, personal brand defined, brand defined purpose, defined purpose positioning, online presence first, presence first steps, first steps mindset
@@ -352,33 +352,33 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html](https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html)
 - Original episode: https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html
-- Source file: `datatalksclub.github.io/_podcast/make-money-with-machine-learning-roles-skills.md`
+- Source file: `content/podcasts/s02/e09.yaml`
 - Guests: [Vin Vashishta](https://datatalks.club/people/vinvashishta.html)
 - Source topics: machine learning, monetization, product management, strategy
 - Topic candidates: machine learning, product management, monetization, strategy, data science, experimentation, mlops, search, ml strategy, ml product
 - Short summary: How do you turn machine learning models into recurring revenue—ARR and MRR—rather than just a cost center? In this episode, Vin Vashishta, an applied ML practitioner and engineer strategist who has brought products to market with ARR in the $100’s of millions, breaks down practical steps to monetize machine learning.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=0)
-  - 3:30 - [Career & technical background: Vin Vashishta''s journey in ML and strategy](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=210)
+  - 3:30 - [Career & technical background: Vin Vashishta's journey in ML and strategy](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=210)
   - 7:57 - [Monetize machine learning: why revenue focus drives ML strategy](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=477)
   - 12:07 - [ARR & MRR: translating models into C-suite revenue metrics](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=727)
   - 15:59 - [Revenue vs. cost-savings: business model metrics for ML products](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=959)
   - 20:15 - [Team capabilities for monetizing ML: three core roles overview](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=1215)
   - 26:58 - [Machine learning research: artifacts, datasets, and experimental process](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=1618)
-  - 29:18 - [Category creation with ML: examples and market entry (Amazon, Google, Stitch](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=1758)
+  - 29:18 - [Category creation with ML: examples and market entry (Amazon, Google, Stitch Fix)](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=1758)
   - 33:57 - [Startups: the "angry users + data scientists" product recipe](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=2037)
-  - 36:10 - [Research skillset: hypothesis design, experimentation, explainability & advanced](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=2170)
+  - 36:10 - [Research skillset: hypothesis design, experimentation, explainability & advanced math](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=2170)
   - 43:28 - [Product management for ML: translating strategy into researchable use cases](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=2608)
   - 48:54 - [Product manager ecosystem: gated decisions, feasibility studies and stakeholders](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=2934)
   - 50:53 - [Career paths into ML product management: backgrounds and upskilling routes](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=3053)
-  - 54:50 - [Machine learning architecture: platform vision, cost estimation and production](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=3290)
+  - 54:50 - [Machine learning architecture: platform vision, cost estimation and production path](https://www.youtube.com/watch?v=xCjzA_8S4kI&t=3290)
   - 7 more chapter clips in the source file.
 
 ### Public Speaking for Data Scientists: Master AI Evangelism, Storytelling & Keynotes
 
 - Local page: [https://datatalks.club/podcast/public-speaking-for-data-scientists.html](https://datatalks.club/podcast/public-speaking-for-data-scientists.html)
 - Original episode: https://datatalks.club/podcast/public-speaking-for-data-scientists.html
-- Source file: `datatalksclub.github.io/_podcast/public-speaking-for-data-scientists.md`
+- Source file: `content/podcasts/s02/e10.yaml`
 - Guests: [Ben Taylor](https://datatalks.club/people/bentaylor.html)
 - Source topics: developer relations, public speaking, career growth
 - Topic candidates: career growth, public speaking, developer relations, data science, ai evangelism, ben taylor ai, taylor ai evangelist, ai evangelist datarobot, mindset improvement practice, improvement practice public
@@ -404,7 +404,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html)
 - Original episode: https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html
-- Source file: `datatalksclub.github.io/_podcast/dataops-principles-and-scalable-data-platforms.md`
+- Source file: `content/podcasts/s02/e11.yaml`
 - Guests: [Lars Albertsson](https://datatalks.club/people/larsalbertsson.html)
 - Source topics: DataOps, data engineering, MLOps
 - Topic candidates: dataops, mlops, data engineering, data mesh, data teams, orchestration, rag, reproducibility, data lake, use cases
@@ -430,7 +430,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mlops-community-building-and-meetups.html](https://datatalks.club/podcast/mlops-community-building-and-meetups.html)
 - Original episode: https://datatalks.club/podcast/mlops-community-building-and-meetups.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-community-building-and-meetups.md`
+- Source file: `content/podcasts/s02/e12.yaml`
 - Guests: [Demetrios Brinkmann](https://datatalks.club/people/demetriosbrinkmann.html)
 - Source topics: MLOps, community building
 - Topic candidates: mlops, community building, origin story launching, story launching mlops, launching mlops community, pivot meetups turning, meetups turning events, early hosting lessons, hosting lessons interview, lessons interview craft
@@ -456,7 +456,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
 - Original episode: https://datatalks.club/podcast/project-manager-to-data-scientist.html
-- Source file: `datatalksclub.github.io/_podcast/project-manager-to-data-scientist.md`
+- Source file: `content/podcasts/s03/e01.yaml`
 - Guests: [Ksenia Legostay](https://datatalks.club/people/ksenialegostay.html)
 - Source topics: career transition, project management, data science, career growth, job search, tools, production
 - Topic candidates: data science, job search, project management, career transition, career growth, tools, production, machine learning, portfolio, search
@@ -482,7 +482,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html](https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html)
 - Original episode: https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html
-- Source file: `datatalksclub.github.io/_podcast/analytics-to-data-science-with-kaggle-portfolio.md`
+- Source file: `content/podcasts/s03/e02.yaml`
 - Guests: [Andrada Olteanu](https://datatalks.club/people/andradaolteanu.html)
 - Source topics: career transition, analytics, data science
 - Topic candidates: data science, career transition, analytics, job search, machine learning, hiring, portfolio, search, kaggle notebooks, transitioning analytics data
@@ -491,7 +491,7 @@ Use it before opening full podcast source files.
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=ixmTewD5Waw&t=0)
   - 1:37 - [Episode Overview: Transitioning from Analytics to Data Science](https://www.youtube.com/watch?v=ixmTewD5Waw&t=97)
   - 2:10 - [Career Path: Statistics Degree → Avon Data Analyst → Master’s → Data Scientist](https://www.youtube.com/watch?v=ixmTewD5Waw&t=130)
-  - 5:21 - [Recommended Course: Python for Data Science & Machine Learning (Jose Portilla,](https://www.youtube.com/watch?v=ixmTewD5Waw&t=321)
+  - 5:21 - [Recommended Course: Python for Data Science & Machine Learning (Jose Portilla, Udemy)](https://www.youtube.com/watch?v=ixmTewD5Waw&t=321)
   - 8:18 - [Kaggle Introduction: First Encounters and Community Motivation](https://www.youtube.com/watch?v=ixmTewD5Waw&t=498)
   - 9:43 - [Kaggle Notebooks: Iowa House Prices, Hyperparameter Tuning & Model Improvement](https://www.youtube.com/watch?v=ixmTewD5Waw&t=583)
   - 14:26 - [Project-Based Learning: Kaggle as Primary Practice Environment](https://www.youtube.com/watch?v=ixmTewD5Waw&t=866)
@@ -508,7 +508,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
 - Original episode: https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html
-- Source file: `datatalksclub.github.io/_podcast/data-quality-data-observability-data-reliability.md`
+- Source file: `content/podcasts/s03/e03.yaml`
 - Guests: [Barr Moses](https://datatalks.club/people/barrmoses.html)
 - Source topics: MLOps, data observability
 - Topic candidates: data observability, mlops, data quality, open source, data engineering, reducing false positives, bad data, reducing false, false positives, profile barr moses
@@ -520,7 +520,7 @@ Use it before opening full podcast source files.
   - 6:56 - [Observability Origins: DevOps pillars (metrics, logs, traces)](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=416)
   - 9:49 - [Batch Data Challenges: Why data observability differs from app monitoring](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=589)
   - 13:40 - [Silent Failures: Invisible data quality incidents and model drift](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=820)
-  - 16:38 - [Five Pillars of Data Observability: Freshness, Volume, Distribution, Schema,](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=998)
+  - 16:38 - [Five Pillars of Data Observability: Freshness, Volume, Distribution, Schema, Lineage](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=998)
   - 19:10 - [Schema Change Case Study: Downstream breakage and missed notifications](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1150)
   - 21:57 - [Good Pipelines, Bad Data: Need for engineering and data observability](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1317)
   - 24:31 - [Monitoring vs Observability: Detection versus diagnosis](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1471)
@@ -530,11 +530,37 @@ Use it before opening full podcast source files.
   - 38:14 - [SLA Automation: Inferring thresholds from historical data](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=2294)
   - 9 more chapter clips in the source file.
 
+### Data Strategist Guide: Effective Communication to Bridge Data Teams & Management for Data-Driven Growth
+
+- Local page: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
+- Original episode: https://datatalks.club/podcast/data-translator-role-and-data-strategy.html
+- Source file: `content/podcasts/s03/e04.yaml`
+- Guests: [Lior Barak](https://datatalks.club/people/liorbarak.html)
+- Source topics: data strategy, communication, project management, leadership, data teams
+- Topic candidates: data strategy, data teams, communication, project management, leadership, theme bridging data, bridging data management, lior data product, data product journey, role defined data
+- Short summary: How do you bridge the gap between data teams and management so analytics actually drives growth? In this episode, Lior Barak — author of Data is Like a Plate of Hummus, co-host of WHAT the Data?! and founder of Tale About Data with 12+ years building data teams — lays out the role of a data translator: a product-minded strategist who converts technical outputs into business-aligned action.
+- Chapter summary:
+  - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=gqroEsTyLD0&t=0)
+  - 1:31 - [Episode Theme: Bridging Data & Management](https://www.youtube.com/watch?v=gqroEsTyLD0&t=91)
+  - 2:30 - [Guest Background: Lior's data and product journey](https://www.youtube.com/watch?v=gqroEsTyLD0&t=150)
+  - 4:08 - [Role Defined: Data strategist as translator between business and tech](https://www.youtube.com/watch?v=gqroEsTyLD0&t=248)
+  - 7:46 - [Communication Tactics: Proactive alerts to maintain data trust](https://www.youtube.com/watch?v=gqroEsTyLD0&t=466)
+  - 10:48 - [Forecast Transparency: Confidence intervals and QA dashboards](https://www.youtube.com/watch?v=gqroEsTyLD0&t=648)
+  - 13:15 - [Translator Profiles: Product-minded data advocates for alignment](https://www.youtube.com/watch?v=gqroEsTyLD0&t=795)
+  - 14:20 - [Embedment: Sitting with business to learn workflows and needs](https://www.youtube.com/watch?v=gqroEsTyLD0&t=860)
+  - 17:33 - [Data-led Growth: Using data to improve recruitment, marketing, and ops](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1053)
+  - 20:25 - [Overcoming Resistance: Hackathons and side projects to prove value](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1225)
+  - 23:54 - [Lean Delivery: MVPs, iterative development, and scaling with OKRs](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1434)
+  - 26:17 - [Prototype-first: Embrace imperfect code to validate solutions](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1577)
+  - 29:19 - [Handover Strategy: Creating ownership for productionization](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1759)
+  - 32:42 - [Value over Aesthetics: Message clarity beats polish in early stages](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1962)
+  - 10 more chapter clips in the source file.
+
 ### Data Science Interview Guide: CV Optimization, Take-Home Projects, Mock Interviews & Negotiation
 
 - Local page: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
 - Original episode: https://datatalks.club/podcast/data-science-interview-and-cv-guide.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-interview-and-cv-guide.md`
+- Source file: `content/podcasts/s03/e05.yaml`
 - Guests: [Oleg Novikov](https://datatalks.club/people/olegnovikov.html)
 - Source topics: data science, software engineering, machine learning, career growth, career transition, job search
 - Topic candidates: data science, machine learning, software engineering, career growth, career transition, job search, hiring, product data, career path engineer, path engineer recommenders
@@ -556,37 +582,11 @@ Use it before opening full podcast source files.
   - 29:32 - [Behavioral Stories: Preparing Impactful Past-Project Narratives](https://www.youtube.com/watch?v=AYi7b-8GPm4&t=1772)
   - 12 more chapter clips in the source file.
 
-### Data Strategist Guide: Effective Communication to Bridge Data Teams & Management for Data-Driven Growth
-
-- Local page: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
-- Original episode: https://datatalks.club/podcast/data-translator-role-and-data-strategy.html
-- Source file: `datatalksclub.github.io/_podcast/data-translator-role-and-data-strategy.md`
-- Guests: [Lior Barak](https://datatalks.club/people/liorbarak.html)
-- Source topics: data strategy, communication, project management, leadership, data teams
-- Topic candidates: data strategy, data teams, communication, project management, leadership, theme bridging data, bridging data management, lior data product, data product journey, role defined data
-- Short summary: How do you bridge the gap between data teams and management so analytics actually drives growth? In this episode, Lior Barak — author of Data is Like a Plate of Hummus, co-host of WHAT the Data?! and founder of Tale About Data with 12+ years building data teams — lays out the role of a data translator: a product-minded strategist who converts technical outputs into business-aligned action.
-- Chapter summary:
-  - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=gqroEsTyLD0&t=0)
-  - 1:31 - [Episode Theme: Bridging Data & Management](https://www.youtube.com/watch?v=gqroEsTyLD0&t=91)
-  - 2:30 - [Guest Background: Lior''s data and product journey](https://www.youtube.com/watch?v=gqroEsTyLD0&t=150)
-  - 4:08 - [Role Defined: Data strategist as translator between business and tech](https://www.youtube.com/watch?v=gqroEsTyLD0&t=248)
-  - 7:46 - [Communication Tactics: Proactive alerts to maintain data trust](https://www.youtube.com/watch?v=gqroEsTyLD0&t=466)
-  - 10:48 - [Forecast Transparency: Confidence intervals and QA dashboards](https://www.youtube.com/watch?v=gqroEsTyLD0&t=648)
-  - 13:15 - [Translator Profiles: Product-minded data advocates for alignment](https://www.youtube.com/watch?v=gqroEsTyLD0&t=795)
-  - 14:20 - [Embedment: Sitting with business to learn workflows and needs](https://www.youtube.com/watch?v=gqroEsTyLD0&t=860)
-  - 17:33 - [Data-led Growth: Using data to improve recruitment, marketing, and ops](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1053)
-  - 20:25 - [Overcoming Resistance: Hackathons and side projects to prove value](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1225)
-  - 23:54 - [Lean Delivery: MVPs, iterative development, and scaling with OKRs](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1434)
-  - 26:17 - [Prototype-first: Embrace imperfect code to validate solutions](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1577)
-  - 29:19 - [Handover Strategy: Creating ownership for productionization](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1759)
-  - 32:42 - [Value over Aesthetics: Message clarity beats polish in early stages](https://www.youtube.com/watch?v=gqroEsTyLD0&t=1962)
-  - 10 more chapter clips in the source file.
-
 ### Switch to Computer Vision & Deep Learning: Roadmap, Kaggle Projects, Mentors & Interview Prep
 
 - Local page: [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html)
 - Original episode: https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html
-- Source file: `datatalksclub.github.io/_podcast/from-physics-to-computer-vision-career-transition.md`
+- Source file: `content/podcasts/s03/e06.yaml`
 - Guests: [Tatiana Gabruseva](https://datatalks.club/people/tatianagabruseva.html)
 - Source topics: career transition, physics, deep learning, machine learning, career growth, academia, mentorship
 - Topic candidates: machine learning, deep learning, career transition, physics, career growth, academia, mentorship, computer vision, data science, team building
@@ -612,7 +612,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html](https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html)
 - Original episode: https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html
-- Source file: `datatalksclub.github.io/_podcast/developer-personal-brand-learn-in-public.md`
+- Source file: `content/podcasts/s03/e07.yaml`
 - Guests: [Shawn Swyx Wang](https://datatalks.club/people/swyx.html)
 - Source topics: personal brand, career growth, career transition
 - Topic candidates: career transition, personal brand, career growth, open source, hiring, portfolio, rag, search, learn public, social media
@@ -638,10 +638,10 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - Original episode: https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html
-- Source file: `datatalksclub.github.io/_podcast/data-led-growth-event-tracking-and-reverse-etl.md`
+- Source file: `content/podcasts/s03/e08.yaml`
 - Guests: [Arpit Choudhury](https://datatalks.club/people/arpitchoudhury.html)
 - Source topics: data engineering, tools
-- Topic candidates: data engineering, tools, a/b testing, product analytics, experimentation, rag, dataled academy free, academy free learning, free learning repository, career trajectory integrations
+- Topic candidates: data engineering, tools, a/b testing, product analytics, experimentation, rag, reverse etl, dataled academy free, academy free learning, free learning repository
 - Short summary: How do you design a data-led growth stack that reliably powers personalization, activation, and operational workflows? In this episode, Arpit Choudhury, founder of Data-led Academy, walks through the practical steps of building a data-led growth stack focused on event tracking, documented tracking plans, and reverse ETL.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=0)
@@ -664,7 +664,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html)
 - Original episode: https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-failures-and-mlops-lessons.md`
+- Source file: `content/podcasts/s03/e09.yaml`
 - Guests: [Yury Kashnitsky](https://datatalks.club/people/yurykashnitsky.html)
 - Source topics: machine learning, MLOps, career growth, communication
 - Topic candidates: mlops, machine learning, career growth, communication, data product, data science, product management, hiring, search, theme failures linkedin
@@ -690,7 +690,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/cloud-data-governance.html](https://datatalks.club/podcast/cloud-data-governance.html)
 - Original episode: https://datatalks.club/podcast/cloud-data-governance.html
-- Source file: `datatalksclub.github.io/_podcast/cloud-data-governance.md`
+- Source file: `content/podcasts/s03/e10.yaml`
 - Guests: [Jessi Ashdown](https://datatalks.club/people/jessiashdown.html), [Uri Gilad](https://datatalks.club/people/urigilad.html)
 - Source topics: data governance, data compliance, cloud
 - Topic candidates: data governance, data compliance, cloud, data quality, product management, rag, search, data catalog, researcher data governance, data governance google
@@ -716,7 +716,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/analytics-engineer-skills-tools.html](https://datatalks.club/podcast/analytics-engineer-skills-tools.html)
 - Original episode: https://datatalks.club/podcast/analytics-engineer-skills-tools.html
-- Source file: `datatalksclub.github.io/_podcast/analytics-engineer-skills-tools.md`
+- Source file: `content/podcasts/s03/e11.yaml`
 - Guests: [Victoria Perez Mola](https://datatalks.club/people/victoriaperezmola.html)
 - Source topics: analytics engineering
 - Topic candidates: analytics engineering, data quality, analytics engineer, victoria perez mola, career journey systems, journey systems engineering, systems engineering erp, engineering erp finance, erp finance reporting, daily responsibilities data
@@ -730,10 +730,10 @@ Use it before opening full podcast source files.
   - 10:04 - [Analytics Toolstack: DBT, Snowflake, Adlib ETL, Looker](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=604)
   - 11:48 - [Transition Story: From BI/ERP work to analytics engineering](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=708)
   - 14:34 - [Role Comparison: Analytics Engineer vs Data Analyst vs Data Engineer](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=874)
-  - 16:54 - [Role Origins & Purpose: Spotify, reducing analysts'' cleaning workload](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1014)
+  - 16:54 - [Role Origins & Purpose: Spotify, reducing analysts' cleaning workload](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1014)
   - 20:52 - [Job Expectations: Example posting traits (pipelines, auditing, dashboards)](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1252)
   - 26:10 - [Core Skills: SQL, dimensional modeling, Snowflake and tooling variance](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1570)
-  - 30:06 - [DBT Ecosystem: DBT''s role in the analytics engineer movement](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1806)
+  - 30:06 - [DBT Ecosystem: DBT's role in the analytics engineer movement](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1806)
   - 31:09 - [Organizational Variability: Team setups and role definitions across companies](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1869)
   - 33:02 - [Cross-functional Collaboration: Working with analysts, data scientists, backend](https://www.youtube.com/watch?v=C5UcxBwdCEg&t=1982)
   - 9 more chapter clips in the source file.
@@ -742,7 +742,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/from-software-engineer-to-machine-learning.md`
+- Source file: `content/podcasts/s04/e01.yaml`
 - Guests: [Santiago Valdarrama](https://datatalks.club/people/svpino.html)
 - Source topics: machine learning, MLOps, software engineering, career transition, tools
 - Topic candidates: machine learning, software engineering, mlops, career transition, tools, computer vision, data science, ml engineering, rag, software engineers
@@ -768,13 +768,13 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html](https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html)
 - Original episode: https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html
-- Source file: `datatalksclub.github.io/_podcast/production-ml-pipelines-with-aws-and-kafka.md`
+- Source file: `content/podcasts/s04/e02.yaml`
 - Guests: [Andreas Kretz](https://datatalks.club/people/andreaskretz.html)
 - Source topics: data engineering, machine learning, production, tools
 - Topic candidates: data engineering, machine learning, production, tools, data science, hiring, orchestration, rag, data scientist, message queues
 - Short summary: How do you move models out of notebooks and into reliable production data pipelines using AWS, Kafka, and streaming architectures? In this episode, Andreas Kretz — the “Plumber of Data Science” — walks through the practical steps engineers and data scientists need to productionize notebooks and deploy ML systems.
 - Chapter summary:
-  - 1:56 - [Episode Introduction & Andreas Kretz — "Plumber of Data Science](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=116)
+  - 1:56 - [Episode Introduction & Andreas Kretz — "Plumber of Data Science"](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=116)
   - 3:19 - [Guest Bio: Andreas’s path from software to big data and data engineering](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=199)
   - 5:43 - [Market Trend: Why data engineering demand is rising](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=343)
   - 8:46 - [Hiring Strategy: Hire a data scientist and engineer early](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=526)
@@ -794,7 +794,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html)
 - Original episode: https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html
-- Source file: `datatalksclub.github.io/_podcast/big-data-engineer-vs-data-scientist.md`
+- Source file: `content/podcasts/s04/e03.yaml`
 - Guests: [Roksolana Diachuk](https://datatalks.club/people/roksolanadiachuk.html)
 - Source topics: career transition, software engineering, data engineering, data science
 - Topic candidates: data engineering, software engineering, data science, career transition, data quality, big data, reproducibility, search, data engineer, streaming batch
@@ -804,15 +804,15 @@ Use it before opening full podcast source files.
   - 2:28 - [Career Path: From Backend Java to Big Data Engineering (Scala, R&D, Captify)](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=148)
   - 4:26 - [Core Responsibilities: Building ETL Data Pipelines, HDFS/S3, Impala](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=266)
   - 6:38 - [Performance Focus: Spark Job Optimization & Cluster Resource Planning](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=398)
-  - 7:18 - [Big Data Tooling: Spark, S3/HDFS, Kubernetes, Prometheus, Grafana, Scala](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=438)
+  - 7:18 - [Big Data Tooling: Spark, S3/HDFS, Kubernetes, Prometheus, Grafana, Scala libs](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=438)
   - 8:04 - [Storytelling in Tech Talks: "Alice" Series and Conference Presentations](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=484)
-  - 9:12 - [Role Comparison: Big Data Engineer vs Data Engineer (formats: Avro, Parquet,](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=552)
+  - 9:12 - [Role Comparison: Big Data Engineer vs Data Engineer (formats: Avro, Parquet, ProtoBuf)](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=552)
   - 11:07 - [Essential Skills: Coding, SQL, Distributed Systems & Infrastructure Awareness](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=667)
   - 13:56 - [Data Scientist Scope: Data Cleaning, Feature Engineering, Model Cycle & Deployment](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=836)
   - 15:32 - [Tool Overlap: Spark & Python vs ML Libraries for Modeling](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=932)
   - 16:26 - [Collaboration Model: File Interfaces (Parquet) and Team Structures](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=986)
   - 18:54 - [Case Study: Recommendation System — Streaming and Batch Pipeline Design](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=1134)
-  - 22:51 - [Streaming vs Batch Choices: Flink for Streaming, Spark for Batch, Parquet](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=1371)
+  - 22:51 - [Streaming vs Batch Choices: Flink for Streaming, Spark for Batch, Parquet on S3](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=1371)
   - 23:40 - [ML Deployment Stack: MLflow, Kubeflow, Kubernetes & ML Engineer Roles](https://www.youtube.com/watch?v=yg3d1lFd7Uo&t=1420)
   - 16 more chapter clips in the source file.
 
@@ -820,7 +820,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-mlops-startup.html](https://datatalks.club/podcast/building-mlops-startup.html)
 - Original episode: https://datatalks.club/podcast/building-mlops-startup.html
-- Source file: `datatalksclub.github.io/_podcast/building-mlops-startup.md`
+- Source file: `content/podcasts/s04/e04.yaml`
 - Guests: [Elena Samuylova](https://datatalks.club/people/elenasamuylova.html)
 - Source topics: startup, machine learning, MLOps, open-source, entrepreneurship, founder
 - Topic candidates: open source, machine learning, mlops, startup, entrepreneurship, founder, model monitoring, hiring, search, market fit
@@ -846,7 +846,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-engineering-production-best-practices.md`
+- Source file: `content/podcasts/s04/e05.yaml`
 - Guests: [Ben Wilson](https://datatalks.club/people/benwilson.html)
 - Source topics: machine learning, career growth, production
 - Topic candidates: machine learning, career growth, production, data science, ml engineering, experimentation, leadership, rag, reproducibility, search
@@ -859,10 +859,10 @@ Use it before opening full podcast source files.
   - 8:49 - [Code Quality: Refactoring "walls of text" into modular, testable code](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=529)
   - 10:35 - [Production Failures: Lack of business buy-in and overcomplicated solutions](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=635)
   - 13:19 - [Motivation Drivers: Tech hype, "flexing," and engineering pragmatism](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=799)
-  - 18:17 - [Avoiding Search-Driven Complexity: Use experts, communities, and Bayesian](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1097)
+  - 18:17 - [Avoiding Search-Driven Complexity: Use experts, communities, and Bayesian methods](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1097)
   - 21:39 - [Cross-Functional Collaboration: Involving SMEs to simplify solutions](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1299)
   - 26:04 - [Explainability: Translating models into business terms to build trust](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1564)
-  - 29:06 - [From Idea to Production: Rapid prototypes, selling to SMEs, and executive](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1746)
+  - 29:06 - [From Idea to Production: Rapid prototypes, selling to SMEs, and executive sponsorship](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1746)
   - 32:03 - [Experimentation Process: Timeboxed bake-offs and cost–benefit tradeoffs](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=1923)
   - 36:13 - [The IKEA Effect: Emotional attachment to complex, hard-to-maintain systems](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=2173)
   - 39:17 - [Novel Algorithm Risks: Transfer learning vs building white-paper solutions](https://www.youtube.com/watch?v=sMy8NYZnsy8&t=2357)
@@ -872,10 +872,10 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - Original episode: https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html
-- Source file: `datatalksclub.github.io/_podcast/human-centered-mlops-and-model-monitoring.md`
+- Source file: `content/podcasts/s04/e06.yaml`
 - Guests: [Lina Weichbrodt](https://datatalks.club/people/linaweichbrodt.html)
 - Source topics: MLOps, machine learning, production, tools, communication
-- Topic candidates: mlops, machine learning, production, tools, communication, community building, ml engineering, model monitoring, feature store, reproducibility
+- Topic candidates: mlops, machine learning, production, tools, communication, community building, data quality, ml engineering, model monitoring, feature store
 - Short summary: How do you make MLOps human-centered so stakeholders actually trust models and teams can monitor, debug, and respond to incidents? In this episode, Lina Weichbrodt — a generalist machine learning developer who prototypes data-driven products end-to-end (design, implementation, A/B tests, operations) — walks through practical MLOps strategies that prioritize people as much as pipelines.
 - Chapter summary:
   - 0:00 - [Episode Introduction: Humans in the Loop — MLOps & human-centered ML](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=0)
@@ -898,7 +898,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html)
 - Original episode: https://datatalks.club/podcast/launch-and-build-retail-startup.html
-- Source file: `datatalksclub.github.io/_podcast/launch-and-build-retail-startup.md`
+- Source file: `content/podcasts/s04/e07.yaml`
 - Guests: [Carmine Paolino](https://datatalks.club/people/carminepaolino.html)
 - Source topics: startup, founder, leadership, entrepreneurship, product management, tools
 - Topic candidates: startup, founder, leadership, entrepreneurship, product management, tools, computer vision, data science, freelance, hiring
@@ -924,14 +924,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/freelancing-in-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/freelancing-in-machine-learning.md`
+- Source file: `content/podcasts/s04/e08.yaml`
 - Guests: [Mikio Braun](https://datatalks.club/people/mikiobraun.html)
 - Source topics: freelance, consulting, machine learning, career growth, entrepreneurship, strategy
 - Topic candidates: machine learning, freelance, consulting, career growth, entrepreneurship, strategy, academic research, hiring, ml engineering, search
 - Short summary: How do you move from academic research or in-house ML engineering to a sustainable freelance career in machine learning — getting clients, pricing your work, and delivering production systems? In this episode, Mikio Braun, who transitioned from TU Berlin into ML roles at Zalando and GetYourGuide and now consults on machine learning production, infrastructure, and teams, walks through that path step by step.
 - Chapter summary:
   - 0:00 - [Episode Introduction & Topic Overview (Freelancing in Machine Learning)](https://www.youtube.com/watch?v=HfF791e0HR8&t=0)
-  - 1:59 - [Guest Background — Academic Research to Industry Roles (TU Berlin → Zalando](https://www.youtube.com/watch?v=HfF791e0HR8&t=119)
+  - 1:59 - [Guest Background — Academic Research to Industry Roles (TU Berlin → Zalando → GetYourGuide)](https://www.youtube.com/watch?v=HfF791e0HR8&t=119)
   - 6:13 - [Consulting Scope — Advising on ML Production, Infrastructure, and Teams](https://www.youtube.com/watch?v=HfF791e0HR8&t=373)
   - 7:53 - [Freelance Launch — First Clients and Early Momentum](https://www.youtube.com/watch?v=HfF791e0HR8&t=473)
   - 8:47 - [Client Lead Sources — Network, Referrals, and Direct Outreach](https://www.youtube.com/watch?v=HfF791e0HR8&t=527)
@@ -946,23 +946,23 @@ Use it before opening full podcast source files.
   - 33:58 - [Workload Management — Capacity Planning, Calendars, and Burnout Prevention](https://www.youtube.com/watch?v=HfF791e0HR8&t=2038)
   - 14 more chapter clips in the source file.
 
-### Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI
+### The Chief Data Officer Role: Build Data Strategy, Org Design & AI
 
 - Local page: [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html)
 - Original episode: https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html
-- Source file: `datatalksclub.github.io/_podcast/chief-data-officer-data-strategy-and-org-design.md`
+- Source file: `content/podcasts/s04/e09.yaml`
 - Guests: [Marco De Sa](https://datatalks.club/people/marcodesa.html)
 - Source topics: data strategy, data governance, AI, leadership, career growth, communication, team building
 - Topic candidates: data strategy, leadership, career growth, data governance, ai, communication, team building, olx group, marco career roles, industry experience yahoo
 - Short summary: How do you move from head of data to an effective Chief Data Officer who builds strategy, designs the org, and delivers AI? In this episode, Marco De Sa — CDO at OLX Group with prior data leadership roles at Yahoo, Facebook, Twitter, and Spotify — lays out what modern data leadership really requires.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=IdaZOD46FEw&t=0)
-  - 1:18 - [Guest Overview: Marco''s Career & Roles](https://www.youtube.com/watch?v=IdaZOD46FEw&t=78)
+  - 1:18 - [Guest Overview: Marco's Career & Roles](https://www.youtube.com/watch?v=IdaZOD46FEw&t=78)
   - 3:23 - [Industry Experience: Yahoo, Facebook, Twitter, Spotify](https://www.youtube.com/watch?v=IdaZOD46FEw&t=203)
   - 5:41 - [Transition to OLX Group and CDO Appointment](https://www.youtube.com/watch?v=IdaZOD46FEw&t=341)
   - 6:08 - [Chief Data Officer Scope: Data Strategy, Governance, AI](https://www.youtube.com/watch?v=IdaZOD46FEw&t=368)
   - 7:17 - [Traditional Responsibilities vs Modern CDO Expectations](https://www.youtube.com/watch?v=IdaZOD46FEw&t=437)
-  - 10:19 - [Future-Proofing Data: Collecting for Tomorrow''s Products](https://www.youtube.com/watch?v=IdaZOD46FEw&t=619)
+  - 10:19 - [Future-Proofing Data: Collecting for Tomorrow's Products](https://www.youtube.com/watch?v=IdaZOD46FEw&t=619)
   - 11:40 - [Delegation and Organisational Design for Data Leadership](https://www.youtube.com/watch?v=IdaZOD46FEw&t=700)
   - 14:24 - [Career Progression: From Head of Data to CDO](https://www.youtube.com/watch?v=IdaZOD46FEw&t=864)
   - 17:37 - [Strategy vs Tactics: Vision, KPIs, and Execution](https://www.youtube.com/watch?v=IdaZOD46FEw&t=1057)
@@ -976,7 +976,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html](https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html)
 - Original episode: https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html
-- Source file: `datatalksclub.github.io/_podcast/algorithms-data-structures-for-engineers.md`
+- Source file: `content/podcasts/s05/e01.yaml`
 - Guests: [Marcello La Rocca](https://datatalks.club/people/marcellolarocca.html)
 - Source topics: algorithms, data structures, software engineering
 - Topic candidates: data structures, algorithms, software engineering, embeddings, search, bloom filters, use cases, bloom filter, rocca book announcement, career path web
@@ -1002,7 +1002,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html](https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html)
 - Original episode: https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html
-- Source file: `datatalksclub.github.io/_podcast/data-engineering-tools-modern-data-stack.md`
+- Source file: `content/podcasts/s05/e02.yaml`
 - Guests: [Natalie Kwong](https://datatalks.club/people/nataliekwong.html)
 - Source topics: data engineering, tools
 - Topic candidates: data engineering, tools, data quality, open source, orchestration, rag, search, decoding data engineering, data engineering acronyms, career journey marketing
@@ -1028,7 +1028,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html](https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html)
 - Original episode: https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html
-- Source file: `datatalksclub.github.io/_podcast/ml-engineering-kpis-and-metrics-strategy.md`
+- Source file: `content/podcasts/s05/e03.yaml`
 - Guests: [Adam Sroka](https://datatalks.club/people/adamsroka.html)
 - Source topics: machine learning, leadership, data science, product management, strategy, metrics, communication
 - Topic candidates: data science, machine learning, leadership, product management, strategy, metrics, communication, a/b testing, experimentation, search
@@ -1054,7 +1054,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/solopreneur-data-scientist.html](https://datatalks.club/podcast/solopreneur-data-scientist.html)
 - Original episode: https://datatalks.club/podcast/solopreneur-data-scientist.html
-- Source file: `datatalksclub.github.io/_podcast/solopreneur-data-scientist.md`
+- Source file: `content/podcasts/s05/e04.yaml`
 - Guests: [Marianna Diachuk](https://datatalks.club/people/mariannadiachuk.html)
 - Source topics: data science, startups, career transition, software engineering, communication, career growth
 - Topic candidates: data science, startups, career transition, software engineering, communication, career growth, a/b testing, machine learning, search, career path data
@@ -1080,7 +1080,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/research-to-production-ml-systems-roadmap.html](https://datatalks.club/podcast/research-to-production-ml-systems-roadmap.html)
 - Original episode: https://datatalks.club/podcast/research-to-production-ml-systems-roadmap.html
-- Source file: `datatalksclub.github.io/_podcast/research-to-production-ml-systems-roadmap.md`
+- Source file: `content/podcasts/s05/e05.yaml`
 - Guests: [Mihail Eric](https://datatalks.club/people/mihaileric.html)
 - Source topics: machine learning, MLOps, academia, production, career growth
 - Topic candidates: mlops, machine learning, academia, production, career growth, data science, leadership, reproducibility, search, skills swap
@@ -1106,7 +1106,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-and-scaling-data-team.html](https://datatalks.club/podcast/building-and-scaling-data-team.html)
 - Original episode: https://datatalks.club/podcast/building-and-scaling-data-team.html
-- Source file: `datatalksclub.github.io/_podcast/building-and-scaling-data-team.md`
+- Source file: `content/podcasts/s05/e06.yaml`
 - Guests: [Tammy Liang](https://datatalks.club/people/tammyliang.html)
 - Source topics: team building, data teams, data engineering, data analytics, leadership
 - Topic candidates: data teams, leadership, team building, data engineering, data analytics, machine learning, data product, hiring, building data, business alignment
@@ -1115,7 +1115,7 @@ Use it before opening full podcast source files.
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=0)
   - 1:14 - [Guest Background: Tammy Liang’s career path into data](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=74)
   - 4:07 - [Chief of Data Responsibilities: Marketing, e-commerce, and operations](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=247)
-  - 6:44 - [Data Challenges for Sensitive Products: Social media restrictions & creative](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=404)
+  - 6:44 - [Data Challenges for Sensitive Products: Social media restrictions & creative tracking](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=404)
   - 7:22 - [First Project: Business health monitoring and dashboards](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=442)
   - 8:51 - [Cross-team Collaboration: Streamlining reporting and building trust](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=531)
   - 10:06 - [Handling Resistance: Spreadsheet culture and adoption hurdles](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=606)
@@ -1132,7 +1132,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html](https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html)
 - Original episode: https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html
-- Source file: `datatalksclub.github.io/_podcast/production-ml-mlops-and-data-team-building.md`
+- Source file: `content/podcasts/s05/e07.yaml`
 - Guests: [Rishabh Bhargava](https://datatalks.club/people/rishabhbhargava.html)
 - Source topics: machine learning, production, data analytics, MLOps, team building, data teams, leadership, career growth
 - Topic candidates: machine learning, mlops, team building, data teams, production, data analytics, leadership, career growth, a/b testing, analytics engineering
@@ -1148,7 +1148,7 @@ Use it before opening full podcast source files.
   - 13:48 - [Machine Learning Day-to-Day: Models, APIs, Predictions and SLAs](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=828)
   - 17:38 - [Fraud Detection: From Rule-Based Systems to Machine Learning](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1058)
   - 18:39 - [Analyst Responsibilities: Dashboards, Reports and Ad-hoc Queries](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1119)
-  - 24:23 - [Domain Expertise: Analysts'' Tribal Knowledge and SQL Proficiency](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1463)
+  - 24:23 - [Domain Expertise: Analysts' Tribal Knowledge and SQL Proficiency](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1463)
   - 26:33 - [Documentation Limitations and Attempts to Improve Knowledge Sharing](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1593)
   - 28:42 - [Experimental Workflows: Model Experiments, A/B Testing and Shadow Mode](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1722)
   - 31:19 - [Experiment Analysis: Segmentation, Uplift and Root Cause Investigation](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1879)
@@ -1158,7 +1158,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html](https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html)
 - Original episode: https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html
-- Source file: `datatalksclub.github.io/_podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.md`
+- Source file: `content/podcasts/s05/e08.yaml`
 - Guests: [Caitlin Moorman](https://datatalks.club/people/caitlinmoorman.html)
 - Source topics: data analytics, tools, product management, leadership
 - Topic candidates: data analytics, tools, product management, leadership, a/b testing, data quality, data product, rag, search, locally optimistic community
@@ -1184,7 +1184,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html](https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html)
 - Original episode: https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html
-- Source file: `datatalksclub.github.io/_podcast/feature-engineering-model-monitoring-and-data-governance.md`
+- Source file: `content/podcasts/s05/e09.yaml`
 - Guests: [Thom Ives](https://datatalks.club/people/thomives.html)
 - Source topics: data science, machine learning, ai, data engineering
 - Topic candidates: machine learning, data science, ai, data engineering, community building, data governance, model monitoring, concept-focused learning vs., learning vs. detail, vs. detail specialization
@@ -1210,7 +1210,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html](https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html)
 - Original episode: https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html
-- Source file: `datatalksclub.github.io/_podcast/solopreneur-developer-and-data-professional.md`
+- Source file: `content/podcasts/s06/e01.yaml`
 - Guests: [Noah Gift](https://datatalks.club/people/noahgift.html)
 - Source topics: solopreneurship, entrepreneurship, career growth, career transition, consulting
 - Topic candidates: solopreneurship, entrepreneurship, career growth, career transition, consulting, data science, machine learning, rag, university teaching, topic becoming solopreneur
@@ -1236,7 +1236,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html](https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html)
 - Original episode: https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html
-- Source file: `datatalksclub.github.io/_podcast/data-interview-behavioral-and-portfolio-prep-guide.md`
+- Source file: `content/podcasts/s06/e02.yaml`
 - Guests: [Nick Singh](https://datatalks.club/people/nicksingh.html)
 - Source topics: data science, machine learning, MLOps, product management, job search
 - Topic candidates: data science, machine learning, mlops, product management, job search, hiring, portfolio, search, nick singh career, singh career book
@@ -1262,7 +1262,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html](https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html)
 - Original episode: https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-manager-vs-expert-hiring-guide.md`
+- Source file: `content/podcasts/s06/e03.yaml`
 - Guests: [Barbara Sobkowiak](https://datatalks.club/people/barbarasobkowiak.html)
 - Source topics: data science, machine learning, leadership, team building
 - Topic candidates: data science, machine learning, team building, leadership, data quality, model monitoring, hiring, data science manager, data science expert, science manager
@@ -1288,7 +1288,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/product-designer-to-data-product-manager.html](https://datatalks.club/podcast/product-designer-to-data-product-manager.html)
 - Original episode: https://datatalks.club/podcast/product-designer-to-data-product-manager.html
-- Source file: `datatalksclub.github.io/_podcast/product-designer-to-data-product-manager.md`
+- Source file: `content/podcasts/s06/e04.yaml`
 - Guests: [Sara Menefee](https://datatalks.club/people/saramenefee.html)
 - Source topics: career transition, product design, product management
 - Topic candidates: product management, product design, career transition, data engineering, data product, data quality, data science, data teams, portfolio, search
@@ -1314,15 +1314,15 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html](https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html)
 - Original episode: https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html
-- Source file: `datatalksclub.github.io/_podcast/big-data-analytics-and-postdoc-research.md`
+- Source file: `content/podcasts/s06/e05.yaml`
 - Guests: [Eleni Tzirita Zacharatou](https://datatalks.club/people/elenitziritazacharatou.html)
 - Source topics: academia, big data analytics, tools, data engineering
 - Topic candidates: big data analytics, academia, tools, data engineering, academic research, leadership, search, nebula stream, eleni tzirita-zacharatou postdoctoral, tzirita-zacharatou postdoctoral researcher
 - Short summary: How do you master spatial big data analytics while navigating the demands of postdoc research, systems building, and preparing for a PhD? In this episode, Eleni Tzirita-Zacharatou — a postdoctoral researcher at the DIMA Group, TU Berlin, with a PhD from EPFL and award-winning work in data management — breaks down practical approaches to spatial big data analytics (GPS traces, trajectories, satellite imagery) and robust stream processing for IoT. We cover systems-driven research like the Nebula Stream and Agora.
 - Chapter summary:
-  - 1:13 - [Guest Introduction: Eleni Tzirita-Zacharatou, postdoctoral researcher at](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=73)
+  - 1:13 - [Guest Introduction: Eleni Tzirita-Zacharatou, postdoctoral researcher at DIMA, TU Berlin](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=73)
   - 2:49 - [Academic Journey: Athens undergrad → EPFL PhD → Berlin postdoc](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=169)
-  - 3:50 - [Spatial Big Data Analytics: Definitions, examples (GPS, trajectories, satellite](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=230)
+  - 3:50 - [Spatial Big Data Analytics: Definitions, examples (GPS, trajectories, satellite imagery)](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=230)
   - 5:56 - [Postdoc Role Overview: Research, mentoring, teaching, reviewing, dissemination](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=356)
   - 7:29 - [Time Management for Research: Focused days vs. multitasking](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=449)
   - 8:46 - [Publishing Realities: When research yields publishable outcomes](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=526)
@@ -1340,7 +1340,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html](https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html)
 - Original episode: https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html
-- Source file: `datatalksclub.github.io/_podcast/postdoc-to-data-science-lead-career-transition.md`
+- Source file: `content/podcasts/s06/e06.yaml`
 - Guests: [CJ Jenkins](https://datatalks.club/people/cjjenkins.html)
 - Source topics: career transition, machine learning, academia, career growth
 - Topic candidates: machine learning, career transition, academia, career growth, data science, academic research, hiring, portfolio, search, career journey postdoc
@@ -1366,7 +1366,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html](https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html)
 - Original episode: https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html
-- Source file: `datatalksclub.github.io/_podcast/ml-product-manager-and-mlops-platform-strategy.md`
+- Source file: `content/podcasts/s06/e07.yaml`
 - Guests: [Geo Jolly](https://datatalks.club/people/geojolly.html)
 - Source topics: product management, machine learning, MLOps, leadership, career growth
 - Topic candidates: product management, machine learning, mlops, leadership, career growth, data science, ml platform, product manager, rag, search
@@ -1392,14 +1392,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html)
 - Original episode: https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html
-- Source file: `datatalksclub.github.io/_podcast/nlp-team-hiring-and-production-mlops.md`
+- Source file: `content/podcasts/s06/e08.yaml`
 - Guests: [Ivan Bilan](https://datatalks.club/people/ivanbilan.html)
 - Source topics: NLP, machine learning, MLOps, data teams, LLMs, leadership, career growth, production
 - Topic candidates: mlops, nlp, machine learning, data teams, llms, leadership, career growth, production, computer vision, hiring
 - Short summary: How do you structure an NLP team and build reliable production pipelines while weighing the tradeoffs between GPT-3 and in-house models? In this episode, Ivan Bilan, Engineering Manager at Personio working on Identity and Access Management, walks through practical answers from his transition from linguistics to production NLP and MLOps.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=0)
-  - 1:54 - [Episode Overview: Leading NLP Teams & Ivan''s Current Role](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=114)
+  - 1:54 - [Episode Overview: Leading NLP Teams & Ivan's Current Role](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=114)
   - 2:55 - [Personio Role: Identity and Access Management Responsibilities](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=175)
   - 4:39 - [Career Origins: From Linguistics to Computational NLP](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=279)
   - 7:22 - [Early Tech Stack: From Perl to Python and Web Scraping](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=442)
@@ -1418,7 +1418,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-leadership-hiring-mlops.html](https://datatalks.club/podcast/data-science-leadership-hiring-mlops.html)
 - Original episode: https://datatalks.club/podcast/data-science-leadership-hiring-mlops.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-leadership-hiring-mlops.md`
+- Source file: `content/podcasts/s06/e09.yaml`
 - Guests: [Mariano Semelman](https://datatalks.club/people/marianosemelman.html)
 - Source topics: data science, machine learning, MLOps, leadership, career growth, team building, hiring
 - Topic candidates: data science, mlops, leadership, hiring, machine learning, career growth, team building, search, mariano semelman head, semelman head data
@@ -1444,7 +1444,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html](https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html)
 - Original episode: https://datatalks.club/podcast/datatalksclub-building-scaling-data-community.html
-- Source file: `datatalksclub.github.io/_podcast/datatalksclub-building-scaling-data-community.md`
+- Source file: `content/podcasts/s07/e01.yaml`
 - Guests: [Eugene Yan](https://datatalks.club/people/eugeneyan.html), [Alexey Grigorev](https://datatalks.club/people/alexeygrigorev.html)
 - Source topics: community building, machine learning, data science, data engineering, MLOps
 - Topic candidates: machine learning, data science, community building, data engineering, mlops, career transition, open source, career transition java, transition java machine, java machine learning
@@ -1453,7 +1453,7 @@ Use it before opening full podcast source files.
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=IxTyq96juVE&t=0)
   - 0:09 - [Career Transition: Java to Machine Learning (Coursera, Andrew Ng)](https://www.youtube.com/watch?v=IxTyq96juVE&t=9)
   - 1:26 - [Freelancing, Master's, and first data-science roles; building data pipelines](https://www.youtube.com/watch?v=IxTyq96juVE&t=86)
-  - 5:06 - [Career Lessons: step outside comfort zone; product mindset; prefer simple](https://www.youtube.com/watch?v=IxTyq96juVE&t=306)
+  - 5:06 - [Career Lessons: step outside comfort zone; product mindset; prefer simple models](https://www.youtube.com/watch?v=IxTyq96juVE&t=306)
   - 6:27 - [Principal Data Scientist Role: internal consulting, architecture, mentoring](https://www.youtube.com/watch?v=IxTyq96juVE&t=387)
   - 9:36 - [Motivation to Start the Community: early interactions and LinkedIn outreach](https://www.youtube.com/watch?v=IxTyq96juVE&t=576)
   - 10:05 - [Community Origins: forums, landing page, first events and format inspiration](https://www.youtube.com/watch?v=IxTyq96juVE&t=605)
@@ -1470,7 +1470,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/hiring-data-scientists-and-analysts.html](https://datatalks.club/podcast/hiring-data-scientists-and-analysts.html)
 - Original episode: https://datatalks.club/podcast/hiring-data-scientists-and-analysts.html
-- Source file: `datatalksclub.github.io/_podcast/hiring-data-scientists-and-analysts.md`
+- Source file: `content/podcasts/s07/e02.yaml`
 - Guests: [Alicja Notowska](https://datatalks.club/people/alicjanotowska.html)
 - Source topics: data science, data analytics, job search, career transition, hiring
 - Topic candidates: hiring, data science, data analytics, job search, career transition, portfolio, search, current role embedded, role embedded talent, embedded talent agency
@@ -1496,7 +1496,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html](https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html)
 - Original episode: https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html
-- Source file: `datatalksclub.github.io/_podcast/building-and-scaling-ai-data-products-with-mlops.md`
+- Source file: `content/podcasts/s07/e03.yaml`
 - Guests: [Greg Coquillo](https://datatalks.club/people/gregcoquillo.html)
 - Source topics: product management, MLOps, data engineering, data science
 - Topic candidates: product management, mlops, data engineering, data science, data product, data quality, search, working backwards, transition ai products, role responsibilities data
@@ -1522,7 +1522,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/get-junior-data-job-and-transferable-skills.html](https://datatalks.club/podcast/get-junior-data-job-and-transferable-skills.html)
 - Original episode: https://datatalks.club/podcast/get-junior-data-job-and-transferable-skills.html
-- Source file: `datatalksclub.github.io/_podcast/get-junior-data-job-and-transferable-skills.md`
+- Source file: `content/podcasts/s07/e04.yaml`
 - Guests: [Lindsay McQuade](https://datatalks.club/people/lindsaymcquade.html)
 - Source topics: career growth
 - Topic candidates: career growth, data science, job search, search, career coach, finding career, imposter syndrome, spiced academy programs, academy programs full-stack, programs full-stack data
@@ -1548,7 +1548,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-system-design-interview.html](https://datatalks.club/podcast/machine-learning-system-design-interview.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-system-design-interview.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-system-design-interview.md`
+- Source file: `content/podcasts/s07/e05.yaml`
 - Guests: [Valerii Babushkin](https://datatalks.club/people/valeriybabushkin.html)
 - Source topics: machine learning, career growth
 - Topic candidates: machine learning, career growth, system design, a/b testing, data science, embeddings, hiring, leadership, mlops, privacy
@@ -1562,7 +1562,7 @@ Use it before opening full podcast source files.
   - 9:12 - [Candidate Targeting: Who Faces ML System Design Interviews](https://www.youtube.com/watch?v=0RsmRjar66E&t=552)
   - 11:23 - [Interview Structure: 45-Minute Narrative and Evaluation Goals](https://www.youtube.com/watch?v=0RsmRjar66E&t=683)
   - 13:58 - [Contrast: Software System Design Versus ML System Design](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
-  - 13:58 - [Fraud Detection Case Study: Probabilities, Loss Functions, and Real-Time](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
+  - 13:58 - [Fraud Detection Case Study: Probabilities, Loss Functions, and Real-Time Needs](https://www.youtube.com/watch?v=0RsmRjar66E&t=838)
   - 16:43 - [Labeling, Class Imbalance, and Feature Engineering Tradeoffs](https://www.youtube.com/watch?v=0RsmRjar66E&t=1003)
   - 20:33 - [Interview Tactics: Stating Assumptions and Getting Alignment](https://www.youtube.com/watch?v=0RsmRjar66E&t=1233)
   - 22:05 - [Example: Points-of-Interest System vs Personalized Recommender](https://www.youtube.com/watch?v=0RsmRjar66E&t=1325)
@@ -1574,7 +1574,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ab-testing-and-product-experimentation.html](https://datatalks.club/podcast/ab-testing-and-product-experimentation.html)
 - Original episode: https://datatalks.club/podcast/ab-testing-and-product-experimentation.html
-- Source file: `datatalksclub.github.io/_podcast/ab-testing-and-product-experimentation.md`
+- Source file: `content/podcasts/s07/e06.yaml`
 - Guests: [Jakob Graff](https://datatalks.club/people/jakobgraff.html)
 - Source topics: data science, practices
 - Topic candidates: data science, practices, a/b testing, career transition, product analytics, experimentation, hiring, leadership, duration power, career transition data
@@ -1600,14 +1600,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html](https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html)
 - Original episode: https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html
-- Source file: `datatalksclub.github.io/_podcast/data-engineering-leadership-and-modern-data-platforms.md`
+- Source file: `content/podcasts/s07/e07.yaml`
 - Guests: [Rahul Jain](https://datatalks.club/people/16rahuljain.html)
 - Source topics: data engineering, career growth, career switch
 - Topic candidates: data engineering, career growth, career switch, data quality, open source, hiring, leadership, rahul career path, career path etl, path etl developer
 - Short summary: How do you lead a data engineering team to scale ETL into ELT, build a robust data platform, and maintain data quality as you grow? In this episode, Rahul Jain — a data engineering manager at Siemens with 12+ years in data and three years in management — walks through that transition from ETL developer to IoT data platform lead and what leadership looks like in practice.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=FljnbUQ796w&t=0)
-  - 1:56 - [Rahul''s Career Path: From ETL Developer to IoT Data Platform Lead](https://www.youtube.com/watch?v=FljnbUQ796w&t=116)
+  - 1:56 - [Rahul's Career Path: From ETL Developer to IoT Data Platform Lead](https://www.youtube.com/watch?v=FljnbUQ796w&t=116)
   - 3:32 - [ETL Foundations to Big Data and Open Source Tooling](https://www.youtube.com/watch?v=FljnbUQ796w&t=212)
   - 4:52 - [Data Engineering Leadership: Stakeholder Management & Prioritization](https://www.youtube.com/watch?v=FljnbUQ796w&t=292)
   - 7:27 - [Technical Credibility: Hands-on Management and Code-Level Involvement](https://www.youtube.com/watch?v=FljnbUQ796w&t=447)
@@ -1616,7 +1616,7 @@ Use it before opening full podcast source files.
   - 13:15 - [Core Manager Traits: Empathy, Situational Awareness, and Quality Standards](https://www.youtube.com/watch?v=FljnbUQ796w&t=795)
   - 14:54 - [Continuous Learning: Evaluating New Tools and Prototypes (example: Prefect)](https://www.youtube.com/watch?v=FljnbUQ796w&t=894)
   - 16:32 - [Onboarding Challenges: Building Trust, Prioritization, and Delegation](https://www.youtube.com/watch?v=FljnbUQ796w&t=992)
-  - 23:15 - [Expectation Framework: Non-Negotiable Deliverables vs. Stretch (Aspirational)](https://www.youtube.com/watch?v=FljnbUQ796w&t=1395)
+  - 23:15 - [Expectation Framework: Non-Negotiable Deliverables vs. Stretch (Aspirational) Goals](https://www.youtube.com/watch?v=FljnbUQ796w&t=1395)
   - 25:04 - [Measuring Success: Data Culture, Consumers Served, and Data Quality Metrics](https://www.youtube.com/watch?v=FljnbUQ796w&t=1504)
   - 28:04 - [Data Reconciliation: Detecting Losses Between Sources and Targets](https://www.youtube.com/watch?v=FljnbUQ796w&t=1684)
   - 29:01 - [GDPR Strategies: Dynamic Data Masking and Role-Based Access Control](https://www.youtube.com/watch?v=FljnbUQ796w&t=1741)
@@ -1626,7 +1626,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-software-engineering-data-science-to-data-engineering-leadership.html](https://datatalks.club/podcast/from-software-engineering-data-science-to-data-engineering-leadership.html)
 - Original episode: https://datatalks.club/podcast/from-software-engineering-data-science-to-data-engineering-leadership.html
-- Source file: `datatalksclub.github.io/_podcast/from-software-engineering-data-science-to-data-engineering-leadership.md`
+- Source file: `content/podcasts/s07/e08.yaml`
 - Guests: [Ellen König](https://datatalks.club/people/ellenkonig.html)
 - Source topics: data science, data engineering, career transition, MLOps, tools
 - Topic candidates: data engineering, data science, mlops, career transition, tools, leadership, portfolio, search, data engineers, career narrative backend
@@ -1652,7 +1652,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html](https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html)
 - Original episode: https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html
-- Source file: `datatalksclub.github.io/_podcast/from-math-graduate-to-data-analytics.md`
+- Source file: `content/podcasts/s07/e09.yaml`
 - Guests: [Juan Pablo](https://datatalks.club/people/juanpablo.html)
 - Source topics: career transition, data analytics, career growth
 - Topic candidates: data analytics, career transition, career growth, job search, machine learning, freelance, hiring, portfolio, search, hiring managers
@@ -1678,7 +1678,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html](https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html)
 - Original episode: https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html
-- Source file: `datatalksclub.github.io/_podcast/visualizing-machine-learning-concepts-to-explain-ml.md`
+- Source file: `content/podcasts/s08/e01.yaml`
 - Guests: [Meor Amer](https://datatalks.club/people/meoramer.html)
 - Source topics: machine learning, education
 - Topic candidates: machine learning, education, developer relations, posting cadence visuals, cadence visuals linkedin, career journey bioengineering, journey bioengineering telecom, bioengineering telecom analytics, telecom analytics self-employment, kdimensions name visual
@@ -1704,7 +1704,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/how-to-stand-out-in-data-science.html](https://datatalks.club/podcast/how-to-stand-out-in-data-science.html)
 - Original episode: https://datatalks.club/podcast/how-to-stand-out-in-data-science.html
-- Source file: `datatalksclub.github.io/_podcast/how-to-stand-out-in-data-science.md`
+- Source file: `content/podcasts/s08/e02.yaml`
 - Guests: [Marijn Markus](https://datatalks.club/people/marijnmarkus.html)
 - Source topics: data science, career growth
 - Topic candidates: data science, career growth, hiring, portfolio, rag, search, social media, sociology data science, data science election, science election models
@@ -1730,7 +1730,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html](https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html)
 - Original episode: https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html
-- Source file: `datatalksclub.github.io/_podcast/ai-ml-product-design-and-experimentation.md`
+- Source file: `content/podcasts/s08/e03.yaml`
 - Guests: [Liesbeth Dingemans](https://datatalks.club/people/liesbethdingemans.html)
 - Source topics: machine learning, design thinking, strategy, ai, practices
 - Topic candidates: machine learning, design thinking, strategy, ai, practices, experimentation, rag, search, data scientists, strategy product ai
@@ -1756,7 +1756,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ai-in-healthcare-and-digital-therapeutics.html](https://datatalks.club/podcast/ai-in-healthcare-and-digital-therapeutics.html)
 - Original episode: https://datatalks.club/podcast/ai-in-healthcare-and-digital-therapeutics.html
-- Source file: `datatalksclub.github.io/_podcast/ai-in-healthcare-and-digital-therapeutics.md`
+- Source file: `content/podcasts/s08/e04.yaml`
 - Guests: [Stefan Gudmundsson](https://datatalks.club/people/stefangudmundsson.html)
 - Source topics: machine learning, healthcare
 - Topic candidates: machine learning, healthcare, a/b testing, data teams, experimentation, hiring, privacy, sidekick health, career snapshot developer, snapshot developer ai
@@ -1766,7 +1766,7 @@ Use it before opening full podcast source files.
   - 0:38 - [Career Snapshot: Developer to AI & Data Leader](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=38)
   - 2:08 - [Building AI Teams at King and H&M](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=128)
   - 6:07 - [Machine Learning in Healthcare: Diagnosis, Drug Discovery & AlphaFold](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=367)
-  - 10:02 - [Sidekick Health Overview: Gamified Digital Therapeutics & Quality-of-Life](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=602)
+  - 10:02 - [Sidekick Health Overview: Gamified Digital Therapeutics & Quality-of-Life Goals](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=602)
   - 15:04 - [Behavioral Design & Habit Formation: Low In-App Time Strategy](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=904)
   - 19:27 - [Building Data Culture: Metrics, Buy-in, and Responsible Experimentation](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=1167)
   - 25:43 - [Engagement & Rewards: Charity Incentives vs. Leaderboards](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=1543)
@@ -1778,11 +1778,11 @@ Use it before opening full podcast source files.
   - 43:00 - [Experimentation Platform: Variant Availability and Measurement](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=2580)
   - 6 more chapter clips in the source file.
 
-### Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines
+### DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines
 
 - Local page: [https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html](https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html)
 - Original episode: https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html
-- Source file: `datatalksclub.github.io/_podcast/dataops-automation-and-reliable-data-pipelines.md`
+- Source file: `content/podcasts/s08/e05.yaml`
 - Guests: [Christopher Bergh](https://datatalks.club/people/christopherbergh.html)
 - Source topics: dataops, practices
 - Topic candidates: dataops, practices, data observability, data quality, data teams, leadership, mlops, search, opening banter father, banter father dataops
@@ -1808,7 +1808,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/hiring-for-data-engineering-jobs-in-europe.html](https://datatalks.club/podcast/hiring-for-data-engineering-jobs-in-europe.html)
 - Original episode: https://datatalks.club/podcast/hiring-for-data-engineering-jobs-in-europe.html
-- Source file: `datatalksclub.github.io/_podcast/hiring-for-data-engineering-jobs-in-europe.md`
+- Source file: `content/podcasts/s08/e06.yaml`
 - Guests: [Nicolas Rassam](https://datatalks.club/people/nicolasrassam.html)
 - Source topics: data engineering, career transition, career growth
 - Topic candidates: data engineering, career transition, career growth, data quality, data science, hiring, portfolio, privacy, search, onfido role european
@@ -1834,7 +1834,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/how-to-switch-to-ml-tech-without-experience.html](https://datatalks.club/podcast/how-to-switch-to-ml-tech-without-experience.html)
 - Original episode: https://datatalks.club/podcast/how-to-switch-to-ml-tech-without-experience.html
-- Source file: `datatalksclub.github.io/_podcast/how-to-switch-to-ml-tech-without-experience.md`
+- Source file: `content/podcasts/s08/e07.yaml`
 - Guests: [Jessica Greene](https://datatalks.club/people/jessicagreene.html)
 - Source topics: career switch, machine learning, job search, career growth
 - Topic candidates: machine learning, career switch, job search, career growth, open source, leadership, search, career origin film, origin film coffee, film coffee roasting
@@ -1860,7 +1860,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-engineering-career-path-and-skills.html](https://datatalks.club/podcast/data-engineering-career-path-and-skills.html)
 - Original episode: https://datatalks.club/podcast/data-engineering-career-path-and-skills.html
-- Source file: `datatalksclub.github.io/_podcast/data-engineering-career-path-and-skills.md`
+- Source file: `content/podcasts/s08/e08.yaml`
 - Guests: [Jeff Katz](https://datatalks.club/people/jeffkatz.html)
 - Source topics: data engineering, education, career growth
 - Topic candidates: data engineering, education, career growth, analytics engineering, data science, search, engineering module, lawyer developer educator, active learning continuous, learning continuous student
@@ -1886,7 +1886,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/get-data-analytics-and-data-engineering-job.html](https://datatalks.club/podcast/get-data-analytics-and-data-engineering-job.html)
 - Original episode: https://datatalks.club/podcast/get-data-analytics-and-data-engineering-job.html
-- Source file: `datatalksclub.github.io/_podcast/get-data-analytics-and-data-engineering-job.md`
+- Source file: `content/podcasts/s08/e09.yaml`
 - Guests: [Gloria Quiceno](https://datatalks.club/people/gloriaquiceno.html)
 - Source topics: career switch, data engineering, career growth
 - Topic candidates: data engineering, career switch, career growth, data quality, job search, portfolio, reproducibility, search, twitter data, transition neuroscience research
@@ -1912,7 +1912,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.html](https://datatalks.club/podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.md`
+- Source file: `content/podcasts/s09/e01.yaml`
 - Guests: [Juan Orduz](https://datatalks.club/people/juanorduz.html)
 - Source topics: marketing, machine learning
 - Topic candidates: machine learning, marketing, a/b testing, data quality, data science, privacy, geometric analysis, offline channels, juan orduz mathematician, orduz mathematician data
@@ -1938,7 +1938,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-for-asteroid-mining-and-water-detection.html](https://datatalks.club/podcast/machine-learning-for-asteroid-mining-and-water-detection.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-for-asteroid-mining-and-water-detection.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-for-asteroid-mining-and-water-detection.md`
+- Source file: `content/podcasts/s09/e02.yaml`
 - Guests: [Daynan Crull](https://datatalks.club/people/daynancrull.html)
 - Source topics: machine learning, astronomy
 - Topic candidates: machine learning, astronomy, data engineering, data science, rag, reproducibility, search, career data science, data science pivot, science pivot astronomy
@@ -1964,7 +1964,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/get-data-engineering-job-prep-and-interview.html](https://datatalks.club/podcast/get-data-engineering-job-prep-and-interview.html)
 - Original episode: https://datatalks.club/podcast/get-data-engineering-job-prep-and-interview.html
-- Source file: `datatalksclub.github.io/_podcast/get-data-engineering-job-prep-and-interview.md`
+- Source file: `content/podcasts/s09/e03.yaml`
 - Guests: [Jeff Katz](https://datatalks.club/people/jeffkatz.html)
 - Source topics: data engineering, job search, tools
 - Topic candidates: data engineering, job search, tools, open source, hiring, machine learning, portfolio, rag, search, python sql
@@ -1990,7 +1990,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html](https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html)
 - Original episode: https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html
-- Source file: `datatalksclub.github.io/_podcast/freelance-data-engineering-pricing-and-clients.md`
+- Source file: `content/podcasts/s09/e04.yaml`
 - Guests: [Adrian Brudaru](https://datatalks.club/people/adrianbrudaru.html)
 - Source topics: data engineering, freelance, career growth, tools
 - Topic candidates: data engineering, freelance, career growth, tools, data science, hiring, open source, portfolio, adrian move freelancing, career journey economics
@@ -2016,7 +2016,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/how-to-break-into-data-science.html](https://datatalks.club/podcast/how-to-break-into-data-science.html)
 - Original episode: https://datatalks.club/podcast/how-to-break-into-data-science.html
-- Source file: `datatalksclub.github.io/_podcast/how-to-break-into-data-science.md`
+- Source file: `content/podcasts/s09/e05.yaml`
 - Guests: [Mısra Turp](https://datatalks.club/people/misraturp.html)
 - Source topics: data science, career growth, job search
 - Topic candidates: data science, career growth, job search, data engineering, freelance, hiring, portfolio, search, data scientists, misra career path
@@ -2035,14 +2035,14 @@ Use it before opening full podcast source files.
   - 27:39 - [Staying Updated: Value of Industry Conferences over Social Media](https://www.youtube.com/watch?v=oUycqtMoYr8&t=1659)
   - 30:11 - [Major Challenge: Communicating Data Science Value to Stakeholders](https://www.youtube.com/watch?v=oUycqtMoYr8&t=1811)
   - 35:31 - [FOMA and Imposter Syndrome: Causes and Coping Strategies](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2131)
-  - 40:12 - [Learning a New Framework: Knowing When It''s "Good Enough"](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2412)
+  - 40:12 - [Learning a New Framework: Knowing When It's "Good Enough"](https://www.youtube.com/watch?v=oUycqtMoYr8&t=2412)
   - 8 more chapter clips in the source file.
 
 ### Contribute to Hugging Face & Build an NLP Portfolio: Open Source, Datasets, Spaces
 
 - Local page: [https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html](https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html)
 - Original episode: https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html
-- Source file: `datatalksclub.github.io/_podcast/hugging-face-contributions-and-nlp-portfolio.md`
+- Source file: `content/podcasts/s09/e06.yaml`
 - Guests: [Merve Noyan](https://datatalks.club/people/mervenoyan.html)
 - Source topics: machine learning, NLP, open-source
 - Topic candidates: open source, machine learning, nlp, hugging face, data science, hiring, portfolio, reproducibility, projects sentiment analysis, projects sentiment
@@ -2068,16 +2068,16 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-team-structure-and-org-design.html](https://datatalks.club/podcast/data-science-team-structure-and-org-design.html)
 - Original episode: https://datatalks.club/podcast/data-science-team-structure-and-org-design.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-team-structure-and-org-design.md`
+- Source file: `content/podcasts/s09/e07.yaml`
 - Guests: [Lisa Cohen](https://datatalks.club/people/lisacohen.html)
 - Source topics: data science, data teams, leadership, machine learning
-- Topic candidates: data science, data teams, leadership, machine learning, data quality, experimentation, search, knowledge sharing, product engineering, lisa cohen director
+- Topic candidates: data science, data teams, leadership, machine learning, data quality, experimentation, search, product engineering design, knowledge sharing, product engineering
 - Short summary: How should you structure a data science organization to maximize product impact: centralized, embedded, or a hybrid of both? In this episode, Lisa Cohen, Director of Data Science at Twitter who leads 70 data scientists and previously led Azure Customer Growth Analytics at Microsoft, walks through practical tradeoffs and implementation patterns for designing high-impact data science orgs.
 - Chapter summary:
   - 1:17 - [Guest Introduction: Lisa Cohen, Director of Data Science at Twitter](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=77)
   - 1:42 - [Career Background: Applied Math, Microsoft telemetry, Azure to Twitter](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=102)
   - 6:27 - [Org Models Overview: Centralized vs decentralized data science organization](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=387)
-  - 8:34 - [Embedding Explained: Reporting lines vs day-to-day integration with feature](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=514)
+  - 8:34 - [Embedding Explained: Reporting lines vs day-to-day integration with feature teams](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=514)
   - 10:41 - [Hybrid Structure: Centralization per division and multiple DS orgs](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=641)
   - 15:26 - [Reporting Structure: Embedded teams vs centralized data science reporting](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=926)
   - 18:43 - [Team Rhythms & Planning: Cross-functional ceremonies and dependency management](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1123)
@@ -2085,16 +2085,16 @@ Use it before opening full podcast source files.
   - 24:53 - [Twitter’s Approach: Hybrid per-division model for product and ads](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1493)
   - 25:48 - [Decentralized Model: Immersive domain context, faster decisions, career tradeoffs](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1548)
   - 29:25 - [Centralized Model: Knowledge sharing, consistency, and context-building challenges](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1765)
-  - 30:52 - [Communicating Insights: Translating metrics for product, engineering, and](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1852)
+  - 30:52 - [Communicating Insights: Translating metrics for product, engineering, and design](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1852)
   - 33:08 - [Starting Data Science: Foundations—data pipelines, data quality, and analytics](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=1988)
-  - 36:49 - [Staffing Guidance: Engineers-to-data-scientist ratios and ML partnerships](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=2209)
+  - 36:49 - [Staffing Guidance: Engineers-to-data-scientist ratios and ML partnerships (8:1 reference)](https://www.youtube.com/watch?v=F_rJ4fg5ZEA&t=2209)
   - 9 more chapter clips in the source file.
 
 ### From Developer to Startup Founder: Building a Career Through Open Source
 
 - Local page: [https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html](https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html)
 - Original episode: https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html
-- Source file: `datatalksclub.github.io/_podcast/open-source-turned-into-career-and-startup-creation.md`
+- Source file: `content/podcasts/s09/e08.yaml`
 - Guests: [Will McGugan](https://datatalks.club/people/willmcgugan.html)
 - Source topics: open-source, startups, career growth, entrepreneurship
 - Topic candidates: open source, startups, career growth, entrepreneurship, freelance, hiring, will mcgugan python, mcgugan python open, python open source, open source maintainer
@@ -2120,7 +2120,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/hiring-for-data-science-jobs-interview-questions-skills.html](https://datatalks.club/podcast/hiring-for-data-science-jobs-interview-questions-skills.html)
 - Original episode: https://datatalks.club/podcast/hiring-for-data-science-jobs-interview-questions-skills.html
-- Source file: `datatalksclub.github.io/_podcast/hiring-for-data-science-jobs-interview-questions-skills.md.md`
+- Source file: `content/podcasts/s09/e09.yaml`
 - Guests: [Olga Ivina](https://datatalks.club/people/olgaivina.html)
 - Source topics: data science, career growth, hiring, MLOps
 - Topic candidates: data science, hiring, mlops, career growth, career transition, rag, search, career beginnings applied, beginnings applied mathematics, applied mathematics forecasting
@@ -2146,7 +2146,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html](https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html)
 - Original episode: https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-for-public-policy-ethical-ai-social-impact.md`
+- Source file: `content/podcasts/s10/e01.yaml`
 - Guests: [Christine Cepelak](https://datatalks.club/people/christinecepelak.html)
 - Source topics: data science, public policy, ethical AI, social impact
 - Topic candidates: data science, public policy, social impact, ethical ai, computer vision, data strategy, hiring, search, data science public, science public policy
@@ -2172,7 +2172,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html](https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html)
 - Original episode: https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-job-red-flags-and-mismatched-roles.md`
+- Source file: `content/podcasts/s10/e02.yaml`
 - Guests: [Tereza Iofciu](https://datatalks.club/people/terezaiofciu.html)
 - Source topics: data science, data engineering, career growth, hiring, data teams, team building, job search
 - Topic candidates: data engineering, data science, hiring, data teams, career growth, team building, job search, leadership, retrieval, search
@@ -2198,7 +2198,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mlops-model-monitoring-data-observability.html](https://datatalks.club/podcast/mlops-model-monitoring-data-observability.html)
 - Original episode: https://datatalks.club/podcast/mlops-model-monitoring-data-observability.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-model-monitoring-data-observability.md`
+- Source file: `content/podcasts/s10/e03.yaml`
 - Guests: [Danny Leybzon](https://datatalks.club/people/dannyleybzon.html)
 - Source topics: MLOps, tools, data engineering
 - Topic candidates: mlops, tools, data engineering, machine learning, model monitoring, data observability, hiring, search, mlops architect, danny leybzon mlops
@@ -2224,7 +2224,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/scaling-enterprise-ai-mlops-data-first-strategy.html](https://datatalks.club/podcast/scaling-enterprise-ai-mlops-data-first-strategy.html)
 - Original episode: https://datatalks.club/podcast/scaling-enterprise-ai-mlops-data-first-strategy.html
-- Source file: `datatalksclub.github.io/_podcast/scaling-enterprise-ai-mlops-data-first-strategy.md`
+- Source file: `content/podcasts/s10/e04.yaml`
 - Guests: [Alexander Hendorf](https://datatalks.club/people/alexanderhendorf.html)
 - Source topics: MLOps, AI, machine learning, data engineering, open-source
 - Topic candidates: machine learning, open source, mlops, ai, data engineering, experimentation, leadership, rag, reproducibility, deep learning
@@ -2238,9 +2238,9 @@ Use it before opening full podcast source files.
   - 11:33 - [Conference Organizing: becoming chair, scaling events, and organizer summit](https://www.youtube.com/watch?v=Vms29u9xC3k&t=693)
   - 16:31 - [Public Speaking: generating talk ideas and learning through presentations](https://www.youtube.com/watch?v=Vms29u9xC3k&t=991)
   - 20:56 - [Technical Talks: Pandas deep dives and "Deep Learning for Fun & Profit"](https://www.youtube.com/watch?v=Vms29u9xC3k&t=1256)
-  - 24:31 - [Communicating AI to Business: simplification, open source, and stakeholder](https://www.youtube.com/watch?v=Vms29u9xC3k&t=1471)
+  - 24:31 - [Communicating AI to Business: simplification, open source, and stakeholder buy-in](https://www.youtube.com/watch?v=Vms29u9xC3k&t=1471)
   - 31:18 - [Enterprise AI Strategy: aligning initiatives, experiments, and company goals](https://www.youtube.com/watch?v=Vms29u9xC3k&t=1878)
-  - 36:50 - [Experimentation Reality: evaluation, transparency, and avoiding hype-driven](https://www.youtube.com/watch?v=Vms29u9xC3k&t=2210)
+  - 36:50 - [Experimentation Reality: evaluation, transparency, and avoiding hype-driven bets](https://www.youtube.com/watch?v=Vms29u9xC3k&t=2210)
   - 37:22 - [AI Limitations Illustrated: realistic expectations (Beethoven example)](https://www.youtube.com/watch?v=Vms29u9xC3k&t=2242)
   - 42:48 - [Innovation Patience: retrospectives, avoiding over-engineering, and timing](https://www.youtube.com/watch?v=Vms29u9xC3k&t=2568)
   - 46:03 - [Prioritization Over Perfection: "good enough" engineering and impact focus](https://www.youtube.com/watch?v=Vms29u9xC3k&t=2763)
@@ -2250,7 +2250,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html)
 - Original episode: https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html
-- Source file: `datatalksclub.github.io/_podcast/scaling-data-engineering-teams-self-service-platforms.md`
+- Source file: `content/podcasts/s10/e05.yaml`
 - Guests: [Mehdi OUAZZA](https://datatalks.club/people/mehdiouazza.html)
 - Source topics: data engineering, data governance, tools, open-source, career development
 - Topic candidates: data engineering, open source, data governance, tools, career development, hiring, orchestration, data platform, growing data engineering, data engineering team
@@ -2276,7 +2276,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-mesh-architecture-decentralized-data-products.html](https://datatalks.club/podcast/data-mesh-architecture-decentralized-data-products.html)
 - Original episode: https://datatalks.club/podcast/data-mesh-architecture-decentralized-data-products.html
-- Source file: `datatalksclub.github.io/_podcast/data-mesh-architecture-decentralized-data-products.md`
+- Source file: `content/podcasts/s10/e06.yaml`
 - Guests: [Zhamak Dehghani](https://datatalks.club/people/zhamakdehghani.html)
 - Source topics: data mesh, data engineering
 - Topic candidates: data mesh, data engineering, data product, data quality, firmware distributed systems, distributed systems career, systems career highlights, consulting practice building, practice building data, building data platforms
@@ -2302,7 +2302,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html](https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html)
 - Original episode: https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html
-- Source file: `datatalksclub.github.io/_podcast/nlp-dataset-creation-annotation-tools-workflows.md`
+- Source file: `content/podcasts/s10/e07.yaml`
 - Guests: [Christiaan Swart](https://datatalks.club/people/christiannswart.html)
 - Source topics: NLP, data
 - Topic candidates: nlp, data, portfolio, privacy, dataset creation, dataset creation curation, creation curation annotation, career nlp bio-nlp, comtura origin sales, origin sales call
@@ -2328,7 +2328,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-data-science-programs-and-democratizing-high-performance-computing.html](https://datatalks.club/podcast/building-data-science-programs-and-democratizing-high-performance-computing.html)
 - Original episode: https://datatalks.club/podcast/building-data-science-programs-and-democratizing-high-performance-computing.html
-- Source file: `datatalksclub.github.io/_podcast/building-data-science-programs-and-democratizing-high-performance-computing.md`
+- Source file: `content/podcasts/s10/e08.yaml`
 - Guests: [David Bader](https://datatalks.club/people/davidbader.html)
 - Source topics: data science, data analytics, tools
 - Topic candidates: data science, data analytics, tools, open source, leadership, search, njit data science, vs. industry, njit data, david bader njit
@@ -2344,7 +2344,7 @@ Use it before opening full podcast source files.
   - 13:55 - [Academic Ranks: Assistant, Associate, Full, and Distinguished Professor](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=835)
   - 17:41 - [Career Pathways: PhD, Postdoc, and Faculty Entry](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1061)
   - 19:03 - [Academic CV vs. Industry Resume: Documentation and Expectations](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1143)
-  - 24:10 - [Arkouda & ARACHNE: Interactive, Massive-scale Python Analytics and Graph](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1450)
+  - 24:10 - [Arkouda & ARACHNE: Interactive, Massive-scale Python Analytics and Graph Tools](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1450)
   - 27:35 - [Backend Performance: Chapel, Supercomputing, and Democratizing HPC](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1655)
   - 29:32 - [Research Lab as Startup: Open Source, Code Release, and Student Output](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1772)
   - 30:30 - [Finding Datasets: Synthetic Data, SNAP, and Industry Collaboration](https://www.youtube.com/watch?v=vZLlpsUlchQ&t=1830)
@@ -2354,14 +2354,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html](https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html)
 - Original episode: https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html
-- Source file: `datatalksclub.github.io/_podcast/responsible-explainable-ai-bias-detection.md`
+- Source file: `content/podcasts/s10/e09.yaml`
 - Guests: [Supreet Kaur](https://datatalks.club/people/supreetkaur.html)
 - Source topics: responsible AI, explainable AI, bias detection, fairness, governance, tools
 - Topic candidates: responsible ai, explainable ai, bias detection, fairness, governance, tools, data quality, data strategy, hiring, leadership
 - Short summary: How do you detect bias, enforce fairness, and govern AI systems in production without sacrificing business outcomes? In this episode, Supreet Kaur — AVP on Morgan Stanley’s Data Strategy and Products team, founder of DataBuzz, and mentor at Columbia and Rutgers — walks through a practical roadmap for responsible AI and explainable AI grounded in real-world examples.
 - Chapter summary:
   - 0:00 - [Episode Introduction: Responsible and Explainable AI](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=0)
-  - 2:14 - [Career Journey: Master''s, Consulting, and Founding DataBuzz](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=134)
+  - 2:14 - [Career Journey: Master's, Consulting, and Founding DataBuzz](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=134)
   - 3:54 - [Data Strategy Role: Building AI Products at Morgan Stanley](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=234)
   - 4:43 - [Responsible AI: Definition, Trust, and Stakeholder Collaboration](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=283)
   - 6:42 - [Credit Decision Bias Example: Explaining Disparate Outcomes](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=402)
@@ -2380,23 +2380,23 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/how-to-transition-into-ml-and-data-engineering-from-qa.html](https://datatalks.club/podcast/how-to-transition-into-ml-and-data-engineering-from-qa.html)
 - Original episode: https://datatalks.club/podcast/how-to-transition-into-ml-and-data-engineering-from-qa.html
-- Source file: `datatalksclub.github.io/_podcast/how-to-transition-into-ml-and-data-engineering-from-qa.md`
+- Source file: `content/podcasts/s11/e01.yaml`
 - Guests: [Alvaro Navas Peire](https://datatalks.club/people/alvaronavaspeire.html)
 - Source topics: QA, machine learning, data engineering, career transition, job search
-- Topic candidates: machine learning, data engineering, job search, qa, career transition, hiring, portfolio, search, soft skills, google cloud
+- Topic candidates: data engineering, machine learning, job search, qa, career transition, hiring, portfolio, search, soft skills, google cloud
 - Short summary: How do you move from a QA role into machine learning and data engineering—what projects, cloud skills, and interview prep actually make a difference? In this episode Alvaro Navas Peire walks through his journey from testing Android phones and QA checklists to quitting the industry, taking a gap year, and retraining in machine learning and data engineering. With an informatics engineering background and hands-on experience from postgraduate courses, Neuromatch, and DataTalks’ ML & DE Zoomcamps, Alvaro explains the.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=-xumbiXOlA8&t=0)
   - 1:15 - [Early Life & Informatics Engineering; phone industry beginnings](https://www.youtube.com/watch?v=-xumbiXOlA8&t=75)
   - 3:41 - [Phone prototyping and field testing: QA checklists, CTS & RF testing](https://www.youtube.com/watch?v=-xumbiXOlA8&t=221)
   - 8:35 - [Career pivot: quitting QA, gap year, and discovering machine learning](https://www.youtube.com/watch?v=-xumbiXOlA8&t=515)
-  - 13:32 - [Structured learning path: postgraduate course, Neuromatch Academy, ML & Data](https://www.youtube.com/watch?v=-xumbiXOlA8&t=812)
+  - 13:32 - [Structured learning path: postgraduate course, Neuromatch Academy, ML & Data Engineering Zoomcamps](https://www.youtube.com/watch?v=-xumbiXOlA8&t=812)
   - 17:57 - [Job search strategy: improving soft skills, hiring a coach, and CV redesign](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1077)
   - 22:38 - [Interview soft skills: role-play, confidence building, and behavioral prep](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1358)
   - 24:57 - [Zoomcamp projects: speed-dating EDA and vegetable image-classification](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1497)
   - 27:16 - [Project deployment experience: Google Cloud, AWS exercises, and cloud credits](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1636)
   - 28:52 - [Presenting projects objectively: avoid underselling and focus on facts](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1732)
-  - 31:38 - [Interview formats encountered: take-home tasks, time-series exercise, and](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1898)
+  - 31:38 - [Interview formats encountered: take-home tasks, time-series exercise, and NLP-focused hiring](https://www.youtube.com/watch?v=-xumbiXOlA8&t=1898)
   - 34:01 - [Cloud familiarity in interviews: Google Cloud, Azure, AWS—what mattered](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2041)
   - 35:02 - [Creating technical notes: long-form Markdown, GitHub gists, and screenshots](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2102)
   - 37:18 - [Note-taking workflow: video pause-write method, indexes, and VS Code](https://www.youtube.com/watch?v=-xumbiXOlA8&t=2238)
@@ -2406,7 +2406,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html](https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html)
 - Original episode: https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html
-- Source file: `datatalksclub.github.io/_podcast/hiring-and-managing-data-science-teams-in-b2b-saas.md`
+- Source file: `content/podcasts/s11/e02.yaml`
 - Guests: [Katie Bauer](https://datatalks.club/people/katiebauer.html)
 - Source topics: data science, career development, career growth, hiring, management, team building, mentorship
 - Topic candidates: data science, career growth, hiring, career development, management, team building, mentorship, leadership, data science manager, head data
@@ -2432,7 +2432,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html](https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html)
 - Original episode: https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html
-- Source file: `datatalksclub.github.io/_podcast/dataops-and-gitops-best-practices-for-data-teams.md`
+- Source file: `content/podcasts/s11/e03.yaml`
 - Guests: [Tomasz Hinc](https://datatalks.club/people/tomaszhinc.html)
 - Source topics: DataOps, GitOps, data teams, tools
 - Topic candidates: dataops, data teams, gitops, tools, data engineering, machine learning, product analytics, data science, rag, reproducibility
@@ -2458,7 +2458,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html](https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html)
 - Original episode: https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html
-- Source file: `datatalksclub.github.io/_podcast/building-open-source-data-product-for-identity-resolution.md`
+- Source file: `content/podcasts/s11/e04.yaml`
 - Guests: [Sonal Goyal](https://datatalks.club/people/sonalgoyal.html)
 - Source topics: machine learning, MLOps, data engineering, open-source, product management
 - Topic candidates: open source, machine learning, mlops, data engineering, product management, data governance, identity resolution, data product, hiring, use cases
@@ -2484,7 +2484,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html](https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html)
 - Original episode: https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html
-- Source file: `datatalksclub.github.io/_podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.md`
+- Source file: `content/podcasts/s11/e05.yaml`
 - Guests: [Andrey Shtylenko](https://datatalks.club/people/andreyshtylenko.html)
 - Source topics: data science, industrial AI, ai adoption, ai, MLOps
 - Topic candidates: data science, mlops, ai adoption, industrial ai, ai, computer vision, data teams, machine learning, career growth, search
@@ -2510,10 +2510,10 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-data-products-product-owner-vs-product-manager.html](https://datatalks.club/podcast/building-data-products-product-owner-vs-product-manager.html)
 - Original episode: https://datatalks.club/podcast/building-data-products-product-owner-vs-product-manager.html
-- Source file: `datatalksclub.github.io/_podcast/building-data-products-product-owner-vs-product-manager.md`
+- Source file: `content/podcasts/s11/e06.yaml`
 - Guests: [Anna Hannemann](https://datatalks.club/people/annahannemann.html)
 - Source topics: data products, product owners, product managers, data science, machine learning, MLOps
-- Topic candidates: data science, mlops, data products, product owners, product managers, machine learning, data product, hiring, leadership, portfolio
+- Topic candidates: data science, mlops, product owners, data products, product managers, machine learning, data product, hiring, leadership, portfolio
 - Short summary: How do you scale recommender systems, hire for production ML, and model price markdowns to reduce waste—and who should own those decisions? In this episode, Anna Hannemann, Domain Owner for Data Science at Metro.digital, walks through practical answers informed by her PhD in Data Science and prior leadership of recommender and robotics/smart logistics teams.
 - Chapter summary:
   - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=rTRTjB6cGng&t=0)
@@ -2525,7 +2525,7 @@ Use it before opening full podcast source files.
   - 22:08 - [Recommender systems at METRO: API-first design and scaling](https://www.youtube.com/watch?v=rTRTjB6cGng&t=1328)
   - 30:01 - [Hiring strategy for production ML: data scientist, ML engineer, MLOps](https://www.youtube.com/watch?v=rTRTjB6cGng&t=1801)
   - 34:53 - [Recommender algorithms: collaborative filtering and Word2Vec variants](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2093)
-  - 35:55 - [Essential skills: metrics, trade-offs, and technical literacy for product](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2155)
+  - 35:55 - [Essential skills: metrics, trade-offs, and technical literacy for product owners](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2155)
   - 38:32 - [Domain owner role: aligning data scientists across product teams](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2312)
   - 40:01 - [People management at scale: directs, reviews, and cross-team enablement](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2401)
   - 41:34 - [Price markdown modeling: reducing waste and optimal discounting](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2494)
@@ -2536,7 +2536,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html](https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html)
 - Original episode: https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html
-- Source file: `datatalksclub.github.io/_podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.md`
+- Source file: `content/podcasts/s11/e07.yaml`
 - Guests: [Nikola Maksimovic](https://datatalks.club/people/nikolamaksimovic.html)
 - Source topics: data science, analytics engineering, career transition, tools
 - Topic candidates: analytics engineering, data science, career transition, tools, a/b testing, product analytics, data modeling, switching marketing analytics, marketing analytics engineering, early career startup
@@ -2553,7 +2553,7 @@ Use it before opening full podcast source files.
   - 12:50 - [Transition Phase: Balancing Marketing Work and BI Projects](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=770)
   - 14:14 - [Current Responsibilities: Analytics Engineering, Product Support & A/B Testing](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=854)
   - 18:34 - [Data Modeling in Practice: DBT Migration and Transformation Layers](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1114)
-  - 20:34 - [Analytics Tooling Stack: Snowplow, DBT, Looker, Redshift, Airflow, Airbyte,](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1234)
+  - 20:34 - [Analytics Tooling Stack: Snowplow, DBT, Looker, Redshift, Airflow, Airbyte, Redash](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1234)
   - 22:08 - [DBT Implementation: Leading a Migration Project and Data Modeling Learnings](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1328)
   - 23:12 - [Looker & LookML Experience: Reporting and Dashboard Building](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1392)
   - 13 more chapter clips in the source file.
@@ -2562,7 +2562,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-journalism-python-visualization-storytelling.html](https://datatalks.club/podcast/data-journalism-python-visualization-storytelling.html)
 - Original episode: https://datatalks.club/podcast/data-journalism-python-visualization-storytelling.html
-- Source file: `datatalksclub.github.io/_podcast/data-journalism-python-visualization-storytelling.md`
+- Source file: `content/podcasts/s11/e08.yaml`
 - Guests: [Angelica Lo Duca](https://datatalks.club/people/angelicaloduca.html)
 - Source topics: data journalism, data science, data visualization, tools
 - Topic candidates: data science, data journalism, data visualization, tools, data engineering, technical writing, portfolio, search, duca researcher professor, career journey cryptography
@@ -2588,25 +2588,25 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html](https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html)
 - Original episode: https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html
-- Source file: `datatalksclub.github.io/_podcast/teaching-mentoring-data-analytics-fintech.md`
+- Source file: `content/podcasts/s11/e09.yaml`
 - Guests: [Irina Brudaru](https://datatalks.club/people/irinabrudaru.html)
 - Source topics: data analytics, fintech, mentoring, teaching, data science
-- Topic candidates: data science, data analytics, fintech, mentoring, teaching, product analytics, career transition, data engineering, search, irina brudaru teacher
+- Topic candidates: data science, data analytics, fintech, mentoring, teaching, product analytics, career transition, data engineering, data teams, search
 - Short summary: How do you design a FinTech data analytics curriculum that teaches fraud detection, chargeback modeling, and real-world cloud skills while also mentoring diverse learners? In this episode, Irina Brudaru — Head of Data & Analytics at Finlex, former Google data leader, and long-time mentor and teacher — walks through building practical FinTech courses informed by industry experience across Berlin, Amsterdam and the Bay Area.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=saaRRzgHsmE&t=0)
-  - 1:08 - [Guest Overview: Irina Brudaru — teacher, curriculum developer, mentor in](https://www.youtube.com/watch?v=saaRRzgHsmE&t=68)
+  - 1:08 - [Guest Overview: Irina Brudaru — teacher, curriculum developer, mentor in data analytics](https://www.youtube.com/watch?v=saaRRzgHsmE&t=68)
   - 2:13 - [Career Origins: early computing, Romania education, Max Planck research](https://www.youtube.com/watch?v=saaRRzgHsmE&t=133)
   - 3:41 - [Industry Transition: data consulting, BI, Google and product analytics experience](https://www.youtube.com/watch?v=saaRRzgHsmE&t=221)
-  - 6:16 - [International Roles & Management: San Francisco, Netherlands, Berlin; leading](https://www.youtube.com/watch?v=saaRRzgHsmE&t=376)
+  - 6:16 - [International Roles & Management: San Francisco, Netherlands, Berlin; leading data teams](https://www.youtube.com/watch?v=saaRRzgHsmE&t=376)
   - 8:57 - [Early Mentoring Wins: mentoring family, interns, and career pivot stories](https://www.youtube.com/watch?v=saaRRzgHsmE&t=537)
   - 9:34 - [Mentoring Methods: visual explanations, learner-centered teaching techniques](https://www.youtube.com/watch?v=saaRRzgHsmE&t=574)
   - 9:57 - [Community Teaching: NGOs, bootcamps, and FrauenLoop volunteer work](https://www.youtube.com/watch?v=saaRRzgHsmE&t=597)
-  - 13:18 - [Curriculum Design for FinTech: AI Guild program planning and certification](https://www.youtube.com/watch?v=saaRRzgHsmE&t=798)
-  - 14:56 - [Curriculum Components: fraud, chargeback, ML in production, and business](https://www.youtube.com/watch?v=saaRRzgHsmE&t=896)
+  - 13:18 - [Curriculum Design for FinTech: AI Guild program planning and certification integration](https://www.youtube.com/watch?v=saaRRzgHsmE&t=798)
+  - 14:56 - [Curriculum Components: fraud, chargeback, ML in production, and business skills](https://www.youtube.com/watch?v=saaRRzgHsmE&t=896)
   - 18:27 - [Instructor Sourcing & Storytelling: finding teachers and teaching data storytelling](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1107)
-  - 22:14 - [Fraud Detection & Chargeback Modeling: rule-based vs neural approaches in](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1334)
-  - 25:43 - [Hands-on Cloud Teaching: BigQuery labs, student cloud access, demystifying](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1543)
+  - 22:14 - [Fraud Detection & Chargeback Modeling: rule-based vs neural approaches in FinTech](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1334)
+  - 25:43 - [Hands-on Cloud Teaching: BigQuery labs, student cloud access, demystifying Google Cloud](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1543)
   - 28:54 - [Overcoming Cloud Reluctance: focusing on essential cloud skills for analysts](https://www.youtube.com/watch?v=saaRRzgHsmE&t=1734)
   - 10 more chapter clips in the source file.
 
@@ -2614,7 +2614,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-software-engineering-to-leading-data-science-teams.html](https://datatalks.club/podcast/from-software-engineering-to-leading-data-science-teams.html)
 - Original episode: https://datatalks.club/podcast/from-software-engineering-to-leading-data-science-teams.html
-- Source file: `datatalksclub.github.io/_podcast/from-software-engineering-to-leading-data-science-teams.md`
+- Source file: `content/podcasts/s12/e01.yaml`
 - Guests: [Sadat Anwar](https://datatalks.club/people/sadatanwar.html)
 - Source topics: career transition, software engineering, data science, machine learning, leadership, team building
 - Topic candidates: data science, software engineering, machine learning, leadership, career transition, team building, computer vision, data engineering, experimentation, hiring
@@ -2622,25 +2622,25 @@ Use it before opening full podcast source files.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=0)
   - 1:05 - [Episode Overview: From Software Engineer to Data Science Manager](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=65)
-  - 1:37 - [Early Career & Education: Aspiring Doctor, Electronics Bachelor, Informatics](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=97)
+  - 1:37 - [Early Career & Education: Aspiring Doctor, Electronics Bachelor, Informatics Master](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=97)
   - 3:12 - [Fraunhofer Research Assistant: Computer Vision and Car Dent Detection](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=192)
   - 6:31 - [Search Engineering at OLX: First Day Firefighting and Team Onboarding](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=391)
   - 8:42 - [Solr Autoscaling: Root Cause, CPU Load, and Scheduled Scaling Fixes](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=522)
-  - 10:37 - [Decoupling Search from Monolith: Proposal, Implementation, and Experiment](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=637)
+  - 10:37 - [Decoupling Search from Monolith: Proposal, Implementation, and Experiment Velocity](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=637)
   - 14:30 - [Tech Stack for Search: Kotlin Services, Python Satellites, and ML Integrations](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=870)
   - 15:13 - [First ML Project: Master’s Thesis on Neural Networks for Energy Forecasting](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=913)
-  - 18:58 - [20% Time Success: Spellchecker Attempt, Word2Vec, and Recommendation System](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1138)
+  - 18:58 - [20% Time Success: Spellchecker Attempt, Word2Vec, and Recommendation System Wins](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1138)
   - 20:47 - [Learning Approach: "Act Before You Think" and Building Practical ML Experience](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1247)
   - 21:58 - [Safety Nets for Experimentation: Feature Flags, Backups, Monitoring, Experimentation](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1318)
   - 25:11 - [Path to Management: Opportunity, Promotion, and Timing](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1511)
-  - 26:28 - [Internal Hiring Process: Panel Interviews, Feedback, and Internal Candidate](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1588)
+  - 26:28 - [Internal Hiring Process: Panel Interviews, Feedback, and Internal Candidate Dynamics](https://www.youtube.com/watch?v=xyTfqIWeKf8&t=1588)
   - 13 more chapter clips in the source file.
 
 ### Practical Skills for Data Professionals in SaaS: Bridging the Gap between Data and Business
 
 - Local page: [https://datatalks.club/podcast/data-professionals-business-skills-in-saas.html](https://datatalks.club/podcast/data-professionals-business-skills-in-saas.html)
 - Original episode: https://datatalks.club/podcast/data-professionals-business-skills-in-saas.html
-- Source file: `datatalksclub.github.io/_podcast/data-professionals-business-skills-in-saas.md`
+- Source file: `content/podcasts/s12/e02.yaml`
 - Guests: [Loris Marini](https://datatalks.club/people/lorismarini.html)
 - Source topics: data science, MLOps, communication, tools, career transition
 - Topic candidates: data science, mlops, communication, tools, career transition, community building, rag, search, discovering data, physics data science
@@ -2666,7 +2666,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-centric-ai.html](https://datatalks.club/podcast/data-centric-ai.html)
 - Original episode: https://datatalks.club/podcast/data-centric-ai.html
-- Source file: `datatalksclub.github.io/_podcast/data-centric-ai.md`
+- Source file: `content/podcasts/s12/e03.yaml`
 - Guests: [Marysia Winkels](https://datatalks.club/people/marysiawinkels.html)
 - Source topics: machine learning, data science, MLOps, tools, data governance
 - Topic candidates: data science, machine learning, mlops, tools, data governance, embeddings, search, ai education geometric, education geometric deep, geometric deep learning
@@ -2692,7 +2692,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html](https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html)
 - Original episode: https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html
-- Source file: `datatalksclub.github.io/_podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.md`
+- Source file: `content/podcasts/s12/e04.yaml`
 - Guests: [Johanna Bayer](https://datatalks.club/people/johannabayer.html)
 - Source topics: open science, software engineering, academia, teaching
 - Topic candidates: software engineering, open science, academia, teaching, open source, machine learning, reproducibility, search, curriculum reproducible, johanna bayer psychology
@@ -2718,7 +2718,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html](https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html)
 - Original episode: https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html
-- Source file: `datatalksclub.github.io/_podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.md`
+- Source file: `content/podcasts/s12/e05.yaml`
 - Guests: [Pauline Clavelloux](https://datatalks.club/people/paulineclavelloux.html)
 - Source topics: indie hacking, bootstrapping, side projects, data science, machine learning, generative AI, entrepreneurship, freelance
 - Topic candidates: data science, generative ai, indie hacking, side projects, bootstrapping, machine learning, entrepreneurship, freelance, data engineering, career journey engineering
@@ -2744,7 +2744,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html](https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html)
 - Original episode: https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html
-- Source file: `datatalksclub.github.io/_podcast/machine-learning-data-science-interview-prep.md`
+- Source file: `content/podcasts/s12/e06.yaml`
 - Guests: [Luke Whipps](https://datatalks.club/people/lukewhipps.html)
 - Source topics: job search, career growth, hiring, data science
 - Topic candidates: hiring, data science, job search, career growth, machine learning, search, interview prep, luke whipps neural, whipps neural ai, recruitment career ml
@@ -2770,7 +2770,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html](https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html)
 - Original episode: https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html
-- Source file: `datatalksclub.github.io/_podcast/how-to-grow-your-ml-engineering-career.md`
+- Source file: `content/podcasts/s12/e07.yaml`
 - Guests: [Krzysztof Szafanek](https://datatalks.club/people/krzysztofszafanek.html)
 - Source topics: machine learning, career transitions, LLMs, hiring, career strategy
 - Topic candidates: machine learning, llms, hiring, career transitions, career strategy, career transition, ml engineering, ml platform, game development, career web game
@@ -2796,7 +2796,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html](https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html)
 - Original episode: https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html
-- Source file: `datatalksclub.github.io/_podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.md`
+- Source file: `content/podcasts/s12/e09.yaml`
 - Guests: [Tatiana Gabruseva](https://datatalks.club/people/tatianagabruseva.html)
 - Source topics: machine learning, career transition, MLOps, staff AI engineer, career growth
 - Topic candidates: machine learning, career growth, mlops, staff ai engineer, career transition, ai engineer, computer vision, hiring, leadership, search
@@ -2808,7 +2808,7 @@ Use it before opening full podcast source files.
   - 3:24 - [Onboarding shock at LinkedIn and industry mindset shift](https://www.youtube.com/watch?v=_xr1_xb736E&t=204)
   - 5:43 - [Ramping up technical stack as a tech lead (Scala, Spark, Kubernetes)](https://www.youtube.com/watch?v=_xr1_xb736E&t=343)
   - 7:30 - [Staff AI Engineer role: opinion, strategy, and cross-functional influence](https://www.youtube.com/watch?v=_xr1_xb736E&t=450)
-  - 11:04 - [Staff engineer archetypes: deep specialist, cross-team advisor, hands-on](https://www.youtube.com/watch?v=_xr1_xb736E&t=664)
+  - 11:04 - [Staff engineer archetypes: deep specialist, cross-team advisor, hands-on mentor](https://www.youtube.com/watch?v=_xr1_xb736E&t=664)
   - 14:41 - [Transferring academic skills to industry leadership and roadmapping](https://www.youtube.com/watch?v=_xr1_xb736E&t=881)
   - 16:47 - [Onboarding priorities: common mistakes and faster learning](https://www.youtube.com/watch?v=_xr1_xb736E&t=1007)
   - 17:45 - [Mentorship importance for onboarding and career growth](https://www.youtube.com/watch?v=_xr1_xb736E&t=1065)
@@ -2822,7 +2822,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-ml-communities-diversity-and-career-growth.html](https://datatalks.club/podcast/building-ml-communities-diversity-and-career-growth.html)
 - Original episode: https://datatalks.club/podcast/building-ml-communities-diversity-and-career-growth.html
-- Source file: `datatalksclub.github.io/_podcast/building-ml-communities-diversity-and-career-growth.md`
+- Source file: `content/podcasts/s13/e01.yaml`
 - Guests: [Dânia Meira](https://datatalks.club/people/daniameira.html)
 - Source topics: data science, machine learning, community building, diversity, career growth
 - Topic candidates: machine learning, data science, career growth, community building, diversity, freelance, hiring, leadership, rag, datalift summit
@@ -2837,7 +2837,7 @@ Use it before opening full podcast source files.
   - 11:17 - [Community Origin Story: From women’s meetups to a broader support network](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=677)
   - 15:21 - [Community Growth: Monthly dinners, global expansion, and membership scale](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=921)
   - 16:45 - [Datalift Summit Origin: Organizing the first in-person conference post-COVID](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1005)
-  - 19:51 - [Meetup Content Strategy: Curating panels on career options and practical](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1191)
+  - 19:51 - [Meetup Content Strategy: Curating panels on career options and practical topics](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1191)
   - 23:15 - [Diversity in Berlin: Internationality, gender balance, and workplace culture](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1395)
   - 26:19 - [Broader Diversity Dimensions: Backgrounds, nationality, and neurodiversity](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1579)
   - 27:19 - [Business Case for Diversity: Inclusive teams, product fit, and market reach](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1639)
@@ -2848,7 +2848,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-science-and-analytics-for-nonprofits-tech-for-good.html](https://datatalks.club/podcast/data-science-and-analytics-for-nonprofits-tech-for-good.html)
 - Original episode: https://datatalks.club/podcast/data-science-and-analytics-for-nonprofits-tech-for-good.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-and-analytics-for-nonprofits-tech-for-good.md`
+- Source file: `content/podcasts/s13/e02.yaml`
 - Guests: [Parvathy Krishnan](https://datatalks.club/people/parvathykrishnan.html)
 - Source topics: nonprofit, data maturity, data science, analytics
 - Topic candidates: data science, data maturity, nonprofit, analytics, data engineering, data governance, privacy, search, analytics better world, better world mission
@@ -2874,7 +2874,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.html](https://datatalks.club/podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.html)
 - Original episode: https://datatalks.club/podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.html
-- Source file: `datatalksclub.github.io/_podcast/biohacking-productivity-for-data-scientists-and-ml-engineers.md`
+- Source file: `content/podcasts/s13/e03.yaml`
 - Guests: [Ruslan Shchuchkin](https://datatalks.club/people/ruslanshchuchkin.html)
 - Source topics: biohacking, productivity
 - Topic candidates: biohacking, productivity, data science, career journey business/marketing, journey business/marketing data, business/marketing data science, procrastination perfectionism acceptance, perfectionism acceptance deadline, acceptance deadline effects, biohacking defined behavioral
@@ -2900,7 +2900,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html](https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html)
 - Original episode: https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html
-- Source file: `datatalksclub.github.io/_podcast/data-consulting-business-pricing-and-client-acquisition.md`
+- Source file: `content/podcasts/s13/e04.yaml`
 - Guests: [Aleksander Kruszelnicki](https://datatalks.club/people/aleksanderkruszelnicki.html)
 - Source topics: consulting, entrepreneurship, freelance, data strategy, business development, career growth, startups
 - Topic candidates: consulting, entrepreneurship, freelance, data strategy, business development, career growth, startups, career journey archaeology, journey archaeology origin, archaeology origin story
@@ -2926,10 +2926,10 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/software-engineering-for-machine-learning.html](https://datatalks.club/podcast/software-engineering-for-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/software-engineering-for-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/software-engineering-for-machine-learning.md`
+- Source file: `content/podcasts/s13/e05.yaml`
 - Guests: [Nadia Nahar](https://datatalks.club/people/nadianahar.html)
 - Source topics: software engineering, machine learning, MLOps
-- Topic candidates: software engineering, machine learning, mlops, search, open-source ml, ml products, responsible ai, nadia nahar phd, nahar phd software, phd software engineering
+- Topic candidates: software engineering, machine learning, mlops, search, responsible ai, open-source ml, ml products, nadia nahar phd, nahar phd software, phd software engineering
 - Short summary: How do teams prevent hidden technical debt in ML systems before it derails production? In this episode, Nadia Nahar, a PhD student in Software Engineering at Carnegie Mellon University, walks through the software-engineering challenges unique to machine learning and practical steps to reduce long-term costs.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=0)
@@ -2943,16 +2943,16 @@ Use it before opening full podcast source files.
   - 15:17 - [Artifact Analysis: building an open-source ML product dataset](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=917)
   - 19:05 - [Open-Source ML Products: dataset size (~300 repos) and availability issues](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1145)
   - 21:54 - [Product Criteria: distinguishing ML products from models and APIs](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1314)
-  - 24:03 - [Dataset Research Questions: development order, collaboration, testing, ops,](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1443)
+  - 24:03 - [Dataset Research Questions: development order, collaboration, testing, ops, responsible AI](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1443)
   - 26:02 - [Analysis Approach: manual review augmented by scripts (commits & code)](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1562)
-  - 29:42 - [Failure Modes: discontinuation, unmet requirements, poor data, deployment](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1782)
+  - 29:42 - [Failure Modes: discontinuation, unmet requirements, poor data, deployment gaps](https://www.youtube.com/watch?v=35Ch8xL2SA8&t=1782)
   - 8 more chapter clips in the source file.
 
 ### Master Data Science Management: Agile ML, Debrief Culture, Metrics & Scale to Production
 
 - Local page: [https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html](https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/data-science-management-and-agile-machine-learning.md`
+- Source file: `content/podcasts/s13/e06.yaml`
 - Guests: [Shir Meir Lador](https://datatalks.club/people/shirmeirlador.html)
 - Source topics: management, machine learning
 - Topic candidates: management, machine learning, a/b testing, data science, experimentation, leadership, secret sauce data, sauce data science, data science management, electrical engineering document
@@ -2978,14 +2978,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/learning-machine-learning-self-taught-bioinformatics.html](https://datatalks.club/podcast/learning-machine-learning-self-taught-bioinformatics.html)
 - Original episode: https://datatalks.club/podcast/learning-machine-learning-self-taught-bioinformatics.html
-- Source file: `datatalksclub.github.io/_podcast/learning-machine-learning-self-taught-bioinformatics.md`
+- Source file: `content/podcasts/s13/e07.yaml`
 - Guests: [Aaisha Muhammad](https://datatalks.club/people/aaishamuhammad.html)
 - Source topics: bioinformatics, machine learning, self-learning
 - Topic candidates: machine learning, bioinformatics, self-learning, mlops, search, ml zoomcamp, aaisha self-taught bioinformatician, self-taught bioinformatician ml, bioinformatician ml engineer, ml engineer scientific
 - Short summary: How do you teach yourself bioinformatics and machine learning in a way that leads to real projects and deployable models? In this episode, Aaisha Muhammad — a self-taught bioinformatician, machine learning engineer and scientific illustrator from Johannesburg and a Datatalks.Club ML Zoomcamp graduate — walks through a project-first path for learning bioinformatics and ML. We cover prioritization and avoiding FOMO, open curricula like OSSU, skill mapping with ML Zoomcamp, and practical resource evaluation (free vs.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=0)
-  - 1:14 - [Guest Overview: Aaisha — self-taught bioinformatician, ML engineer, scientific](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=74)
+  - 1:14 - [Guest Overview: Aaisha — self-taught bioinformatician, ML engineer, scientific illustrator](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=74)
   - 2:17 - [Early Learning & Homeschooling: Python, web development, and flexible study](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=137)
   - 8:33 - [Choosing What to Learn: prioritization, filtering, and avoiding FOMO](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=513)
   - 9:21 - [Open Curricula: OSSU pathway for bioinformatics](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=561)
@@ -3004,7 +3004,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/industrial-data-small-data-production-machine-learning.html](https://datatalks.club/podcast/industrial-data-small-data-production-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/industrial-data-small-data-production-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/industrial-data-small-data-production-machine-learning.md`
+- Source file: `content/podcasts/s13/e08.yaml`
 - Guests: [Rosona Eldred](https://datatalks.club/people/rosonaeldred.html)
 - Source topics: industrial data, synthetic tabular data, MLOps
 - Topic candidates: industrial data, mlops, synthetic tabular data, machine learning, search, tabular data focus, career pivot phd, pivot phd algebraic, phd algebraic topology, algebraic topology industry
@@ -3030,7 +3030,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html)
 - Original episode: https://datatalks.club/podcast/building-open-source-nlp-tool.html
-- Source file: `datatalksclub.github.io/_podcast/building-open-source-nlp-tool.md`
+- Source file: `content/podcasts/s13/e09.yaml`
 - Guests: [Johannes Hötter](https://datatalks.club/people/johanneshotter.html)
 - Source topics: NLP, machine learning, strategy, entrepreneurship, founder
 - Topic candidates: nlp, machine learning, strategy, entrepreneurship, founder, open source, developer relations, embeddings, weak supervision, nlp challenges
@@ -3056,7 +3056,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html](https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html)
 - Original episode: https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html
-- Source file: `datatalksclub.github.io/_podcast/building-scalable-and-reliable-machine-learning-systems.md`
+- Source file: `content/podcasts/s14/e01.yaml`
 - Guests: [Arseny Kravchenko](https://datatalks.club/people/arsenykravchenko.html)
 - Source topics: machine learning, MLOps, data strategy, data engineering, system design, MLOps
 - Topic candidates: mlops, machine learning, data strategy, system design, data engineering, software engineering, computer vision, search, learning system design, learning system
@@ -3082,14 +3082,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-privacy-engineering-gdpr-machine-learning.html](https://datatalks.club/podcast/data-privacy-engineering-gdpr-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/data-privacy-engineering-gdpr-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/data-privacy-engineering-gdpr-machine-learning.md`
+- Source file: `content/podcasts/s14/e02.yaml`
 - Guests: [Katharine Jarmul](https://datatalks.club/people/katharinejarmul.html)
 - Source topics: data governance, data privacy, machine learning, federated learning
-- Topic candidates: machine learning, data privacy, federated learning, data governance, generative ai, privacy, cookie consent, privacy risk, katharine jarmul privacy, jarmul privacy activist
+- Topic candidates: machine learning, data privacy, federated learning, data governance, generative ai, privacy, cookie consent, privacy risk, differential privacy, katharine jarmul privacy
 - Short summary: How can teams build useful machine learning while respecting user privacy, compliance, and re-identification risk? In this episode, Katharine Jarmul — privacy activist and Principal Data Scientist at ThoughtWorks Germany — walks through a practical Data Privacy Playbook focused on differential privacy, federated learning, privacy-enhancing technologies (PETs) and consent UX.
 - Chapter summary:
   - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=0)
-  - 1:40 - [Guest Introduction: Katharine Jarmul — privacy activist, ML engineer, ThoughtWorks,](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=100)
+  - 1:40 - [Guest Introduction: Katharine Jarmul — privacy activist, ML engineer, ThoughtWorks, book](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=100)
   - 2:32 - [Career Journey: data journalism, NLP, consulting, and machine learning](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=152)
   - 9:08 - [Startup Focus: KI Protect, pseudonymisation, encrypted & federated ML](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=548)
   - 11:33 - [Privacy Regulation Overview: GDPR, CCPA, CPRA and cookie consent defaults](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=693)
@@ -3097,18 +3097,18 @@ Use it before opening full podcast source files.
   - 16:24 - [Defining Data Privacy: legal, social, and technical perspectives](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=984)
   - 21:35 - [Practical Data Privacy (book): availability, previews, and giveaways](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1295)
   - 22:38 - [Bridging Legal & Technical Views: privacy risk, translation, and collaboration](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1358)
-  - 25:12 - [User Profiling & Fingerprinting: browser history, apps, and re-identification](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1512)
+  - 25:12 - [User Profiling & Fingerprinting: browser history, apps, and re-identification risks](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1512)
   - 30:15 - [Privacy-Friendly Personalization: session-based intent and ephemeral inference](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1815)
   - 33:08 - [Privacy Engineering & PETs: encrypted ML, federated learning, and architecture](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=1988)
   - 35:09 - [Business Case for Privacy: risk management, regulation, and customer trust](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=2109)
-  - 40:50 - [Differential Privacy Explained: formal definition, use cases, and libraries](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=2450)
+  - 40:50 - [Differential Privacy Explained: formal definition, use cases, and libraries (Tumult)](https://www.youtube.com/watch?v=gbjoFfrm4iw&t=2450)
   - 5 more chapter clips in the source file.
 
 ### Actionable Data Strategy & DataOps for AI-Powered Products: Pitch, Measure, Use GPT
 
 - Local page: [https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html](https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html)
 - Original episode: https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html
-- Source file: `datatalksclub.github.io/_podcast/data-strategy-and-dataops-for-ai-powered-products.md`
+- Source file: `content/podcasts/s14/e03.yaml`
 - Guests: [Boyan Angelov](https://datatalks.club/people/boyanangelov.html)
 - Source topics: data strategy, dataops, AI, data strategy
 - Topic candidates: data strategy, dataops, ai, data product, portfolio, data strategist, use case, becoming data strategist, data strategist accidental, strategist accidental transition
@@ -3134,7 +3134,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-governance-data-access-management.html](https://datatalks.club/podcast/data-governance-data-access-management.html)
 - Original episode: https://datatalks.club/podcast/data-governance-data-access-management.html
-- Source file: `datatalksclub.github.io/_podcast/data-governance-data-access-management.md`
+- Source file: `content/podcasts/s14/e04.yaml`
 - Guests: [Bart Vandekerckhove](https://datatalks.club/people/bartvandekerckhove.html)
 - Source topics: data governance
 - Topic candidates: data governance, data mesh, data teams, open source, dataops, privacy, data access management, access management, access requests, data access
@@ -3160,7 +3160,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html](https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html)
 - Original episode: https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html
-- Source file: `datatalksclub.github.io/_podcast/from-startup-engineering-to-freelance-data-science.md`
+- Source file: `content/podcasts/s14/e05.yaml`
 - Guests: [Antonis Stellas](https://datatalks.club/people/antonisstellas.html)
 - Source topics: freelance, startups, career growth, remote work, MLOps
 - Topic candidates: freelance, mlops, startups, career growth, remote work, data engineering, model monitoring, open source, data science, llms
@@ -3186,7 +3186,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/devrel-open-source-machine-learning.html](https://datatalks.club/podcast/devrel-open-source-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/devrel-open-source-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/devrel-open-source-machine-learning.md`
+- Source file: `content/podcasts/s14/e06.yaml`
 - Guests: [Hugo Bowne-Anderson](https://datatalks.club/people/hugobowneanderson.html)
 - Source topics: developer relations, machine learning, open-source
 - Topic candidates: machine learning, developer relations, open source, data science, community building, generative ai, portfolio, reproducibility, search, hugo bowne-anderson outerbounds
@@ -3212,20 +3212,20 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html](https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html)
 - Original episode: https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html
-- Source file: `datatalksclub.github.io/_podcast/modern-data-pipelines-orchestration-ingestion-modeling.md`
+- Source file: `content/podcasts/s14/e07.yaml`
 - Guests: [Santona Tuli](https://datatalks.club/people/santonatuli.html)
 - Source topics: data engineering, MLOps, tools
 - Topic candidates: data engineering, mlops, tools, analytics engineering, ml engineering, dataops, feature store, orchestration, search, modern data
 - Short summary: How do you build a modern data pipeline that reliably moves raw events through ingestion, dbt transformations, Airflow orchestration and into production ML and analytics? In this episode, Santona Tuli — a former CERN researcher turned ML and data engineering lead at Upsolver — walks through practical patterns and trade-offs for end-to-end pipelines. Drawing on experience from particle-physics event analysis to NLP and workflow authoring with Airflow, Santona explains where ingestion engines and declarative SQL.
 - Chapter summary:
   - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=0)
-  - 1:30 - [Career journey: CERN researcher → NLP, ML engineering, Python, Astronomer,](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=90)
+  - 1:30 - [Career journey: CERN researcher → NLP, ML engineering, Python, Astronomer, Upsolver](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=90)
   - 7:08 - [Transition to workflow authoring and orchestration (Airflow, Astronomer)](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=428)
   - 10:48 - [Upsolver vs DBT: pipeline authoring, execution engine, and ingestion focus](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=648)
   - 13:25 - [Comparing ML pipelines and analytics data pipelines](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=805)
   - 18:44 - [MLOps vs DataOps: operationalizing models vs business data](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1124)
   - 24:57 - [Analytics engineering and DBT's role in the modern data workflow](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1497)
-  - 26:43 - [Tooling landscape: orchestrators, Spark, Kafka/Kinesis, feature stores, vector](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1603)
+  - 26:43 - [Tooling landscape: orchestrators, Spark, Kafka/Kinesis, feature stores, vector DBs](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1603)
   - 29:16 - [Modern data stack choices: Upsolver, Snowflake, Databricks, build vs buy](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1756)
   - 32:57 - [Data staging and lakehouse patterns; managed ingestion hiding the stage](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=1977)
   - 37:10 - [Ingestion pre-processing: deduplication, ordering guarantees, PII masking](https://www.youtube.com/watch?v=kSTfhQ_SZgc&t=2230)
@@ -3238,7 +3238,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html](https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html)
 - Original episode: https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html
-- Source file: `datatalksclub.github.io/_podcast/building-production-ml-platform-and-mlops-team.md`
+- Source file: `content/podcasts/s14/e08.yaml`
 - Guests: [Simon Stiebellehner](https://datatalks.club/people/simonstiebellehner.html)
 - Source topics: MLOps, machine learning, leadership, career growth
 - Topic candidates: mlops, machine learning, leadership, career growth, data science, ml platform, data governance, software engineering, llms, orchestration
@@ -3264,7 +3264,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html](https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html)
 - Original episode: https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html
-- Source file: `datatalksclub.github.io/_podcast/building-explainable-and-actionable-ai-ml-systems.md`
+- Source file: `content/podcasts/s14/e09.yaml`
 - Guests: [Polina Mosolova](https://datatalks.club/people/polinamosolova.html)
 - Source topics: machine learning, AI, MLOps, explainable AI, interpretability
 - Topic candidates: mlops, explainable ai, machine learning, ai, interpretability, academic research, computer vision, llms, search, full-stack data scientist
@@ -3290,7 +3290,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ml-system-design.html](https://datatalks.club/podcast/ml-system-design.html)
 - Original episode: https://datatalks.club/podcast/ml-system-design.html
-- Source file: `datatalksclub.github.io/_podcast/ml-system-design.md`
+- Source file: `content/podcasts/s15/e01.yaml`
 - Guests: [Valerii Babushkin](https://datatalks.club/people/valeriybabushkin.html)
 - Source topics: machine learning, system design
 - Topic candidates: machine learning, system design, design docs, book announcement machine, announcement machine learning, machine learning system, learning system design, design document purpose, document purpose fail-fast, purpose fail-fast principle
@@ -3316,7 +3316,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/investing-in-open-source-developer-tools.html](https://datatalks.club/podcast/investing-in-open-source-developer-tools.html)
 - Original episode: https://datatalks.club/podcast/investing-in-open-source-developer-tools.html
-- Source file: `datatalksclub.github.io/_podcast/investing-in-open-source-developer-tools.md`
+- Source file: `content/podcasts/s15/e02.yaml`
 - Guests: [Bela Wiertz](https://datatalks.club/people/belawiertz.html)
 - Source topics: open source, tools, investing, fundraising, early-stage startups
 - Topic candidates: open source, early-stage startups, tools, investing, fundraising, community building, leadership, bela role family, role family office, career path business
@@ -3342,7 +3342,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html)
 - Original episode: https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html
-- Source file: `datatalksclub.github.io/_podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.md`
+- Source file: `content/podcasts/s15/e03.yaml`
 - Guests: [Meryem Arik](https://datatalks.club/people/meryemarik.html)
 - Source topics: LLMs, MLOps, open-source, production, retrieval-augmented generation
 - Topic candidates: llms, mlops, open source, production, retrieval-augmented generation, computer vision, data quality, vector databases, embeddings, privacy
@@ -3368,7 +3368,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html](https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html)
 - Original episode: https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html
-- Source file: `datatalksclub.github.io/_podcast/practical-llm-use-cases-and-product-patterns.md`
+- Source file: `content/podcasts/s15/e04.yaml`
 - Guests: [Sandra Kublik](https://datatalks.club/people/sandrakublik.html)
 - Source topics: LLMs
 - Topic candidates: llms, community building, generative ai, open source, embeddings, retrieval, search, language models, building llm, sandra kublik ai
@@ -3394,7 +3394,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/remote-data-engineering-work-and-building-iot-platforms.html](https://datatalks.club/podcast/remote-data-engineering-work-and-building-iot-platforms.html)
 - Original episode: https://datatalks.club/podcast/remote-data-engineering-work-and-building-iot-platforms.html
-- Source file: `datatalksclub.github.io/_podcast/remote-data-engineering-work-and-building-iot-platforms.md`
+- Source file: `content/podcasts/s15/e05.yaml`
 - Guests: [José María Sánchez Salas](https://datatalks.club/people/josemaria.html)
 - Source topics: data engineering, remote work, personal brand, career growth
 - Topic candidates: data engineering, remote work, career growth, personal brand, career transition, job search, hiring, rag, search, iot platform
@@ -3420,7 +3420,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/causal-inference-for-machine-learning.html](https://datatalks.club/podcast/causal-inference-for-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/causal-inference-for-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/causal-inference-for-machine-learning.md`
+- Source file: `content/podcasts/s15/e06.yaml`
 - Guests: [Aleksander Molak](https://datatalks.club/people/aleksandermolak.html)
 - Source topics: causal inference, LLMs, machine learning
 - Topic candidates: causal inference, llms, machine learning, a/b testing, embeddings, rag, search, molak book, causal models, aleksander molak book
@@ -3446,7 +3446,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/pragmatic-and-standardized-mlops.html](https://datatalks.club/podcast/pragmatic-and-standardized-mlops.html)
 - Original episode: https://datatalks.club/podcast/pragmatic-and-standardized-mlops.html
-- Source file: `datatalksclub.github.io/_podcast/pragmatic-and-standardized-mlops.md`
+- Source file: `content/podcasts/s15/e07.yaml`
 - Guests: [Maria Vechtomova](https://datatalks.club/people/mariavechtomova.html)
 - Source topics: MLOps
 - Topic candidates: mlops, a/b testing, data engineering, data quality, machine learning, ml engineering, software engineering, team building, orchestration, rag
@@ -3454,17 +3454,17 @@ Use it before opening full podcast source files.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=0)
   - 1:41 - [Episode Overview: Pragmatic and Standardized MLOps with Maria Vechtomova](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=101)
-  - 3:07 - [Background: Early career in data, econometrics, R to Python, and early MLOps](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=187)
+  - 3:07 - [Background: Early career in data, econometrics, R to Python, and early MLOps work](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=187)
   - 5:45 - [Early MLOps stacks: Teradata Aster, custom metadata, and orchestration](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=345)
   - 8:03 - [Role Overview: MLOps Tech Lead / Manager of Machine Learning Engineering](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=483)
   - 9:45 - [Marvelous MLOps: blog, LinkedIn presence, and content cadence](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=585)
   - 11:10 - [Defining MLOps: enablement, reproducibility, and teaching data scientists](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=670)
-  - 12:42 - [Central MLOps team responsibilities: infrastructure, reusable CI/CD, and](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=762)
+  - 12:42 - [Central MLOps team responsibilities: infrastructure, reusable CI/CD, and monitoring](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=762)
   - 14:45 - [Toollandscape overload: MAD landscape, FOMO, and organizational challenges](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=885)
-  - 16:27 - [Pragmatic MLOps: leverage existing infra (Kubernetes, Git, CI/CD) not new](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=987)
-  - 18:41 - [Essential MLOps stack: version control, CI/CD, registries, model registry,](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1121)
+  - 16:27 - [Pragmatic MLOps: leverage existing infra (Kubernetes, Git, CI/CD) not new tools](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=987)
+  - 18:41 - [Essential MLOps stack: version control, CI/CD, registries, model registry, deployment, monitoring](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1121)
   - 20:49 - [Model artifacts & registry options: Artifactory, S3, and MLflow alternatives](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1249)
-  - 22:23 - [MLOps maturity assessment: documentation, reproducibility, code quality,](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1343)
+  - 22:23 - [MLOps maturity assessment: documentation, reproducibility, code quality, and testing](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1343)
   - 24:01 - [Startup priorities: reproducibility, versioning, traceability as first steps](https://www.youtube.com/watch?v=q3DTR3Od1MA&t=1441)
   - 14 more chapter clips in the source file.
 
@@ -3472,7 +3472,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-iot-data-engineering-to-leading-data-architect.html](https://datatalks.club/podcast/from-iot-data-engineering-to-leading-data-architect.html)
 - Original episode: https://datatalks.club/podcast/from-iot-data-engineering-to-leading-data-architect.html
-- Source file: `datatalksclub.github.io/_podcast/from-iot-data-engineering-to-leading-data-architect.md`
+- Source file: `content/podcasts/s15/e08.yaml`
 - Guests: [Loïc Magnien](https://datatalks.club/people/loicmagnien.html)
 - Source topics: data engineering, career transition, MLOps
 - Topic candidates: data engineering, career transition, mlops, data quality, hiring, llms, career data manager, data manager data, manager data lead, early role sensor
@@ -3498,14 +3498,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html](https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html)
 - Original episode: https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html
-- Source file: `datatalksclub.github.io/_podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.md`
+- Source file: `content/podcasts/s15/e09.yaml`
 - Guests: [Angela Ramirez](https://datatalks.club/people/angelaramirez.html)
 - Source topics: data engineering, MLOps, fraud detection, graph databases, software engineering
 - Topic candidates: data engineering, software engineering, mlops, fraud detection, graph databases, career transition, data quality, machine learning, search, data engineers
 - Short summary: How do you build data infrastructure that stops stolen-card transactions and return abuse in real time? In this episode, Angela Ramirez, a Sam’s Club data engineer who moved from Sephora and specializes in machine learning for fraud prevention, walks through the engineering behind retail fraud detection. Drawing on her background in NLP and four years as a data engineer, Angela explains pipelines, feature engineering workflows that combine daily batches with real-time scoring, and the MLOps responsibilities for.
 - Chapter summary:
   - 0:00 - [Podcast Introduction & Guest Overview (Angela Ramirez)](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=0)
-  - 2:41 - [Career Journey: Sephora to Sam''s Club](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=161)
+  - 2:41 - [Career Journey: Sephora to Sam's Club](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=161)
   - 3:45 - [Fraud Detection in Retail: Stolen Cards & Return Abuse](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=225)
   - 6:22 - [Data Engineering for Fraud: Pipelines, Features, Dashboards](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=382)
   - 8:24 - [Feature Engineering Workflow: Daily Batches + Real-Time Scoring](https://www.youtube.com/watch?v=ZXNKjrrKU_I&t=504)
@@ -3524,7 +3524,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html](https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html)
 - Original episode: https://datatalks.club/podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.html
-- Source file: `datatalksclub.github.io/_podcast/datatalksclub-building-sustainable-data-community-3-years-anniversary.md`
+- Source file: `content/podcasts/s16/e01.yaml`
 - Guests: [Alexey Grigorev](https://datatalks.club/people/alexeygrigorev.html), [Johanna Bayer](https://datatalks.club/people/johannabayer.html)
 - Source topics: community building, machine learning, data science, data engineering, MLOps
 - Topic candidates: machine learning, community building, data science, data engineering, mlops, hiring, llms, portfolio, search, opening datatalks.club 3rd
@@ -3550,7 +3550,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-healthcare-machine-learning-systems.html](https://datatalks.club/podcast/building-healthcare-machine-learning-systems.html)
 - Original episode: https://datatalks.club/podcast/building-healthcare-machine-learning-systems.html
-- Source file: `datatalksclub.github.io/_podcast/building-healthcare-machine-learning-systems.md`
+- Source file: `content/podcasts/s16/e02.yaml`
 - Guests: [Eleni Stamatelou](https://datatalks.club/people/elenistamatelou.html)
 - Source topics: machine learning, data science, MLOps, data engineering, data governance, healthcare
 - Topic candidates: data science, machine learning, mlops, data engineering, data governance, healthcare, data quality, search, philips healthcare, healthcare data
@@ -3559,24 +3559,24 @@ Use it before opening full podcast source files.
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=pDOwlulDh0c&t=0)
   - 0:44 - [Guest Overview: Elena Stamatelou — ML researcher focused on healthcare](https://www.youtube.com/watch?v=pDOwlulDh0c&t=44)
   - 1:45 - [Education & Early Career: University of Patras, Erasmus, VUB/ULB](https://www.youtube.com/watch?v=pDOwlulDh0c&t=105)
-  - 2:45 - [Moving to the Netherlands: Philips Healthcare internship and doctorate in](https://www.youtube.com/watch?v=pDOwlulDh0c&t=165)
+  - 2:45 - [Moving to the Netherlands: Philips Healthcare internship and doctorate in data science](https://www.youtube.com/watch?v=pDOwlulDh0c&t=165)
   - 4:43 - [Philips Healthcare Projects: C-arm imaging and pregnancy monitoring](https://www.youtube.com/watch?v=pDOwlulDh0c&t=283)
   - 6:48 - [Low-Resource Pediatric Monitoring: Vital-sign system design for Malawi](https://www.youtube.com/watch?v=pDOwlulDh0c&t=408)
   - 7:34 - [Data Collection for Clinical Outcomes: linking sensors to lab results](https://www.youtube.com/watch?v=pDOwlulDh0c&t=454)
   - 9:34 - [Motivation for Healthcare: choosing impact over other engineering paths](https://www.youtube.com/watch?v=pDOwlulDh0c&t=574)
-  - 11:03 - [Master’s Thesis: white blood cell image classification for a cell sorter](https://www.youtube.com/watch?v=pDOwlulDh0c&t=663)
+  - 11:03 - [Master’s Thesis: white blood cell image classification for a cell sorter (IMEC)](https://www.youtube.com/watch?v=pDOwlulDh0c&t=663)
   - 13:13 - [3D Reconstruction Work: multi-view geometry from C-arm images](https://www.youtube.com/watch?v=pDOwlulDh0c&t=793)
-  - 15:43 - [Home Monitoring for Pregnancy: smartwatches, weight tracking, and midwife](https://www.youtube.com/watch?v=pDOwlulDh0c&t=943)
+  - 15:43 - [Home Monitoring for Pregnancy: smartwatches, weight tracking, and midwife dashboards](https://www.youtube.com/watch?v=pDOwlulDh0c&t=943)
   - 18:05 - [Research Orientation: novelty with clinical translation](https://www.youtube.com/watch?v=pDOwlulDh0c&t=1085)
-  - 19:28 - [Ballistography Signal Research: denoising and U-Net for infant heart rate](https://www.youtube.com/watch?v=pDOwlulDh0c&t=1168)
-  - 21:49 - [Signal Processing vs Deep Learning: filters, Fourier methods, and when to](https://www.youtube.com/watch?v=pDOwlulDh0c&t=1309)
+  - 19:28 - [Ballistography Signal Research: denoising and U-Net for infant heart rate estimation](https://www.youtube.com/watch?v=pDOwlulDh0c&t=1168)
+  - 21:49 - [Signal Processing vs Deep Learning: filters, Fourier methods, and when to use ML](https://www.youtube.com/watch?v=pDOwlulDh0c&t=1309)
   - 15 more chapter clips in the source file.
 
 ### Building Data Products at Scale: Intake, A/B Testing, and MLOps in a Marketing Organization
 
 - Local page: [https://datatalks.club/podcast/building-data-products-lead-data-scientist.html](https://datatalks.club/podcast/building-data-products-lead-data-scientist.html)
 - Original episode: https://datatalks.club/podcast/building-data-products-lead-data-scientist.html
-- Source file: `datatalksclub.github.io/_podcast/building-data-products-lead-data-scientist.md`
+- Source file: `content/podcasts/s16/e03.yaml`
 - Guests: [Ioannis Mesionis](https://datatalks.club/people/ioannismesionis.html)
 - Source topics: MLOps, machine learning, data science, tools, product management
 - Topic candidates: data science, mlops, machine learning, tools, product management, a/b testing, model monitoring, data product, search, lead data scientist
@@ -3588,21 +3588,21 @@ Use it before opening full podcast source files.
   - 8:32 - [Stakeholder collaboration: weekly embedded meetings and observation](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=512)
   - 11:15 - [Business domain knowledge: PPC, SEO, keywords and conversion optimization](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=675)
   - 14:00 - [Operating model for data products: four-phase funnel and accountability](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=840)
-  - 15:23 - [Project intake & prioritization: "single front door" and cross-functional](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=923)
+  - 15:23 - [Project intake & prioritization: "single front door" and cross-functional kickoff](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=923)
   - 17:37 - [Definition of Done: template, KPIs, success criteria and fail‑fast checks](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1057)
   - 20:54 - [Inception & EDA: data access, GDPR considerations and feasibility assessment](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1254)
   - 21:12 - [Data science vs analytics: choosing technical approach and leads](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1272)
   - 22:48 - [Research & development: modeling work, sprint planning and Kanban usage](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1368)
-  - 25:17 - [Pilot & A/B testing: validating models against baseline KPIs and feedback](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1517)
+  - 25:17 - [Pilot & A/B testing: validating models against baseline KPIs and feedback loops](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1517)
   - 27:25 - [Production rollout: spectrum of production and evolving MLOps capabilities](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1645)
-  - 28:18 - [Organizational structure: domain-focused lead data scientists (scheduling,](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1698)
+  - 28:18 - [Organizational structure: domain-focused lead data scientists (scheduling, ops, pricing)](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1698)
   - 11 more chapter clips in the source file.
 
 ### Launching a Freelance Generative AI Business: NLP Services and Client Acquisition
 
 - Local page: [https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html](https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html)
 - Original episode: https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html
-- Source file: `datatalksclub.github.io/_podcast/practical-generative-ai-consulting-from-expertise-to-impact.md`
+- Source file: `content/podcasts/s16/e05.yaml`
 - Guests: [Verena Weber](https://datatalks.club/people/verenaweber.html)
 - Source topics: AI, LLMs, NLP, freelance, production, career transition
 - Topic candidates: freelance, ai, llms, nlp, production, career transition, generative ai, data science, hiring, leadership
@@ -3628,7 +3628,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.html](https://datatalks.club/podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.html)
 - Original episode: https://datatalks.club/podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.html
-- Source file: `datatalksclub.github.io/_podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.md`
+- Source file: `content/podcasts/s16/e06.yaml`
 - Guests: [Jack Blandin](https://datatalks.club/people/jackblandin.html)
 - Source topics: machine learning, MLOps, tools, career transition, leadership, software engineering
 - Topic candidates: software engineering, machine learning, leadership, mlops, tools, career transition, data science, hiring, jack career arc, career arc software
@@ -3654,7 +3654,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/interpretable-machine-learning.html](https://datatalks.club/podcast/interpretable-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/interpretable-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/interpretable-machine-learning.md`
+- Source file: `content/podcasts/s16/e07.yaml`
 - Guests: [Christoph Molnar](https://datatalks.club/people/christophmolnar.html)
 - Source topics: machine learning, data science, practices, tools, career transition, interpretability
 - Topic candidates: machine learning, data science, practices, tools, career transition, interpretability, interpretable machine learning, interpretable ml, becoming full-time, interpretable machine
@@ -3671,7 +3671,7 @@ Use it before opening full podcast source files.
   - 13:57 - [Choosing Book Topics: Audience Data and Personal Curiosity](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=837)
   - 15:55 - [Publishing in Public: Chapter-by-Chapter Workflow](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=955)
   - 17:07 - [Self-Publishing vs Publishers: Control, Editors, Royalties](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1027)
-  - 18:58 - [Book Overview: Interpretable ML; Modeling Mindsets; Conformal Prediction;](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1138)
+  - 18:58 - [Book Overview: Interpretable ML; Modeling Mindsets; Conformal Prediction; SHAP](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1138)
   - 20:27 - [Conformal Prediction: Calibrated Uncertainty and Prediction Sets](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1227)
   - 23:44 - [SHAP Deep Dive: Practical Guide and Python Examples](https://www.youtube.com/watch?v=LBuGzyOkx7c&t=1424)
   - 10 more chapter clips in the source file.
@@ -3680,7 +3680,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-ai-digital-health-startups.html](https://datatalks.club/podcast/building-ai-digital-health-startups.html)
 - Original episode: https://datatalks.club/podcast/building-ai-digital-health-startups.html
-- Source file: `datatalksclub.github.io/_podcast/building-ai-digital-health-startups.md`
+- Source file: `content/podcasts/s16/e08.yaml`
 - Guests: [Maria Bruckert](https://datatalks.club/people/mariabruckert.html)
 - Source topics: AI, computer vision, data strategy, product management, startups, healthcare
 - Topic candidates: data strategy, ai, computer vision, product management, startups, healthcare, experimentation, hiring, leadership, rag
@@ -3706,7 +3706,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/becoming-data-freelancer.html](https://datatalks.club/podcast/becoming-data-freelancer.html)
 - Original episode: https://datatalks.club/podcast/becoming-data-freelancer.html
-- Source file: `datatalksclub.github.io/_podcast/becoming-data-freelancer.md`
+- Source file: `content/podcasts/s16/e09.yaml`
 - Guests: [Dimitri Visnadi](https://datatalks.club/people/dimitrivisnadi.html)
 - Source topics: freelance, consulting, data analytics, career transition, career growth, data science
 - Topic candidates: freelance, consulting, data analytics, career transition, career growth, data science, search, career path marketing, path marketing data, startup experience translation
@@ -3716,7 +3716,7 @@ Use it before opening full podcast source files.
   - 2:20 - [Career Path: From Marketing to Data](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=140)
   - 3:04 - [Startup Experience: Translation, SQL & User Analysis](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=184)
   - 5:43 - [Corporate Analytics: Hewlett Packard Sales BI & KPIs](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=343)
-  - 7:38 - [Education & Transition: UCL Master''s to Data Scientist](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=458)
+  - 7:38 - [Education & Transition: UCL Master's to Data Scientist](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=458)
   - 9:08 - [Consulting Exposure: Google Partner & Consulting Foundations](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=548)
   - 11:25 - [Motivation to Freelance: Frustration, Freedom & Purpose](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=685)
   - 13:29 - [Making the Leap: Resignation, Outreach & Early Leads](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=809)
@@ -3732,7 +3732,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html](https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html)
 - Original episode: https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html
-- Source file: `datatalksclub.github.io/_podcast/from-data-freelancer-to-startup-open-source-products.md`
+- Source file: `content/podcasts/s17/e01.yaml`
 - Guests: [Adrian Brudaru](https://datatalks.club/people/adrianbrudaru.html)
 - Source topics: entrepreneurship, freelance, startups, business development, leadership, career growth, consulting
 - Topic candidates: freelance, entrepreneurship, startups, business development, leadership, career growth, consulting, data product, open-source data company, career origins 2012
@@ -3758,7 +3758,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html](https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html)
 - Original episode: https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html
-- Source file: `datatalksclub.github.io/_podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.md`
+- Source file: `content/podcasts/s17/e02.yaml`
 - Guests: [Atita Arora](https://datatalks.club/people/atitaarora.html)
 - Source topics: NLP, LLMs, MLOps, machine learning, data engineering
 - Topic candidates: llms, nlp, mlops, machine learning, data engineering, vector databases, embeddings, orchestration, rag, retrieval
@@ -3784,7 +3784,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/algorithmic-trading-with-python-and-machine-learning.html](https://datatalks.club/podcast/algorithmic-trading-with-python-and-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/algorithmic-trading-with-python-and-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/algorithmic-trading-with-python-and-machine-learning.md`
+- Source file: `content/podcasts/s17/e03.yaml`
 - Guests: [Ivan Brigida](https://datatalks.club/people/ivanbrigida.html)
 - Source topics: machine learning, data science, MLOps, algorithmic trading, tools
 - Topic candidates: machine learning, mlops, data science, algorithmic trading, tools, community building, data quality, portfolio, ivan brigida analytics, brigida analytics lead
@@ -3810,7 +3810,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/bayesian-modeling-workflows-and-tools.html](https://datatalks.club/podcast/bayesian-modeling-workflows-and-tools.html)
 - Original episode: https://datatalks.club/podcast/bayesian-modeling-workflows-and-tools.html
-- Source file: `datatalksclub.github.io/_podcast/bayesian-modeling-workflows-and-tools.md`
+- Source file: `content/podcasts/s17/e04.yaml`
 - Guests: [Rob Zinkov](https://datatalks.club/people/robzinkov.html)
 - Source topics: probabilistic programming, bayesian statistics, machine learning, tools
 - Topic candidates: machine learning, probabilistic programming, bayesian statistics, tools, software engineering, search, rob zinkov hakaru, zinkov hakaru probabilistic, hakaru probabilistic programming, probabilistic programming project
@@ -3836,7 +3836,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mlops-and-ml-engineering-in-finance.html](https://datatalks.club/podcast/mlops-and-ml-engineering-in-finance.html)
 - Original episode: https://datatalks.club/podcast/mlops-and-ml-engineering-in-finance.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-and-ml-engineering-in-finance.md`
+- Source file: `content/podcasts/s17/e05.yaml`
 - Guests: [Nemanja Radojkovic](https://datatalks.club/people/nemanjaradojkovic.html)
 - Source topics: MLOps, machine learning, data engineering, production, career transition
 - Topic candidates: career transition, mlops, machine learning, data engineering, production, ml engineering, rag, electrical engineering, cloud basics, nemanja journey belgrade
@@ -3844,17 +3844,17 @@ Use it before opening full podcast source files.
 - Chapter summary:
   - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=0)
   - 1:35 - [Guest Introduction: Nemanja’s journey from Belgrade to ML Ops in Europe](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=95)
-  - 2:52 - [Guest Background: Electrical engineering, PhD experience, and early career](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=172)
+  - 2:52 - [Guest Background: Electrical engineering, PhD experience, and early career moves](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=172)
   - 8:18 - [Early Data Roles: PhD, Deloitte, and first paid Python work](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=498)
-  - 10:35 - [Finance Use Cases: Compliance, AML, fraud, and smart automation (document](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=635)
-  - 14:57 - [Role Overview: ML engineering / ML Ops responsibilities in finance (CI/CD,](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=897)
-  - 18:52 - [Regulatory & Legacy Constraints: Slow change, legacy systems, and governance](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1132)
+  - 10:35 - [Finance Use Cases: Compliance, AML, fraud, and smart automation (document & email processing)](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=635)
+  - 14:57 - [Role Overview: ML engineering / ML Ops responsibilities in finance (CI/CD, deployment choices)](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=897)
+  - 18:52 - [Regulatory & Legacy Constraints: Slow change, legacy systems, and governance impact](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1132)
   - 22:25 - [DevOps Governance: Release management, approvals, and building trust](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1345)
   - 23:39 - [Integrating ML with DevOps: Adapting ML workflows to existing corporate processes](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1419)
-  - 27:51 - [On-Premises Infrastructure: Hadoop, OpenShift, hardware requests, and platform](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1671)
+  - 27:51 - [On-Premises Infrastructure: Hadoop, OpenShift, hardware requests, and platform teams](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1671)
   - 31:02 - [ML Ops on a Shoestring: Prioritization and minimal viable ML Ops strategy](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1862)
-  - 31:57 - [Minimal ML Ops Components: Dev/test/prod environments, monitoring, model](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1917)
-  - 35:57 - [Tactical Solutions: Using S3 and simple approaches as interim model registry/data](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=2157)
+  - 31:57 - [Minimal ML Ops Components: Dev/test/prod environments, monitoring, model registry, data versioning, reproducible pipelines](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=1917)
+  - 35:57 - [Tactical Solutions: Using S3 and simple approaches as interim model registry/data versioning](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=2157)
   - 38:48 - [Project Approach: Prototyping, Agile limits for ML, and iterative groundwork](https://www.youtube.com/watch?v=Nl4aibeFwiI&t=2328)
   - 6 more chapter clips in the source file.
 
@@ -3862,7 +3862,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/job-search-strategy-in-tech-projects-skills-cv-networking.html](https://datatalks.club/podcast/job-search-strategy-in-tech-projects-skills-cv-networking.html)
 - Original episode: https://datatalks.club/podcast/job-search-strategy-in-tech-projects-skills-cv-networking.html
-- Source file: `datatalksclub.github.io/_podcast/job-search-strategy-in-tech-projects-skills-cv-networking.md`
+- Source file: `content/podcasts/s17/e06.yaml`
 - Guests: [Sarah Mestiri](https://datatalks.club/people/sarahmestiri.html)
 - Source topics: MLOps, data engineering, machine learning, career transition, job search
 - Topic candidates: data engineering, job search, mlops, machine learning, career transition, data science, ml engineering, portfolio, search, informational interview
@@ -3888,7 +3888,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html](https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html)
 - Original episode: https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html
-- Source file: `datatalksclub.github.io/_podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.md`
+- Source file: `content/podcasts/s17/e07.yaml`
 - Guests: [Sara EL-ATEIF](https://datatalks.club/people/saraelateif.html)
 - Source topics: computer vision, machine learning, data engineering, open-source, career development, mentorship, career growth
 - Topic candidates: computer vision, open source, machine learning, data engineering, career development, mentorship, career growth, generative ai, portfolio, search
@@ -3910,37 +3910,37 @@ Use it before opening full podcast source files.
   - 27:02 - [Women-Led AI Groups: Community Formation and Project Workflow](https://www.youtube.com/watch?v=aHdaIwOEI8Q&t=1622)
   - 9 more chapter clips in the source file.
 
-### Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing
+### Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews
 
 - Local page: [https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html](https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html)
 - Original episode: https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html
-- Source file: `datatalksclub.github.io/_podcast/production-ml-search-vector-search-embeddings-hybrid-search.md`
+- Source file: `content/podcasts/s17/e08.yaml`
 - Guests: [Reem Mahmoud](https://datatalks.club/people/reemmahmoud.html)
-- Source topics: LLMs, NLP, machine learning, MLOps, data engineering
-- Topic candidates: llms, machine learning, nlp, mlops, data engineering, data science, embeddings, rag, retrieval, search
-- Short summary: How do you move from prototypes to production ML search that scales and stays relevant? In this episode Reem Mahmoud, Director of Data Science at intervu.ai, breaks down practical approaches to building production ML search systems—focusing on embeddings, hybrid architectures, and scalable indexing.
+- Source topics: machine learning, data science, HR tech, LLMs, career transition
+- Topic candidates: data science, machine learning, llms, hr tech, career transition, mlops, search, reem mahmoud intervu.ai, career journey electrical, journey electrical engineering
+- Short summary: Reem Mahmoud, Director of Data Science at intervu.ai, talks with Alexey about building machine learning products at an HR tech startup that runs AI video interviews. Reem trained as an electrical engineer, did a master's and a PhD on transfer and multitask learning from limited data, co-founded an AI education startup during her PhD, and joined intervu.ai as one of its first team members.
 - Chapter summary:
-  - 1:47 - [Guest Introduction: Daniel, Superlinked, and VectorHub](https://www.youtube.com/watch?v=m45tNY-8gY8&t=107)
-  - 2:29 - [Career Journey: Competitive programming, startups, and YouTube Ads](https://www.youtube.com/watch?v=m45tNY-8gY8&t=149)
-  - 6:20 - [Competitive Programming to Infrastructure: relevance of algorithms](https://www.youtube.com/watch?v=m45tNY-8gY8&t=380)
-  - 8:00 - [Defining Search: Information retrieval as a decision problem](https://www.youtube.com/watch?v=m45tNY-8gY8&t=480)
-  - 9:10 - [Search vs Recommenders: Representation learning overview](https://www.youtube.com/watch?v=m45tNY-8gY8&t=550)
-  - 10:45 - [Search Constraints: Latency and user experience impact](https://www.youtube.com/watch?v=m45tNY-8gY8&t=645)
-  - 11:29 - [Text Search Fundamentals: Inverted index and Lucene basics](https://www.youtube.com/watch?v=m45tNY-8gY8&t=689)
-  - 12:45 - [Search Architecture: Candidate generation (retrieval) and ML ranking](https://www.youtube.com/watch?v=m45tNY-8gY8&t=765)
-  - 17:40 - [Indexing Documents: Practical tools and why not to hand-roll indexes](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1060)
-  - 20:02 - [Keyword Search Challenges: Brittleness, synonyms, and rule complexity](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1202)
-  - 21:55 - [Vector Search Fundamentals: Embeddings as shared representations](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1315)
-  - 29:00 - [Vector Compute vs Storage: Embedding generation and ingestion pipelines](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1740)
-  - 33:13 - [Multimodal Embeddings: Images, text, CLIP, and modality fusion](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1993)
-  - 34:00 - [Hybrid Search: Combining vector similarity with filters and recency](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2040)
-  - 11 more chapter clips in the source file.
+  - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=m45tNY-8gY8&t=0)
+  - 2:36 - [Guest introduction: Reem Mahmoud, intervu.ai](https://www.youtube.com/watch?v=m45tNY-8gY8&t=156)
+  - 4:17 - [Career journey: from electrical engineering to AI](https://www.youtube.com/watch?v=m45tNY-8gY8&t=257)
+  - 7:21 - [PhD research: multitask learning and transfer learning](https://www.youtube.com/watch?v=m45tNY-8gY8&t=441)
+  - 11:32 - [Moving from academia to industry](https://www.youtube.com/watch?v=m45tNY-8gY8&t=692)
+  - 18:12 - [intervu.ai: AI video interviews for candidate screening](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1092)
+  - 23:47 - [How candidates feel about being interviewed by an avatar](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1427)
+  - 28:37 - [Journey of an ML project: problem definition, domain experts, and data](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1717)
+  - 33:47 - [Translating criteria into data science problems; start simple](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2027)
+  - 36:05 - [Serving models simply, ignoring MLOps noise, and iterating](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2165)
+  - 40:12 - [Collecting the right data: improving interview questions and UX](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2412)
+  - 44:48 - [Do LLMs change the ML product process?](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2688)
+  - 53:19 - [Mitigating bias in ML-based candidate assessment](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3199)
+  - 58:46 - [Adjusting soft skill expectations for different roles](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3526)
+  - 1 more chapter clips in the source file.
 
 ### Building Search Systems: Dense Embeddings, MLOps and Evaluation Metrics
 
 - Local page: [https://datatalks.club/podcast/building-production-search-systems.html](https://datatalks.club/podcast/building-production-search-systems.html)
 - Original episode: https://datatalks.club/podcast/building-production-search-systems.html
-- Source file: `datatalksclub.github.io/_podcast/building-production-search-systems.md`
+- Source file: `content/podcasts/s17/e09.yaml`
 - Guests: [Daniel Svonava](https://datatalks.club/people/danielsvonava.html)
 - Source topics: information retrieval, vector databases, embeddings, MLOps, evaluation metrics, production, search
 - Topic candidates: vector databases, embeddings, mlops, search, information retrieval, evaluation metrics, production, a/b testing, retrieval, daniel svonava superlinked
@@ -3966,7 +3966,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-leadership-coaching.html](https://datatalks.club/podcast/data-leadership-coaching.html)
 - Original episode: https://datatalks.club/podcast/data-leadership-coaching.html
-- Source file: `datatalksclub.github.io/_podcast/data-leadership-coaching.md`
+- Source file: `content/podcasts/s18/e01.yaml`
 - Guests: [Tereza Iofciu](https://datatalks.club/people/terezaiofciu.html)
 - Source topics: leadership, career transition, communication, team building, data strategy
 - Topic candidates: leadership, career transition, communication, team building, data strategy, open source, data science, rag, re-introduction inclusive data, inclusive data leadership
@@ -3992,7 +3992,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html](https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html)
 - Original episode: https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html
-- Source file: `datatalksclub.github.io/_podcast/knowledge-graphs-and-llms-for-automotive-rnd.md`
+- Source file: `content/podcasts/s18/e02.yaml`
 - Guests: [Anahita Pakiman](https://datatalks.club/people/anahitapakiman.html)
 - Source topics: LLMs, knowledge graphs, graph ML, retrieval-augmented generation, embeddings, vector databases
 - Topic candidates: knowledge graphs, vector databases, llms, embeddings, graph ml, retrieval-augmented generation, career transition, data science, machine learning, rag
@@ -4008,7 +4008,7 @@ Use it before opening full podcast source files.
   - 20:32 - [Graph vs Tabular Representations: visualization, clustering, load-path detection](https://www.youtube.com/watch?v=YncdlUscUOo&t=1232)
   - 26:15 - [From Knowledge Graphs to Computational Graphs (NetworkX & graph analytics)](https://www.youtube.com/watch?v=YncdlUscUOo&t=1575)
   - 28:00 - [Graph Data Science & Graph ML: similarity measures and SimRank](https://www.youtube.com/watch?v=YncdlUscUOo&t=1680)
-  - 33:43 - [Combining Knowledge Graphs & LLMs: grounding and retrieval-augmented generation](https://www.youtube.com/watch?v=YncdlUscUOo&t=2023)
+  - 33:43 - [Combining Knowledge Graphs & LLMs: grounding and retrieval-augmented generation (RAG)](https://www.youtube.com/watch?v=YncdlUscUOo&t=2023)
   - 38:10 - [Text Chunking, Embeddings & Vector Databases vs Knowledge Graph Semantics](https://www.youtube.com/watch?v=YncdlUscUOo&t=2290)
   - 39:56 - [Prompt Templates & KG-driven Retrieval (Cypher-based examples)](https://www.youtube.com/watch?v=YncdlUscUOo&t=2396)
   - 40:23 - [RAG vs Transfer Learning: embeddings, fine-tuning, and distinctions](https://www.youtube.com/watch?v=YncdlUscUOo&t=2423)
@@ -4018,7 +4018,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ai-for-ecology-biodiversity-and-conservation.html](https://datatalks.club/podcast/ai-for-ecology-biodiversity-and-conservation.html)
 - Original episode: https://datatalks.club/podcast/ai-for-ecology-biodiversity-and-conservation.html
-- Source file: `datatalksclub.github.io/_podcast/ai-for-ecology-biodiversity-and-conservation.md`
+- Source file: `content/podcasts/s18/e03.yaml`
 - Guests: [Tanya Berger-Wolf](https://datatalks.club/people/tanyabergerwolf.html)
 - Source topics: AI, computer vision, remote sensing, MLOps, data engineering
 - Topic candidates: computer vision, remote sensing, ai, mlops, data engineering, machine learning, llms, reproducibility, search, ai ecology biodiversity
@@ -4044,7 +4044,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/open-source-ml-tools-strategy-and-business-models.html](https://datatalks.club/podcast/open-source-ml-tools-strategy-and-business-models.html)
 - Original episode: https://datatalks.club/podcast/open-source-ml-tools-strategy-and-business-models.html
-- Source file: `datatalksclub.github.io/_podcast/open-source-ml-tools-strategy-and-business-models.md`
+- Source file: `content/podcasts/s18/e04.yaml`
 - Guests: [Vincent Warmerdam](https://datatalks.club/people/vincentwarmerdam.html)
 - Source topics: open-source, machine learning, data science, tools, developer relations
 - Topic candidates: open source, developer relations, machine learning, data science, tools, hiring, rag, search, calm code, scikit lego
@@ -4070,7 +4070,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html](https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html)
 - Original episode: https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html
-- Source file: `datatalksclub.github.io/_podcast/community-building-and-teaching-in-ai-tech.md`
+- Source file: `content/podcasts/s18/e05.yaml`
 - Guests: [Erum Afzal](https://datatalks.club/people/erumafzal.html)
 - Source topics: AI, NLP, data science, career growth, leadership, community building, teaching
 - Topic candidates: data science, leadership, community building, ai, nlp, career growth, teaching, hiring, search, omdena academy
@@ -4096,11 +4096,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-domestic-risk-assessment-tool.html](https://datatalks.club/podcast/building-domestic-risk-assessment-tool.html)
 - Original episode: https://datatalks.club/podcast/building-domestic-risk-assessment-tool.html
-- Source file: `datatalksclub.github.io/_podcast/building-domestic-risk-assessment-tool.md`
+- Source file: `content/podcasts/s18/e07.yaml`
 - Guests: [Sabina Firtala](https://datatalks.club/people/sabinafirtala.html)
 - Source topics: data science, machine learning, data engineering, data governance, MLOps
 - Topic candidates: data governance, data science, machine learning, data engineering, mlops, privacy, reproducibility, search, risk assessment, building domestic risk
-- Short summary: How do you build an accurate, privacy-compliant domestic risk assessment tool that frontline teams can actually use? In this episode Sabina Firtala — who leads Frontline''s AI product development and brings experience in data wrangling, model validation, and applied analytics from finance, SaaS, and mission-driven projects — walks through a practical roadmap.
+- Short summary: How do you build an accurate, privacy-compliant domestic risk assessment tool that frontline teams can actually use? In this episode Sabina Firtala — who leads Frontline's AI product development and brings experience in data wrangling, model validation, and applied analytics from finance, SaaS, and mission-driven projects — walks through a practical roadmap.
 - Chapter summary:
   - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=CpWlBAmD9ok&t=0)
   - 1:10 - [Episode Overview: Building a Domestic Risk Assessment Tool](https://www.youtube.com/watch?v=CpWlBAmD9ok&t=70)
@@ -4122,7 +4122,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/dataops-for-data-engineering.html](https://datatalks.club/podcast/dataops-for-data-engineering.html)
 - Original episode: https://datatalks.club/podcast/dataops-for-data-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/dataops-for-data-engineering.md`
+- Source file: `content/podcasts/s18/e09.yaml`
 - Guests: [Christopher Bergh](https://datatalks.club/people/christopherbergh.html)
 - Source topics: DataOps, MLOps, data engineering, production, practices
 - Topic candidates: data engineering, dataops, mlops, production, practices, data science, data teams, software engineering, leadership, llms
@@ -4148,11 +4148,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/urban-data-science.html](https://datatalks.club/podcast/urban-data-science.html)
 - Original episode: https://datatalks.club/podcast/urban-data-science.html
-- Source file: `datatalksclub.github.io/_podcast/urban-data-science.md`
+- Source file: `content/podcasts/s19/e01.yaml`
 - Guests: [Rachel Lim](https://datatalks.club/people/rachellim.html)
 - Source topics: data engineering, LLMs, computer vision, data science
 - Topic candidates: data engineering, computer vision, llms, data science, generative ai, data quality, privacy, rag, search, fare card
-- Short summary: How can cities use transport analytics, sensors and AI to become more liveable? In this episode Rachel Lim, an urban data scientist with a geography background and a master''s in urban data science, walks through practical ways data informs transport planning and placemaking. We cover core data sources—GPS, sensors, fare card systems, ride-hailing logs and computer vision for passenger flow—plus travel demand forecasting, real-time monitoring (including event analytics like F1), and operational responses such as.
+- Short summary: How can cities use transport analytics, sensors and AI to become more liveable? In this episode Rachel Lim, an urban data scientist with a geography background and a master's in urban data science, walks through practical ways data informs transport planning and placemaking. We cover core data sources—GPS, sensors, fare card systems, ride-hailing logs and computer vision for passenger flow—plus travel demand forecasting, real-time monitoring (including event analytics like F1), and operational responses such as.
 - Chapter summary:
   - 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=VXQIGHUWeL0&t=0)
   - 1:56 - [Guest Introduction: Rachel Lim, urban data scientist](https://www.youtube.com/watch?v=VXQIGHUWeL0&t=116)
@@ -4174,7 +4174,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/human-centered-ai-automatic-speech-recognition.html](https://datatalks.club/podcast/human-centered-ai-automatic-speech-recognition.html)
 - Original episode: https://datatalks.club/podcast/human-centered-ai-automatic-speech-recognition.html
-- Source file: `datatalksclub.github.io/_podcast/human-centered-ai-automatic-speech-recognition.md`
+- Source file: `content/podcasts/s19/e02.yaml`
 - Guests: [Katarzyna Foremniak](https://datatalks.club/people/katarzynaforemniak.html)
 - Source topics: AI, NLP, LLMs, machine learning, data governance
 - Topic candidates: ai, nlp, llms, machine learning, data governance, rag, disordered speech, human-centered ai, speech disorders, voice recognition
@@ -4200,7 +4200,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html](https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html)
 - Original episode: https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html
-- Source file: `datatalksclub.github.io/_podcast/datatalksclub-scaling-and-free-courses.md`
+- Source file: `content/podcasts/s19/e03.yaml`
 - Guests: [Alexey Grigorev](https://datatalks.club/people/alexeygrigorev.html)
 - Source topics: MLOps, LLMs, data engineering, machine learning, career transition, community building, teaching
 - Topic candidates: data engineering, machine learning, mlops, llms, career transition, community building, teaching, data science, hiring, portfolio
@@ -4211,14 +4211,14 @@ Use it before opening full podcast source files.
   - 2:29 - [Origin Story: Founding DataTalks.Club during COVID](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=149)
   - 3:52 - [Career Shift: Transition to running DataTalks.Club full-time](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=232)
   - 4:06 - [Financial Decision: Leaving corporate work and early sustainability](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=246)
-  - 5:07 - [Course Portfolio: Machine Learning, Data Engineering, MLOps, LLMs, Stock](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=307)
+  - 5:07 - [Course Portfolio: Machine Learning, Data Engineering, MLOps, LLMs, Stock Analytics](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=307)
   - 8:13 - [Organic Growth: Word-of-mouth success of Data Engineering Zoomcamp](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=493)
   - 9:22 - [Community Safety: Upwork scam awareness and moderation tips](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=562)
   - 12:04 - [Mission: Free-to-learn education inspired by Open Data Science](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=724)
   - 16:27 - [Community Impact: Student success stories and donations](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=987)
   - 17:56 - [Sponsorship Dynamics: Revenue volatility and runway management](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1076)
   - 20:14 - [Taxes & Cashflow: Prepaid tax system in Germany](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1214)
-  - 24:03 - [Staying Technical: Pet projects, LLM experiments, and automated storytelling](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1443)
+  - 24:03 - [Staying Technical: Pet projects, LLM experiments, and automated storytelling pipeline](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1443)
   - 26:43 - [Product Work: Building the course platform in Django to scale courses](https://www.youtube.com/watch?v=GHbeXIKnkLQ&t=1603)
   - 16 more chapter clips in the source file.
 
@@ -4226,7 +4226,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mlops-at-scale-reproducibility-adoption.html](https://datatalks.club/podcast/mlops-at-scale-reproducibility-adoption.html)
 - Original episode: https://datatalks.club/podcast/mlops-at-scale-reproducibility-adoption.html
-- Source file: `datatalksclub.github.io/_podcast/mlops-at-scale-reproducibility-adoption.md`
+- Source file: `content/podcasts/s19/e04.yaml`
 - Guests: [Raphaël Hoogvliets](https://datatalks.club/people/raphaelhoogvliets.html)
 - Source topics: MLOps, data science, machine learning, tools, data governance
 - Topic candidates: data science, machine learning, mlops, tools, data governance, model monitoring, reproducibility, pain points, data versioning, hoogvliets eneco role
@@ -4252,7 +4252,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-large-hadron-collider-to-data-science-research-software-engineering.html](https://datatalks.club/podcast/from-large-hadron-collider-to-data-science-research-software-engineering.html)
 - Original episode: https://datatalks.club/podcast/from-large-hadron-collider-to-data-science-research-software-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/from-large-hadron-collider-to-data-science-research-software-engineering.md`
+- Source file: `content/podcasts/s19/e05.yaml`
 - Guests: [Anastasia Karavdina](https://datatalks.club/people/anastasiakaravdina.html)
 - Source topics: machine learning, data science, MLOps, software engineering, career transition, academia
 - Topic candidates: machine learning, data science, software engineering, mlops, career transition, academia, career growth, hiring, leadership, rag
@@ -4278,7 +4278,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/generative-ai-chatbots-in-production-security.html](https://datatalks.club/podcast/generative-ai-chatbots-in-production-security.html)
 - Original episode: https://datatalks.club/podcast/generative-ai-chatbots-in-production-security.html
-- Source file: `datatalksclub.github.io/_podcast/generative-ai-chatbots-in-production-security.md`
+- Source file: `content/podcasts/s19/e06.yaml`
 - Guests: [Maria Sukhareva](https://datatalks.club/people/mariasukhareva.html)
 - Source topics: AI, LLMs, NLP, MLOps, production, AI red teaming, security
 - Topic candidates: ai, llms, nlp, mlops, production, ai red teaming, security, data quality, generative ai, retrieval
@@ -4286,7 +4286,7 @@ Use it before opening full podcast source files.
 - Chapter summary:
   - 0:00 - [Episode Introduction & Guest Overview](https://www.youtube.com/watch?v=bT7-HRNCltk&t=0)
   - 2:13 - [Career Path: From Linguist to Computational Linguistics and Industry](https://www.youtube.com/watch?v=bT7-HRNCltk&t=133)
-  - 4:11 - [Role Definition: Principal Key Expert in AI — Advising on Technology and](https://www.youtube.com/watch?v=bT7-HRNCltk&t=251)
+  - 4:11 - [Role Definition: Principal Key Expert in AI — Advising on Technology and Risk](https://www.youtube.com/watch?v=bT7-HRNCltk&t=251)
   - 5:42 - [Democratization of Generative AI: Rise of Prompting and New "AI Experts"](https://www.youtube.com/watch?v=bT7-HRNCltk&t=342)
   - 9:28 - [Bot Safety Challenge: Large-Scale Chatbot Hacking Exercise and Findings](https://www.youtube.com/watch?v=bT7-HRNCltk&t=568)
   - 11:38 - [Chatbot Failures: Hallucinations, Legal Exposure, and Financial Incidents](https://www.youtube.com/watch?v=bT7-HRNCltk&t=698)
@@ -4304,13 +4304,13 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.html](https://datatalks.club/podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.html)
 - Original episode: https://datatalks.club/podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.html
-- Source file: `datatalksclub.github.io/_podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.md`
+- Source file: `content/podcasts/s19/e07.yaml`
 - Guests: [Isabella Bicalho](https://datatalks.club/people/isabellabicalho.html)
 - Source topics: machine learning, computer vision, open-source, bioinformatics, career transition
 - Topic candidates: machine learning, computer vision, career transition, open source, bioinformatics, data science, freelance, portfolio, rag, search
 - Short summary: How do you move from a biology background into machine learning and build a data science portfolio that actually gets noticed? In this episode, Isabella Bicalho — a machine learning engineer and data scientist with three years of hands-on AI development and roots in computational research — walks through practical approaches for showcasing skills with open-source, computer vision, and transformer projects.
 - Chapter summary:
-  - 0:00 - [Episode Introduction: Continuous Learning in Data Science (guest Isabella](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=0)
+  - 0:00 - [Episode Introduction: Continuous Learning in Data Science (guest Isabella Bicalho)](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=0)
   - 7:01 - [Career Overview: Transition from Biology to Machine Learning](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=421)
   - 8:29 - [Statistics as Gateway to Machine Learning; Progression to Transformers](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=509)
   - 9:14 - [Education: University of Maranhão and University of Marseille](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=554)
@@ -4330,7 +4330,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-devops-to-data-engineering-automation-open-source-volunteering.html](https://datatalks.club/podcast/from-devops-to-data-engineering-automation-open-source-volunteering.html)
 - Original episode: https://datatalks.club/podcast/from-devops-to-data-engineering-automation-open-source-volunteering.html
-- Source file: `datatalksclub.github.io/_podcast/from-devops-to-data-engineering-automation-open-source-volunteering.md`
+- Source file: `content/podcasts/s19/e08.yaml`
 - Guests: [Agita Jaunzeme](https://datatalks.club/people/agitajaunzeme.html)
 - Source topics: open-source, data engineering, software engineering, practices, career transition, DevOps
 - Topic candidates: open source, data engineering, career transition, software engineering, practices, devops, dataops, portfolio, career beginnings trade, beginnings trade school
@@ -4356,14 +4356,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/fairness-in-ai-ml-engineering.html](https://datatalks.club/podcast/fairness-in-ai-ml-engineering.html)
 - Original episode: https://datatalks.club/podcast/fairness-in-ai-ml-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/fairness-in-ai-ml-engineering.md`
+- Source file: `content/podcasts/s19/e09.yaml`
 - Guests: [Tamara Atanasoska](https://datatalks.club/people/tamaraatanasoska.html)
 - Source topics: machine learning, LLMs, open-source, tools, data governance, fairness
 - Topic candidates: open source, machine learning, llms, tools, data governance, fairness, software engineering, ml engineering, search, fairlearn scikit-learn
 - Short summary: How do you reduce bias in credit scoring models without sacrificing explainability? In this episode, Tamara Atanasoska — an open source software engineer at :probabl.., Fairlearn maintainer, and contributor to scikit-learn and skops with a background in software engineering and computational linguistics — walks through practical approaches to fairness in AI. We dig into a real credit scoring use case, empirical findings on gender disparities, and the societal harms of biased models such as debt and repossession.
 - Chapter summary:
   - 0:00 - [Podcast Introduction & Episode Overview](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=0)
-  - 2:31 - [Guest Introduction: Tamara’s Open-Source Roles (Fairlearn, scikit-learn,](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=151)
+  - 2:31 - [Guest Introduction: Tamara’s Open-Source Roles (Fairlearn, scikit-learn, Skope-Rules)](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=151)
   - 3:18 - [Career Overview: Software Engineering to Computational Linguistics](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=198)
   - 4:37 - [Music Tech Experience: Ableton and Push 2 Instrument Design](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=277)
   - 6:41 - [Device Architecture: Laptop Computation vs Standalone Hardware](https://www.youtube.com/watch?v=sXU9vMDBjmk&t=401)
@@ -4382,7 +4382,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html](https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html)
 - Original episode: https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html
-- Source file: `datatalksclub.github.io/_podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.md`
+- Source file: `content/podcasts/s20/e01.yaml`
 - Guests: [Andrey Cheptsov](https://datatalks.club/people/andreycheptsov.html)
 - Source topics: AI infrastructure, MLOps, LLMs, open-source, tools
 - Topic candidates: ai infrastructure, open source, mlops, llms, tools, orchestration, privacy, jetbrains dataspell move, dataspell move ai, origins dstack reducing
@@ -4408,7 +4408,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html](https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html)
 - Original episode: https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html
-- Source file: `datatalksclub.github.io/_podcast/kaggle-grandmaster-to-production-ml-and-education.md`
+- Source file: `content/podcasts/s20/e02.yaml`
 - Guests: [Alexander Guschin](https://datatalks.club/people/alexanderguschin.html)
 - Source topics: machine learning, MLOps, data science, open-source, tools, teaching, career transition
 - Topic candidates: machine learning, mlops, data science, open source, tools, teaching, career transition, generative ai, production ml, kaggle grandmaster credentials
@@ -4434,7 +4434,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/trends-in-modern-data-engineering.html](https://datatalks.club/podcast/trends-in-modern-data-engineering.html)
 - Original episode: https://datatalks.club/podcast/trends-in-modern-data-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/trends-in-modern-data-engineering.md`
+- Source file: `content/podcasts/s20/e03.yaml`
 - Guests: [Adrian Brudaru](https://datatalks.club/people/adrianbrudaru.html)
 - Source topics: data engineering, data governance, AI, open-source
 - Topic candidates: data engineering, open source, data governance, ai, ai engineering, data quality, ai engineer, data product, freelance, hiring
@@ -4460,7 +4460,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/lean-mlops-for-startups.html](https://datatalks.club/podcast/lean-mlops-for-startups.html)
 - Original episode: https://datatalks.club/podcast/lean-mlops-for-startups.html
-- Source file: `datatalksclub.github.io/_podcast/lean-mlops-for-startups.md`
+- Source file: `content/podcasts/s20/e04.yaml`
 - Guests: [Nemanja Radojkovic](https://datatalks.club/people/nemanjaradojkovic.html)
 - Source topics: MLOps, data engineering, tools, production, career transition, startups
 - Topic candidates: data engineering, mlops, tools, production, career transition, startups, machine learning, orchestration, privacy, technical debt
@@ -4486,7 +4486,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/production-ready-ai-engineering.html](https://datatalks.club/podcast/production-ready-ai-engineering.html)
 - Original episode: https://datatalks.club/podcast/production-ready-ai-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/production-ready-ai-engineering.md`
+- Source file: `content/podcasts/s20/e05.yaml`
 - Guests: [Bartosz Mikulski](https://datatalks.club/people/bartoszmikulski.html)
 - Source topics: data engineering, AI, LLMs, MLOps, tools
 - Topic candidates: data engineering, ai, llms, mlops, tools, ai engineering, ai engineer, search, opening data intensive, data intensive ai
@@ -4496,7 +4496,7 @@ Use it before opening full podcast source files.
   - 2:02 - [Book Contribution Clarified & Testing Focus](https://www.youtube.com/watch?v=BP6w_vKySN0&t=122)
   - 4:00 - [Career Path: Java → Data Engineering → AI Engineering](https://www.youtube.com/watch?v=BP6w_vKySN0&t=240)
   - 6:04 - [Publishing Routine: Blogging Frequency & Content Practice](https://www.youtube.com/watch?v=BP6w_vKySN0&t=364)
-  - 9:05 - [Data Trust: Why Testing Prevents "This Number Doesn''t Look Correct"](https://www.youtube.com/watch?v=BP6w_vKySN0&t=545)
+  - 9:05 - [Data Trust: Why Testing Prevents "This Number Doesn't Look Correct"](https://www.youtube.com/watch?v=BP6w_vKySN0&t=545)
   - 11:47 - [Test Strategy for Data Pipelines: Snapshot & Integration Testing](https://www.youtube.com/watch?v=BP6w_vKySN0&t=707)
   - 13:14 - [Testing Tools: Great Expectations, Soda, SQL Tests vs Spark Tests](https://www.youtube.com/watch?v=BP6w_vKySN0&t=794)
   - 17:10 - [Technology Choice: When to Use Apache Spark](https://www.youtube.com/watch?v=BP6w_vKySN0&t=1030)
@@ -4512,7 +4512,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/finops-for-data-engineers.html](https://datatalks.club/podcast/finops-for-data-engineers.html)
 - Original episode: https://datatalks.club/podcast/finops-for-data-engineers.html
-- Source file: `datatalksclub.github.io/_podcast/finops-for-data-engineers.md`
+- Source file: `content/podcasts/s20/e06.yaml`
 - Guests: [Eddy Zulkifly](https://datatalks.club/people/eddyzulkifly.html)
 - Source topics: data engineering, finops, modern data stack, tools, career growth
 - Topic candidates: data engineering, modern data stack, finops, tools, career growth, dataops, orchestration, rag, staff data engineer, cloud cost
@@ -4538,14 +4538,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/applied-llm-research-and-career-growth-in-practice.html](https://datatalks.club/podcast/applied-llm-research-and-career-growth-in-practice.html)
 - Original episode: https://datatalks.club/podcast/applied-llm-research-and-career-growth-in-practice.html
-- Source file: `datatalksclub.github.io/_podcast/applied-llm-research-and-career-growth-in-practice.md`
+- Source file: `content/podcasts/s20/e07.yaml`
 - Guests: [Lavanya Gupta](https://datatalks.club/people/lavanyagupta.html)
 - Source topics: LLMs, NLP, MLOps, applied research, career growth
 - Topic candidates: llms, mlops, career growth, nlp, applied research, computer vision, data science, software engineering, machine learning, portfolio
 - Short summary: How do you evaluate and prototype long-context LLMs in a real-world setting while advancing a career as an applied researcher? In this episode Lavanya Gupta — a Carnegie Mellon Language Technologies Institute alum and Sr. AI/ML Applied Scientist at JPMorgan Chase’s Machine Learning Center of Excellence — walks through practical strategies for applied LLM research and career growth. With 5+ years of industrial research experience, public talks at WiDS, PyData, TensorFlow User Group and reviewer roles for NeurIPS.
 - Chapter summary:
   - 0:00 - [Episode Introduction & Topic Overview](https://www.youtube.com/watch?v=ekG5zJioyFs&t=0)
-  - 2:02 - [Career Overview: From Software Engineering to ML & Master''s](https://www.youtube.com/watch?v=ekG5zJioyFs&t=122)
+  - 2:02 - [Career Overview: From Software Engineering to ML & Master's](https://www.youtube.com/watch?v=ekG5zJioyFs&t=122)
   - 3:25 - [Origin of ML Interest: Hackathons and Computer Vision](https://www.youtube.com/watch?v=ekG5zJioyFs&t=205)
   - 4:55 - [Early Project Case Study: OCR for Organization Charts](https://www.youtube.com/watch?v=ekG5zJioyFs&t=295)
   - 8:43 - [Role Snapshot: LLM Benchmarking at a Financial Institution](https://www.youtube.com/watch?v=ekG5zJioyFs&t=523)
@@ -4564,7 +4564,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/practical-devrel-demofirst-education-and-open-source.html](https://datatalks.club/podcast/practical-devrel-demofirst-education-and-open-source.html)
 - Original episode: https://datatalks.club/podcast/practical-devrel-demofirst-education-and-open-source.html
-- Source file: `datatalksclub.github.io/_podcast/practical-devrel-demofirst-education-and-open-source.md`
+- Source file: `content/podcasts/s20/e08.yaml`
 - Guests: [Will Russell](https://datatalks.club/people/willrussell.html)
 - Source topics: open-source, computer vision, tools, MLOps, software engineering
 - Topic candidates: open source, computer vision, tools, mlops, software engineering, leadership, orchestration, video production setup, production setup camera, setup camera lens
@@ -4590,7 +4590,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.html](https://datatalks.club/podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.html)
 - Original episode: https://datatalks.club/podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.html
-- Source file: `datatalksclub.github.io/_podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.md`
+- Source file: `content/podcasts/s20/e09.yaml`
 - Guests: [Dimitri Visnadi](https://datatalks.club/people/dimitrivisnadi.html)
 - Source topics: Freelance, Career Growth, Consulting, Personal Branding, Entrepreneurship, Remote Work, Business Development
 - Topic candidates: freelance, career growth, consulting, personal branding, entrepreneurship, remote work, business development, data strategy, job board, opening dimitri data
@@ -4616,7 +4616,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html](https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html)
 - Original episode: https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html
-- Source file: `datatalksclub.github.io/_podcast/from-academic-research-to-data-engineering-freelancing.md`
+- Source file: `content/podcasts/s21/e01.yaml`
 - Guests: [Orell Garten](https://datatalks.club/people/orellgarten.html)
 - Source topics: data engineering, academia, AI, MLOps, computer vision, freelance, career transition
 - Topic candidates: data engineering, freelance, academia, ai, mlops, computer vision, career transition, academic research, llms, search
@@ -4642,7 +4642,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/mindful-data-strategy-for-business-impact.html](https://datatalks.club/podcast/mindful-data-strategy-for-business-impact.html)
 - Original episode: https://datatalks.club/podcast/mindful-data-strategy-for-business-impact.html
-- Source file: `datatalksclub.github.io/_podcast/mindful-data-strategy-for-business-impact.md`
+- Source file: `content/podcasts/s21/e02.yaml`
 - Guests: [Lior Barak](https://datatalks.club/people/liorbarak.html)
 - Source topics: data strategy, data governance, data engineering, product management, career transition
 - Topic candidates: data strategy, product management, data governance, data engineering, career transition, generative ai, data product, data quality, data teams, rag
@@ -4668,14 +4668,14 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.html](https://datatalks.club/podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.html)
 - Original episode: https://datatalks.club/podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.html
-- Source file: `datatalksclub.github.io/_podcast/nonlinear-path-to-machine-learning-freelancing-and-public-learning.md`
+- Source file: `content/podcasts/s21/e03.yaml`
 - Guests: [Pastor Soto](https://datatalks.club/people/pastorsoto.html)
 - Source topics: machine learning, data science, data engineering, MLOps, career transition
 - Topic candidates: machine learning, data science, data engineering, mlops, career transition, freelance, portfolio, transition medicine criminology, medicine criminology machine, criminology machine learning
 - Short summary: How do you go from medical school to shipping production-ready healthcare ML—and get paid for it on platforms like Upwork? In this episode, Pastor Soto, a machine learning engineer and mentor who transitioned from medicine and criminology into production ML, walks through the practical steps he used to build a healthcare ML portfolio and freelance career.
 - Chapter summary:
   - 0:00 - [Podcast Introduction & Event Announcements](https://www.youtube.com/watch?v=5km62e4nDaw&t=0)
-  - 1:34 - [Guest Overview: Transition from Medicine and Criminology to Machine Learning](https://www.youtube.com/watch?v=5km62e4nDaw&t=94)
+  - 1:34 - [Guest Overview: Transition from Medicine and Criminology to Machine Learning Career](https://www.youtube.com/watch?v=5km62e4nDaw&t=94)
   - 3:21 - [Career Trajectory: Statistician → Data Analyst → Data Engineer](https://www.youtube.com/watch?v=5km62e4nDaw&t=201)
   - 5:51 - [Skill Progression: SPSS, Excel, R, and Transition to Python](https://www.youtube.com/watch?v=5km62e4nDaw&t=351)
   - 6:05 - [Freelancing Beginnings: First Upwork Gigs and Early Projects](https://www.youtube.com/watch?v=5km62e4nDaw&t=365)
@@ -4694,7 +4694,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html](https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html)
 - Original episode: https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.md`
+- Source file: `content/podcasts/s21/e05.yaml`
 - Guests: [Daniel Egbo](https://datatalks.club/people/danielegbo.html)
 - Source topics: astroinformatics, MLOps, LLMs, data engineering, machine learning, academia, career transition
 - Topic candidates: machine learning, astroinformatics, mlops, llms, data engineering, academia, career transition, vector databases, orchestration, portfolio
@@ -4720,7 +4720,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html](https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html)
 - Original episode: https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html
-- Source file: `datatalksclub.github.io/_podcast/from-game-ai-to-modern-ai-agents.md`
+- Source file: `content/podcasts/s21/e07.yaml`
 - Guests: [Micheal Lanham](https://datatalks.club/people/micheallanham.html)
 - Source topics: LLMs, AI, machine learning, MLOps, software engineering
 - Topic candidates: llms, ai, machine learning, mlops, software engineering, ai engineering, generative ai, ai engineer, leadership, orchestration
@@ -4746,7 +4746,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-semiconductor-data-to-applied-machine-learning.html](https://datatalks.club/podcast/from-semiconductor-data-to-applied-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/from-semiconductor-data-to-applied-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/from-semiconductor-data-to-applied-machine-learning.md`
+- Source file: `content/podcasts/s21/e08.yaml`
 - Guests: [Dashel Ruiz Perez](https://datatalks.club/people/dashelruizperez.html)
 - Source topics: machine learning, MLOps, data science, tools, career transition
 - Topic candidates: machine learning, mlops, data science, tools, career transition, computer vision, ml engineering, software engineering, study groups, multidisciplinary career snapshot
@@ -4772,7 +4772,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.html](https://datatalks.club/podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.html)
 - Original episode: https://datatalks.club/podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.html
-- Source file: `datatalksclub.github.io/_podcast/building-agentic-ai-engineering-tooling-retrieval-evaluation.md`
+- Source file: `content/podcasts/s22/e01.yaml`
 - Guests: [Ranjitha Kulkarni](https://datatalks.club/people/ranjithakulkarni.html)
 - Source topics: LLMs, AI, agent engineering, retrieval-augmented generation, MLOps, tools
 - Topic candidates: llms, agent engineering, ai, retrieval-augmented generation, mlops, tools, machine learning, orchestration, rag, retrieval
@@ -4798,7 +4798,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/from-computer-vision-research-to-autonomous-driving-ai.html](https://datatalks.club/podcast/from-computer-vision-research-to-autonomous-driving-ai.html)
 - Original episode: https://datatalks.club/podcast/from-computer-vision-research-to-autonomous-driving-ai.html
-- Source file: `datatalksclub.github.io/_podcast/from-computer-vision-research-to-autonomous-driving-ai.md`
+- Source file: `content/podcasts/s22/e02.yaml`
 - Guests: [Aishwarya Jadhav](https://datatalks.club/people/aishwaryajadhav.html)
 - Source topics: computer vision, academia, autonomous driving, MLOps, LLMs, production, career growth, career transition
 - Topic candidates: computer vision, llms, autonomous driving, academia, mlops, production, career growth, career transition, data engineering, generative ai
@@ -4812,7 +4812,7 @@ Use it before opening full podcast source files.
   - 9:14 - [AI Guide Dog: Beta Testing, Iterative Development, Hardware Constraints](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=554)
   - 11:22 - [Sensor Tradeoffs: LiDAR, Radar, and Cost Considerations](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=682)
   - 11:58 - [LiDAR vs Cameras: Principles and Automotive Use Cases](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=718)
-  - 14:45 - [Tesla''s Camera-First Perception: 360° Vision without LiDAR](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=885)
+  - 14:45 - [Tesla's Camera-First Perception: 360° Vision without LiDAR](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=885)
   - 16:06 - [Autopilot Use Cases: Driver Assistance vs Full Autonomy](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=966)
   - 19:41 - [Waymo Ride-Hailing: App, Service Model, and Driverless Rides](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=1181)
   - 19:57 - [Gesture Recognition for Traffic Control: Police & Construction Signals](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=1197)
@@ -4824,7 +4824,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/bioinformatics-worflows-tools-and-data-science.html](https://datatalks.club/podcast/bioinformatics-worflows-tools-and-data-science.html)
 - Original episode: https://datatalks.club/podcast/bioinformatics-worflows-tools-and-data-science.html
-- Source file: `datatalksclub.github.io/_podcast/bioinformatics-worflows-tools-and-data-science.md`
+- Source file: `content/podcasts/s22/e03.yaml`
 - Guests: [Sebastian Ayala Ruano](https://datatalks.club/people/sebastianayalaruano.html)
 - Source topics: bioinformatics, LLMs, MLOps, open-source, tools
 - Topic candidates: llms, mlops, bioinformatics, open source, tools, career transition, data science, portfolio, rag, reproducibility
@@ -4850,7 +4850,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/practical-llm-engineering-and-rag.html](https://datatalks.club/podcast/practical-llm-engineering-and-rag.html)
 - Original episode: https://datatalks.club/podcast/practical-llm-engineering-and-rag.html
-- Source file: `datatalksclub.github.io/_podcast/practical-llm-engineering-and-rag.md`
+- Source file: `content/podcasts/s22/e04.yaml`
 - Guests: [Hugo Bowne-Anderson](https://datatalks.club/people/hugobowneanderson.html)
 - Source topics: LLMs, NLP, MLOps, tools
 - Topic candidates: llms, nlp, mlops, tools, developer relations, embeddings, experimentation, freelance, rag, retrieval
@@ -4876,11 +4876,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s22e06-from-black-box-systems-to-augmented-decision-making.html](https://datatalks.club/podcast/s22e06-from-black-box-systems-to-augmented-decision-making.html)
 - Original episode: https://datatalks.club/podcast/s22e06-from-black-box-systems-to-augmented-decision-making.html
-- Source file: `datatalksclub.github.io/_podcast/s22e06-from-black-box-systems-to-augmented-decision-making.md`
+- Source file: `content/podcasts/s22/e06.yaml`
 - Guests: [Anusha Akkina](https://datatalks.club/people/anushaakkina.html)
 - Source topics: No source topics.
 - Topic candidates: search, ai finance, finance teams, building trust ai, trust ai finance, ai finance introducing, finance introducing auralytix, accounting roots auditing, roots auditing deloitte, auditing deloitte paraxel
-- Short summary: Chapter-derived summary: Building trust in AI finance and introducing Auralytix; From accounting roots to auditing at Deloitte and Paraxel; Moving to Germany and pivoting into corporate finance; The data struggle in strategic finance and the need for change.
+- Short summary: Anusha Akkina traces the finance data problems that led her to build an AI finance platform, explaining why rigid ERPs and spreadsheet dependence persist and how compliance, explainability, and audit trails support trusted decisions.
 - Chapter summary:
   - 0:00 - [Building trust in AI finance and introducing Auralytix](https://www.youtube.com/watch?v=YZNaLm-_zwA&t=0)
   - 2:22 - [From accounting roots to auditing at Deloitte and Paraxel](https://www.youtube.com/watch?v=YZNaLm-_zwA&t=142)
@@ -4900,40 +4900,40 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s22e07-reinventing-career-in-tech.html](https://datatalks.club/podcast/s22e07-reinventing-career-in-tech.html)
 - Original episode: https://datatalks.club/podcast/s22e07-reinventing-career-in-tech.html
-- Source file: `datatalksclub.github.io/_podcast/s22e07-reinventing-career-in-tech.md`
+- Source file: `content/podcasts/s22/e07.yaml`
 - Guests: [Xia He-Bleinagel](https://datatalks.club/people/xiahebleinagel.html)
 - Source topics: No source topics.
-- Topic candidates: No chapter-derived candidates.
-- Short summary: Chapter-derived summary: Hi everyone, welcome to our event. This event is brought to you by Data Dogs; It was very difficult to find a good job in the automotive industry in Berlin.; I also started with Andrew Ng’s courses. They have grown into a specialization; I bought and exported German goods to China via online platforms and imported.
+- Topic candidates: data science, leadership
+- Short summary: Xia He-Bleinagel recounts returning from full-time parenting to study data science and lead data and cloud teams, sharing lessons on practical learning, technical versus management tracks, inclusive leadership, and mentoring working mothers.
 - Chapter summary:
-  - 0:00 - [Hi everyone, welcome to our event. This event is brought to you by Data Dogs](https://www.youtube.com/watch?v=D2rw52SOFfM&t=0)
-  - 3:39 - [It was very difficult to find a good job in the automotive industry in Berlin.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=219)
-  - 8:15 - [I also started with Andrew Ng’s courses. They have grown into a specialization](https://www.youtube.com/watch?v=D2rw52SOFfM&t=495)
-  - 12:21 - [I bought and exported German goods to China via online platforms and imported](https://www.youtube.com/watch?v=D2rw52SOFfM&t=741)
-  - 14:35 - [I built an automatic end-to-end data pipeline with a nice CO2 dashboard. These](https://www.youtube.com/watch?v=D2rw52SOFfM&t=875)
-  - 21:16 - [You started at NOW as a data engineer. Now you are head of data and cloud.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=1276)
-  - 29:30 - [I learned a lot from my previous team and team lead. Observing how they worked](https://www.youtube.com/watch?v=D2rw52SOFfM&t=1770)
-  - 37:16 - [Career transitions depend on the company. If the structure is clear, it’s](https://www.youtube.com/watch?v=D2rw52SOFfM&t=2236)
-  - 43:06 - [I started with intensive courses. After seven or eight years, I spoke German](https://www.youtube.com/watch?v=D2rw52SOFfM&t=2586)
+  - 0:00 - [Hi everyone, welcome to our event. This event is brought to you by Data Dogs Club, a.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=0)
+  - 3:39 - [It was very difficult to find a good job in the automotive industry in Berlin. I got.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=219)
+  - 8:15 - [I also started with Andrew Ng’s courses. They have grown into a specialization now.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=495)
+  - 12:21 - [I bought and exported German goods to China via online platforms and imported Chinese.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=741)
+  - 14:35 - [I built an automatic end-to-end data pipeline with a nice CO2 dashboard. These skills.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=875)
+  - 21:16 - [You started at NOW as a data engineer. Now you are head of data and cloud. How did that.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=1276)
+  - 29:30 - [I learned a lot from my previous team and team lead. Observing how they worked gave me a.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=1770)
+  - 37:16 - [Career transitions depend on the company. If the structure is clear, it’s easier to move.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=2236)
+  - 43:06 - [I started with intensive courses. After seven or eight years, I spoke German every day.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=2586)
   - 49:52 - [Next time, we could do a podcast in German.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=2992)
-  - 57:01 - [Pi Ladies is a good general group for women. I’ve also engaged with Women](https://www.youtube.com/watch?v=D2rw52SOFfM&t=3421)
+  - 57:01 - [Pi Ladies is a good general group for women. I’ve also engaged with Women in Big Data.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=3421)
   - 1:01:59 - [Yes, I’ll try. Have a nice day, and goodbye everyone.](https://www.youtube.com/watch?v=D2rw52SOFfM&t=3719)
 
 ### Building Pet Health Tech: ML, Sensors, and Dog Behavior Data
 
 - Local page: [https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html](https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html)
 - Original episode: https://datatalks.club/podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.html
-- Source file: `datatalksclub.github.io/_podcast/s22e08-building-pet-health-tech-ml-sensors-and-dog-behavior-data.md`
+- Source file: `content/podcasts/s22/e08.yaml`
 - Guests: [Sofya Yulpatova](https://datatalks.club/people/sofyayulpatova.html)
 - Source topics: No source topics.
-- Topic candidates: career growth, machine learning, sofya pet tech, pet tech startup, tech startup machine, startup machine learning, machine learning sensor, learning sensor data, sensor data behavior, journey programming hobby
-- Short summary: Chapter-derived summary: Sofya's pet tech startup with machine learning sensor data and behavior; Journey from programming hobby to full time software development career; Career growth after skipping university and building practical experience; Puppy adoption story and family influence on pet focused innovation.
+- Topic candidates: machine learning, career growth, sofya pet tech, pet tech startup, tech startup machine, startup machine learning, machine learning sensor, learning sensor data, sensor data behavior, data behavior pattern
+- Short summary: Sofya Yulpatova explains how Fit Tails uses wearable sensors and machine learning to establish individual canine baselines and detect behavior or health anomalies, alongside lessons on prototyping, bootstrapping, and finding startup collaborators.
 - Chapter summary:
-  - 0:00 - [Sofya's pet tech startup with machine learning sensor data and behavior](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=0)
+  - 0:00 - [Sofya's pet tech startup with machine learning sensor data and behavior pattern analytics](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=0)
   - 10:00 - [Journey from programming hobby to full time software development career](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=600)
   - 17:20 - [Career growth after skipping university and building practical experience](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1040)
   - 20:07 - [Puppy adoption story and family influence on pet focused innovation](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1207)
-  - 32:04 - [Dog health monitoring framed as anomaly detection in real world machine](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1924)
+  - 32:04 - [Dog health monitoring framed as anomaly detection in real world machine learning](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=1924)
   - 37:05 - [Collecting canine data with emphasis on sleep patterns and cycle tracking](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2225)
   - 43:35 - [Establishing a dogs normal baseline through long term data observation](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2615)
   - 49:34 - [Startup funding through personal savings and early stage bootstrapping](https://www.youtube.com/watch?v=4bl2TSHD_Fc&t=2974)
@@ -4944,11 +4944,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html](https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html)
 - Original episode: https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html
-- Source file: `datatalksclub.github.io/_podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.md`
+- Source file: `content/podcasts/s23/e01.yaml`
 - Guests: [Paul Iusztin](https://datatalks.club/people/pauliusztin.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineering, ai engineer, data science, llmops, portfolio, rag, code cars paul, cars paul journey, paul journey ai, deep learning autonomous
-- Short summary: Chapter-derived summary: From code to cars: Paul’s journey to AI; Deep learning and the autonomous driving challenge; The transition to global product engineering; Survival guide: Data science vs. AI engineering.
+- Short summary: Paul Iusztin explains the full-stack AI engineer skill set, including RAG, knowledge management, LLMOps, infrastructure, evaluation, and deployment, plus how project portfolios and a generalist mindset help engineers ship production-grade AI products.
 - Chapter summary:
   - 0:00 - [From code to cars: Paul’s journey to AI](https://www.youtube.com/watch?v=6bUO43k2lVU&t=0)
   - 7:08 - [Deep learning and the autonomous driving challenge](https://www.youtube.com/watch?v=6bUO43k2lVU&t=428)
@@ -4965,11 +4965,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.html](https://datatalks.club/podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.html)
 - Original episode: https://datatalks.club/podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.html
-- Source file: `datatalksclub.github.io/_podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.md`
+- Source file: `content/podcasts/s23/e02.yaml`
 - Guests: [Juan Manuel Perafan](https://datatalks.club/people/juanmanuelperafan.html)
 - Source topics: No source topics.
 - Topic candidates: data engineering, analytics engineering, software engineering, search, your data, juan psychological research, psychological research transition, research transition data, riding wave early, wave early days
-- Short summary: Chapter-derived summary: Juan’s psychological research and transition to data; Riding the wave: The early days of analytics engineering; Breaking down the gap between analysts and engineers; The art of turning business reality into clean data.
+- Short summary: Juan Manuel Perafan defines analytics engineering as the bridge between business analysis and reliable data systems, covering modeling, dbt, testing, SQL and Python, team boundaries, lakehouses, and practical ways to enter the field.
 - Chapter summary:
   - 0:00 - [Juan’s psychological research and transition to data](https://www.youtube.com/watch?v=HxMIsPrIyGQ&t=0)
   - 4:33 - [Riding the wave: The early days of analytics engineering](https://www.youtube.com/watch?v=HxMIsPrIyGQ&t=273)
@@ -4991,11 +4991,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e03-future-of-ai-agents.html](https://datatalks.club/podcast/s23e03-future-of-ai-agents.html)
 - Original episode: https://datatalks.club/podcast/s23e03-future-of-ai-agents.html
-- Source file: `datatalksclub.github.io/_podcast/s23e03-future-of-ai-agents.md`
+- Source file: `content/podcasts/s23/e03.yaml`
 - Guests: [Aditya Gautam](https://datatalks.club/people/adityagautam.html)
 - Source topics: No source topics.
 - Topic candidates: mlops, search, aditya embedded systems, embedded systems ai, enterprise ai research, ai research adoption, research adoption gaps, ai reliability legal, reliability legal healthcare, specialized models agent
-- Short summary: Chapter-derived summary: Aditya’s from embedded systems to AI; Enterprise AI research and adoption gaps; AI reliability in legal and healthcare; Specialized models and agent governance.
+- Short summary: Aditya Gautam examines how enterprise AI agents become reliable and economical through specialized models, governance, guardrails, lineage, user feedback, and human-aligned evaluations, then considers infrastructure risks and the move toward multimodal agents.
 - Chapter summary:
   - 0:00 - [Aditya’s from embedded systems to AI](https://www.youtube.com/watch?v=vcm3gRjNY2I&t=0)
   - 8:52 - [Enterprise AI research and adoption gaps](https://www.youtube.com/watch?v=vcm3gRjNY2I&t=532)
@@ -5013,11 +5013,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e04-how-to-become-ai-engineer-after-career-break.html](https://datatalks.club/podcast/s23e04-how-to-become-ai-engineer-after-career-break.html)
 - Original episode: https://datatalks.club/podcast/s23e04-how-to-become-ai-engineer-after-career-break.html
-- Source file: `datatalksclub.github.io/_podcast/s23e04-how-to-become-ai-engineer-after-career-break.md`
+- Source file: `content/podcasts/s23/e04.yaml`
 - Guests: [Revathy Ramalingam](https://datatalks.club/people/revathyramalingam.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineer, career break, move ai using, ai using chatgpt, using chatgpt plan, chatgpt plan career, plan career pivot, learning public power, public power community, power community support
-- Short summary: Chapter-derived summary: Why Move to AI? Using ChatGPT to Plan a Career Pivot; Learning in Public: The Power of Community Support; Telecom Capstone: Predicting Network Slices with ML; Vibe Coding" & Building Prototypes with AI Dev Tools.
+- Short summary: Revathy Ramalingam shares how she returned after a seven-year career break and became an AI engineer through community learning, hands-on projects, AI development tools, and interview assignments such as a PDF question-answering assistant.
 - Chapter summary:
   - 0:00 - [Why Move to AI? Using ChatGPT to Plan a Career Pivot](https://www.youtube.com/watch?v=IwG_JaxC-Y8&t=0)
   - 11:00 - [Learning in Public: The Power of Community Support](https://www.youtube.com/watch?v=IwG_JaxC-Y8&t=660)
@@ -5031,11 +5031,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.html](https://datatalks.club/podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.html)
 - Original episode: https://datatalks.club/podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.html
-- Source file: `datatalksclub.github.io/_podcast/s23e05-inside-ai-engineer-role-tools-skills-and-career-path.md`
+- Source file: `content/podcasts/s23/e05.yaml`
 - Guests: [Ruslan Shchuchkin](https://datatalks.club/people/ruslanshchuchkin.html)
 - Source topics: No source topics.
 - Topic candidates: data science, ai engineering, ai engineer, hiring, account management data, management data science, building branch gpt, branch gpt side, gpt side project, side project philosophy
-- Short summary: Chapter-derived summary: From Account Management to Data Science; Building Branch GPT and Side Project Philosophy; Transitioning to AI Engineering Full-Time; Maximizing Your "Luck Surface Area.
+- Short summary: Ruslan Shchuchkin describes moving from account management through data science to GenAI engineering, explaining the role's broad skill set, how side projects create opportunities, and why business understanding, community, and learning by building matter.
 - Chapter summary:
   - 0:00 - [From Account Management to Data Science](https://www.youtube.com/watch?v=wIAqcdrKRWc&t=0)
   - 7:51 - [Building Branch GPT and Side Project Philosophy](https://www.youtube.com/watch?v=wIAqcdrKRWc&t=471)
@@ -5056,11 +5056,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html](https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html)
 - Original episode: https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html
-- Source file: `datatalksclub.github.io/_podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.md`
+- Source file: `content/podcasts/s23/e06.yaml`
 - Guests: [Slawomir Tulski](https://datatalks.club/people/slawomirtulski.html)
 - Source topics: No source topics.
-- Topic candidates: data engineering, portfolio, measuring glaciers london, glaciers london tech, london tech scene, hadoop vs. ai, vs. ai lessons, ai lessons original, lessons original big, original big data
-- Short summary: Chapter-derived summary: From Measuring Glaciers to London’s Tech Scene; Hadoop vs. AI: Lessons from the Original Big Data Hype; The Data Identity Crisis: Platform vs. Product Engineering; Tech-Native vs. Tech-by-Necessity Company Cultures.
+- Topic candidates: data engineering, hiring, portfolio, measuring glaciers london, glaciers london tech, london tech scene, hadoop vs. ai, vs. ai lessons, ai lessons original, lessons original big
+- Short summary: Slawomir Tulski breaks down data engineering specializations and the 2026 hiring market, with lessons on platform versus product work, cost-aware architecture, avoiding unnecessary real-time stacks, AI automation, and portfolios that demonstrate end-to-end ownership.
 - Chapter summary:
   - 0:00 - [From Measuring Glaciers to London’s Tech Scene](https://www.youtube.com/watch?v=bTHhvKMursI&t=0)
   - 6:47 - [Hadoop vs. AI: Lessons from the Original Big Data Hype](https://www.youtube.com/watch?v=bTHhvKMursI&t=407)
@@ -5079,11 +5079,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e07-understanding-ai-engineer-role.html](https://datatalks.club/podcast/s23e07-understanding-ai-engineer-role.html)
 - Original episode: https://datatalks.club/podcast/s23e07-understanding-ai-engineer-role.html
-- Source file: `datatalksclub.github.io/_podcast/s23e07-understanding-ai-engineer-role.md`
+- Source file: `content/podcasts/s23/e07.yaml`
 - Guests: [Nasser Qadri](https://datatalks.club/people/nasserqadri.html)
 - Source topics: No source topics.
 - Topic candidates: software engineering, generative ai, ai engineer, llms, orchestration, search, transitioning social science, social science software, science software engineering, applying statistical rigor
-- Short summary: Chapter-derived summary: Transitioning from Social Science to Software Engineering; Applying Statistical Rigor to Generative AI Evaluation; Balancing Research Mindsets with Engineering Speed; Comparing AI Roles in Big Tech vs Startups.
+- Short summary: Nasser Qadri explains the AI engineer role across startups and big tech, combining evaluation rigor, human-centered product thinking, software engineering for agents, orchestration and AgentOps, and decisions about frameworks, distillation, and fine-tuning.
 - Chapter summary:
   - 0:00 - [Transitioning from Social Science to Software Engineering](https://www.youtube.com/watch?v=5Xfbk_en8e8&t=0)
   - 7:45 - [Applying Statistical Rigor to Generative AI Evaluation](https://www.youtube.com/watch?v=5Xfbk_en8e8&t=465)
@@ -5102,11 +5102,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s23e09-starting-data-conference-data-makers-fest-story.html](https://datatalks.club/podcast/s23e09-starting-data-conference-data-makers-fest-story.html)
 - Original episode: https://datatalks.club/podcast/s23e09-starting-data-conference-data-makers-fest-story.html
-- Source file: `datatalksclub.github.io/_podcast/s23e09-starting-data-conference-data-makers-fest-story.md`
+- Source file: `content/podcasts/s23/e09.yaml`
 - Guests: [Leonid Kholkine](https://datatalks.club/people/leonidkholkine.html)
 - Source topics: No source topics.
-- Topic candidates: community building, machine learning, leadership, search, community building data, building data ai, computer engineering international, engineering international leadership, international leadership roots, machine learning research
-- Short summary: Chapter-derived summary: Community Building in Data and AI; Computer Engineering and International Leadership Roots; Machine Learning Research in Sports Physiology; Data Lead Club and Executive Networking Retreats.
+- Topic candidates: community building, machine learning, leadership, search, lot people, community building data, building data ai, computer engineering international, engineering international leadership, international leadership roots
+- Short summary: Leonid Kholkine tells how Data Makers Fest grew from community work into an in-person conference, unpacking venue and schedule planning, speaker selection, sponsorships, partnerships, accessible tickets, and the relationships required to run the event.
 - Chapter summary:
   - 0:00 - [Community Building in Data and AI](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=0)
   - 3:02 - [Computer Engineering and International Leadership Roots](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=182)
@@ -5114,7 +5114,7 @@ Use it before opening full podcast source files.
   - 10:18 - [Data Lead Club and Executive Networking Retreats](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=618)
   - 14:03 - [AI Observability and R&D at Their Data](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=843)
   - [Professional Growth through Community Organizing](https://www.youtube.com/watch?v=6Zx1jDQQScA)
-  - 19:19 - [I would say a little bit. You get to know a lot of people and you get to](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1159)
+  - 19:19 - [I would say a little bit. You get to know a lot of people and you get to talk to a lot of people. I think people see your work and how you work. I really like to believe so that a lot of people who organize communities and work in communities especially when it is sacrificing free time really believe in it.](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1159)
   - 27:57 - [Logistical Challenges of In-Person Conferences](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1677)
   - 31:24 - [Strategic Event Scheduling and Venue Selection](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=1884)
   - 36:52 - [Automated Timetable Optimization with Custom Code](https://www.youtube.com/watch?v=6Zx1jDQQScA&t=2212)
@@ -5128,11 +5128,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e01-competitions-beyond-kaggle-leaderboard.html](https://datatalks.club/podcast/s24e01-competitions-beyond-kaggle-leaderboard.html)
 - Original episode: https://datatalks.club/podcast/s24e01-competitions-beyond-kaggle-leaderboard.html
-- Source file: `datatalksclub.github.io/_podcast/s24e01-competitions-beyond-kaggle-leaderboard.md`
+- Source file: `content/podcasts/s24/e01.yaml`
 - Guests: [Tatiana Gabruseva](https://datatalks.club/people/tatianagabruseva.html)
 - Source topics: No source topics.
 - Topic candidates: machine learning, portfolio, search, tatiana journey academia, journey academia staff, academia staff software, staff software engineer, machine learning applications, learning applications physics, applications physics signal
-- Short summary: Chapter-derived summary: Tatiana’s journey from academia to staff software engineer; Machine learning applications in physics and signal processing; Skill development and domain diversification on Kaggle; Agentic AI benchmarks and automated competition entries.
+- Short summary: Kaggle Master Tatiana Gabruseva explains how competitions build technical depth, portfolios, publications, and career opportunities beyond leaderboard scores, covering agentic AI benchmarks, specialized platforms, research challenges, first submissions, and asynchronous teamwork.
 - Chapter summary:
   - 0:00 - [Tatiana’s journey from academia to staff software engineer](https://www.youtube.com/watch?v=oRxT4AWkQVM&t=0)
   - 6:01 - [Machine learning applications in physics and signal processing](https://www.youtube.com/watch?v=oRxT4AWkQVM&t=361)
@@ -5153,11 +5153,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.html](https://datatalks.club/podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.html)
 - Original episode: https://datatalks.club/podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.html
-- Source file: `datatalksclub.github.io/_podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.md`
+- Source file: `content/podcasts/s24/e03.yaml`
 - Guests: [Mariano Semelman](https://datatalks.club/people/marianosemelman.html)
 - Source topics: No source topics.
 - Topic candidates: data science, llms, community slack engagement, career journey argentina, journey argentina barcelona, product-driven ai vs., ai vs. traditional, vs. traditional reporting, ai media solutions, media solutions e-commerce
-- Short summary: Chapter-derived summary: Community Introduction and Slack Engagement; Career Journey: From Argentina to Barcelona; Product-Driven AI vs. Traditional Reporting; AI Media Solutions for E-Commerce Sellers.
+- Short summary: Mariano Semelman walks through end-to-end ownership of AI media features for e-commerce sellers, from translating product needs and feedback into ML requirements through architecture, APIs, evaluation, observability, and production systems beyond notebooks.
 - Chapter summary:
   - 0:00 - [Community Introduction and Slack Engagement](https://www.youtube.com/watch?v=nsekJOwU2tY&t=0)
   - 4:17 - [Career Journey: From Argentina to Barcelona](https://www.youtube.com/watch?v=nsekJOwU2tY&t=257)
@@ -5179,11 +5179,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e04-from-genai-pilots-to-production.html](https://datatalks.club/podcast/s24e04-from-genai-pilots-to-production.html)
 - Original episode: https://datatalks.club/podcast/s24e04-from-genai-pilots-to-production.html
-- Source file: `datatalksclub.github.io/_podcast/s24e04-from-genai-pilots-to-production.md`
+- Source file: `content/podcasts/s24/e04.yaml`
 - Guests: [Nikita Kozodoi](https://datatalks.club/people/nikitakozodoi.html)
 - Source topics: No source topics.
 - Topic candidates: generative ai, llms, rag, search, shifting traditional ml, traditional ml generative, ml generative ai, hybrid pipelines blending, pipelines blending classical, blending classical ml
-- Short summary: Chapter-derived summary: Shifting from traditional ML to generative AI; Hybrid pipelines blending classical ML and LLMs; Production guardrails and multi-layered system defense; Prompt bypasses, input attacks, and AI red teaming.
+- Short summary: Nikita Kozodoi explains how teams move GenAI pilots into production using hybrid ML and LLM pipelines, layered guardrails, red teaming, human-aligned evaluations, RAG and fine-tuning, observability, and reusable enterprise architecture.
 - Chapter summary:
   - 0:00 - [Shifting from traditional ML to generative AI](https://www.youtube.com/watch?v=1LhvqZvDT5w&t=0)
   - 7:49 - [Hybrid pipelines blending classical ML and LLMs](https://www.youtube.com/watch?v=1LhvqZvDT5w&t=469)
@@ -5205,11 +5205,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html](https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html)
 - Original episode: https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html
-- Source file: `datatalksclub.github.io/_podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.md`
+- Source file: `content/podcasts/s24/e05.yaml`
 - Guests: [Ivan Bilan](https://datatalks.club/people/ivanbilan.html)
 - Source topics: No source topics.
 - Topic candidates: ai infrastructure, data science, generative ai, open source, experimentation, hiring, career journey data, journey data science, data science nlp, industry adoption generative
-- Short summary: Chapter-derived summary: Career Journey in Data Science and NLP; Industry Adoption of Generative AI and Agents; Buy vs Build Dilemma for AI Infrastructure; AI Capability Limits in Fixing Tech Debt.
+- Short summary: Ivan Bilan examines enterprise AI adoption beyond code generation, including build-versus-buy decisions, ROI and DORA metrics, CI/CD reliability, team rollout practices, vendor lock-in, junior onboarding, and specification-driven development.
 - Chapter summary:
   - 0:00 - [Career Journey in Data Science and NLP](https://www.youtube.com/watch?v=XzokRd_IPSc&t=0)
   - 7:37 - [Industry Adoption of Generative AI and Agents](https://www.youtube.com/watch?v=XzokRd_IPSc&t=457)
@@ -5230,11 +5230,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.html](https://datatalks.club/podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.html)
 - Original episode: https://datatalks.club/podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.html
-- Source file: `datatalksclub.github.io/_podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.md`
+- Source file: `content/podcasts/s24/e06.yaml`
 - Guests: [Aleksandr Kim](https://datatalks.club/people/aleksandrkim.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineering, software engineering, ai engineer, ai engineering production, engineering production scalability, intuit ecosystem quickbooks, ecosystem quickbooks products, aligning ml metrics, ml metrics business, metrics business outcomes
-- Short summary: Chapter-derived summary: AI Engineering Production and Scalability; Intuit Ecosystem and QuickBooks Products; Aligning ML Metrics with Business Outcomes; AI Engineers Conducting Customer Interviews.
+- Short summary: Aleksandr Kim explains how AI features reach production at scale by aligning model metrics with business outcomes, interviewing customers, enforcing structured outputs, routing across models for cost, and fixing data-infrastructure bottlenecks.
 - Chapter summary:
   - 0:00 - [AI Engineering Production and Scalability](https://www.youtube.com/watch?v=PosCx_4fwt0&t=0)
   - 6:12 - [Intuit Ecosystem and QuickBooks Products](https://www.youtube.com/watch?v=PosCx_4fwt0&t=372)
@@ -5251,11 +5251,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.html](https://datatalks.club/podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.html)
 - Original episode: https://datatalks.club/podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.html
-- Source file: `datatalksclub.github.io/_podcast/s24e07-building-career-in-ai-from-real-estate-to-ai-engineering.md`
+- Source file: `content/podcasts/s24/e07.yaml`
 - Guests: [Gustaf Gyllensporre](https://datatalks.club/people/gustafgyllensporre.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineering, ai engineer, open source, portfolio, search, self taught, ai engineering field, engineering field guide, self taught ai, taught ai engineer
-- Short summary: Chapter-derived summary: AI Engineering Field Guide; Self Taught AI Engineer Pivot; CPython Open Source Contributions; Tech YouTube Channel Growth.
+- Short summary: Gustaf Gyllensporre shares how he moved from real estate into AI engineering as a self-taught developer, covering CPython contributions, resume and portfolio projects, deep research agents, startup versus big-tech interviews, networking, and soft skills.
 - Chapter summary:
   - 0:00 - [AI Engineering Field Guide](https://www.youtube.com/watch?v=3IFENyERGgQ&t=0)
   - 5:01 - [Self Taught AI Engineer Pivot](https://www.youtube.com/watch?v=3IFENyERGgQ&t=301)
@@ -5276,11 +5276,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e08-thriving-in-ai-era-with-human-skills.html](https://datatalks.club/podcast/s24e08-thriving-in-ai-era-with-human-skills.html)
 - Original episode: https://datatalks.club/podcast/s24e08-thriving-in-ai-era-with-human-skills.html
-- Source file: `datatalksclub.github.io/_podcast/s24e08-thriving-in-ai-era-with-human-skills.md`
+- Source file: `content/podcasts/s24/e08.yaml`
 - Guests: [Maryam Ramezani-Bartsch](https://datatalks.club/people/maryamramezanibartsch.html)
 - Source topics: No source topics.
 - Topic candidates: data engineering, generative ai, job search, search, human skills ai, skills ai era, building ml systems, ml systems adidas, generative ai big, ai big data
-- Short summary: Chapter-derived summary: Human Skills in the AI Era; Building ML Systems at Adidas; Generative AI vs Big Data Era; T-Shaped Data Engineering Roles.
+- Short summary: Maryam Ramezani-Bartsch discusses why human skills matter in the AI era, drawing on building ML systems at Adidas, T-shaped data roles, design thinking, perfectionism, career anxiety, job searching after layoffs, and soft skills for juniors.
 - Chapter summary:
   - 0:00 - [Human Skills in the AI Era](https://www.youtube.com/watch?v=HM29t3zLrvE&t=0)
   - 7:07 - [Building ML Systems at Adidas](https://www.youtube.com/watch?v=HM29t3zLrvE&t=427)
@@ -5297,11 +5297,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s24e09-engineering-your-own-ai-assistant.html](https://datatalks.club/podcast/s24e09-engineering-your-own-ai-assistant.html)
 - Original episode: https://datatalks.club/podcast/s24e09-engineering-your-own-ai-assistant.html
-- Source file: `datatalksclub.github.io/_podcast/s24e09-engineering-your-own-ai-assistant.md`
+- Source file: `content/podcasts/s24/e09.yaml`
 - Guests: [Paul Iusztin](https://datatalks.club/people/pauliusztin.html)
 - Source topics: No source topics.
 - Topic candidates: software engineering, rag, retrieval, search, digital life organization, life organization using, organization using para, using para method, para method lightweight, method lightweight data
-- Short summary: Chapter-derived summary: Digital life organization using the PARA method and lightweight data pipelines; Seamless resource capture with Obsidian and Readwise; Resource retrieval optimization using a deep research algorithm; High-quality internet curation versus heavy RAG pipelines.
+- Short summary: Paul Iusztin walks through engineering a personal AI assistant on top of a second brain, from PARA organization and Obsidian and Readwise capture to deep-research retrieval, reranking, context management, multi-agent workflows, and personal wikis.
 - Chapter summary:
   - 0:00 - [Digital life organization using the PARA method and lightweight data pipelines](https://www.youtube.com/watch?v=TDP3tIKxqlc&t=0)
   - 5:21 - [Seamless resource capture with Obsidian and Readwise](https://www.youtube.com/watch?v=TDP3tIKxqlc&t=321)
@@ -5319,11 +5319,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e01-engineering-ai-powered-data-products.html](https://datatalks.club/podcast/s25e01-engineering-ai-powered-data-products.html)
 - Original episode: https://datatalks.club/podcast/s25e01-engineering-ai-powered-data-products.html
-- Source file: `datatalksclub.github.io/_podcast/s25e01-engineering-ai-powered-data-products.md`
+- Source file: `content/podcasts/s25/e01.yaml`
 - Guests: [Radovan Bacovic](https://datatalks.club/people/radovanbacovic.html)
 - Source topics: No source topics.
 - Topic candidates: data engineering, data governance, data product, dataops, orchestration, data platform, data engineering career, engineering career trajectory, career trajectory industry, trajectory industry experience
-- Short summary: Chapter-derived summary: Data Engineering Career Trajectory and Industry Experience; Full Stack Data Engineer Role Evolution and Responsibilities; Scalable Data Platform Architecture and Business Alignment; DuckDB Integration and Premature Database Optimization Avoidance.
+- Short summary: Radovan Bacovic explains how a full-stack data engineer builds scalable, business-aligned data platforms and AI-powered data products, covering DuckDB, dbt data modeling, orchestration, LLM pipeline automation, governance, pipeline security, and DataOps.
 - Chapter summary:
   - 0:00 - [Data Engineering Career Trajectory and Industry Experience](https://www.youtube.com/watch?v=A2UuBzL8z2w&t=0)
   - 6:37 - [Full Stack Data Engineer Role Evolution and Responsibilities](https://www.youtube.com/watch?v=A2UuBzL8z2w&t=397)
@@ -5339,11 +5339,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.html](https://datatalks.club/podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.html)
 - Original episode: https://datatalks.club/podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.html
-- Source file: `datatalksclub.github.io/_podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.md`
+- Source file: `content/podcasts/s25/e02.yaml`
 - Guests: [Tony Zeljkovic](https://datatalks.club/people/tonyzeljkovic.html)
 - Source topics: No source topics.
 - Topic candidates: academic research, search, landing first consulting, first consulting client, consulting client via, client via academic, via academic research, transitioning research consulting, becoming platform implementation, platform implementation partner
-- Short summary: Chapter-derived summary: Landing the First Consulting Client via Academic Research; Transitioning from Research to Consulting; Becoming a Platform Implementation Partner; Building Your Digital Footprint.
+- Short summary: Tony Zeljkovic shares a data consulting playbook, from landing the first client through academic research and becoming a platform implementation partner to building a digital footprint, selling business outcomes, networking, and adapting to AI.
 - Chapter summary:
   - 0:00 - [Landing the First Consulting Client via Academic Research](https://www.youtube.com/watch?v=usQiNUVoCzE&t=0)
   - 6:06 - [Transitioning from Research to Consulting](https://www.youtube.com/watch?v=usQiNUVoCzE&t=366)
@@ -5361,11 +5361,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e03-running-company-on-multi-agent-dispatch-system.html](https://datatalks.club/podcast/s25e03-running-company-on-multi-agent-dispatch-system.html)
 - Original episode: https://datatalks.club/podcast/s25e03-running-company-on-multi-agent-dispatch-system.html
-- Source file: `datatalksclub.github.io/_podcast/s25e03-running-company-on-multi-agent-dispatch-system.md`
+- Source file: `content/podcasts/s25/e03.yaml`
 - Guests: [Paul Domanski](https://datatalks.club/people/pauldomanski.html)
 - Source topics: No source topics.
 - Topic candidates: open source, building software without, software without knowing, without knowing tech, knowing tech stack, building software, software without, without knowing, knowing tech, tech stack
-- Short summary: Chapter-derived summary: Welcome and Showcasing Demox; Paul's Background in Film and Digital Marketing; Sales Pipeline and Client Onboarding; Token Efficiency and Open Source Models.
+- Short summary: Paul Domanski shows how he runs a company on a multi-agent dispatch system, covering his path from film and digital marketing, sales pipelines and client onboarding, token efficiency and open-source models, red teaming, code audits, and AI evals.
 - Chapter summary:
   - 0:00 - [Welcome and Showcasing Demox](https://www.youtube.com/watch?v=fxVSQteBnmg&t=0)
   - 8:19 - [Paul's Background in Film and Digital Marketing](https://www.youtube.com/watch?v=fxVSQteBnmg&t=499)
@@ -5382,11 +5382,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e04-how-ai-agents-reshaping-modern-work.html](https://datatalks.club/podcast/s25e04-how-ai-agents-reshaping-modern-work.html)
 - Original episode: https://datatalks.club/podcast/s25e04-how-ai-agents-reshaping-modern-work.html
-- Source file: `datatalksclub.github.io/_podcast/s25e04-how-ai-agents-reshaping-modern-work.md`
+- Source file: `content/podcasts/s25/e04.yaml`
 - Guests: [Philip Christos](https://datatalks.club/people/philipchristos.html)
 - Source topics: No source topics.
 - Topic candidates: software engineering, venture capital, llm impact venture, impact venture capital, llm impact, impact venture, engineering ai, venture capital career, capital career journey, analyst data analyst
-- Short summary: Chapter-derived summary: Venture Capital Career Journey; VC Analyst vs Data Analyst Roles; AI Investment Thesis Strategy; Emotion Analytics and Voice AI Startups.
+- Short summary: Philip Christos looks at how AI agents are reshaping work from a venture capital perspective, covering AI investment theses, emotion analytics and voice AI startups, AI adoption in software and classical engineering, systems thinking, and pitching deep-tech startups.
 - Chapter summary:
   - 0:00 - [Venture Capital Career Journey](https://www.youtube.com/watch?v=GqMLww3fgQw&t=0)
   - 5:14 - [VC Analyst vs Data Analyst Roles](https://www.youtube.com/watch?v=GqMLww3fgQw&t=314)
@@ -5405,11 +5405,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e05-decoding-open-lakehouse.html](https://datatalks.club/podcast/s25e05-decoding-open-lakehouse.html)
 - Original episode: https://datatalks.club/podcast/s25e05-decoding-open-lakehouse.html
-- Source file: `datatalksclub.github.io/_podcast/s25e05-decoding-open-lakehouse.md`
+- Source file: `content/podcasts/s25/e05.yaml`
 - Guests: [Sahil Walia](https://datatalks.club/people/sahilwalia.html)
 - Source topics: No source topics.
 - Topic candidates: open source, apache iceberg, defining modern data, modern data platform, comparing hive metastore, hive metastore apache, metastore apache iceberg, handling gdpr data, gdpr data deletions, data deletions iceberg
-- Short summary: Chapter-derived summary: Defining the Modern Data Platform; What Exactly is a Lakehouse?; Comparing Hive Metastore and Apache Iceberg; Handling GDPR and Data Deletions in Iceberg.
+- Short summary: Sahil Walia decodes the open lakehouse, comparing Hive Metastore, Apache Iceberg and Delta Lake, handling GDPR deletions and schema changes, asking whether small data needs a lakehouse, and covering Open Semantic Interchange and open-source contribution.
 - Chapter summary:
   - 0:00 - [Defining the Modern Data Platform](https://www.youtube.com/watch?v=k4A1TvfSdKw&t=0)
   - 11:34 - [What Exactly is a Lakehouse?](https://www.youtube.com/watch?v=k4A1TvfSdKw&t=694)
@@ -5426,11 +5426,11 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html](https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html)
 - Original episode: https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html
-- Source file: `datatalksclub.github.io/_podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.md`
+- Source file: `content/podcasts/s25/e06.yaml`
 - Guests: [Suhas Suresha](https://datatalks.club/people/suhassuresha.html)
 - Source topics: No source topics.
 - Topic candidates: ai platform, experimentation, llm evaluation, orchestration, search, ai prototypes production, prototypes production book, production book origin, ai sprawl need, sprawl need centralized
-- Short summary: Chapter-derived summary: AI Prototypes to Production and the Book Origin; AI Sprawl and the Need for a Centralized AI Platform; Definition of an AI Platform and the Build vs Buy Dilemma; AI Platform Engineering Skills and Data Service Architecture.
+- Short summary: Suhas Suresha explains how a centralized AI platform moves prototypes into production, covering AI sprawl, build versus buy, SDK design, model routing, observability, evaluations and cost tracking, session memory, tool registries, agent orchestration, and durable execution.
 - Chapter summary:
   - 0:00 - [AI Prototypes to Production and the Book Origin](https://www.youtube.com/watch?v=aSI_dxt8KhY&t=0)
   - 5:49 - [AI Sprawl and the Need for a Centralized AI Platform](https://www.youtube.com/watch?v=aSI_dxt8KhY&t=349)
@@ -5446,7 +5446,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html](https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html)
 - Original episode: https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html
-- Source file: `datatalksclub.github.io/_podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.md`
+- Source file: `content/podcasts/s25/e07.yaml`
 - Guests: [Dewang Sultania](https://datatalks.club/people/dewangsultania.html)
 - Source topics: No source topics.
 - Topic candidates: orchestration, evaluation data, ai platform, dewang career designing, career designing ai, designing ai systems, ai platform components, platform components orchestration, ai platform engineer, session management memory
@@ -5468,7 +5468,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e08-navigating-the-maze-of-production-machine-learning.html](https://datatalks.club/podcast/s25e08-navigating-the-maze-of-production-machine-learning.html)
 - Original episode: https://datatalks.club/podcast/s25e08-navigating-the-maze-of-production-machine-learning.html
-- Source file: `datatalksclub.github.io/_podcast/s25e08-navigating-the-maze-of-production-machine-learning.md`
+- Source file: `content/podcasts/s25/e08.yaml`
 - Guests: [Miguel Otero Pedrido](https://datatalks.club/people/migueloteropedrido.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineering, machine learning, ai engineer, llms, miguel path physics, path physics production, physics production ml, traditional machine learning, machine learning still, learning still matters
@@ -5490,7 +5490,7 @@ Use it before opening full podcast source files.
 
 - Local page: [https://datatalks.club/podcast/s25e09-building-ai-evaluations-you-can-actually-trust.html](https://datatalks.club/podcast/s25e09-building-ai-evaluations-you-can-actually-trust.html)
 - Original episode: https://datatalks.club/podcast/s25e09-building-ai-evaluations-you-can-actually-trust.html
-- Source file: `datatalksclub.github.io/_podcast/s25e09-building-ai-evaluations-you-can-actually-trust.md`
+- Source file: `content/podcasts/s25/e09.yaml`
 - Guests: [Tejas Kumar](https://datatalks.club/people/tejaskumar.html)
 - Source topics: No source topics.
 - Topic candidates: ai engineering, ai engineer, tejas path ai, path ai engineering, beyond manual check, sourcing evaluation cases, evaluation cases calibrating, cases calibrating judge, refreshing datasets pinning, datasets pinning severe
@@ -5505,6 +5505,32 @@ Use it before opening full podcast source files.
   - 56:17 - [Human preferences, sample sizes and audience questions](https://www.youtube.com/watch?v=oWVmQDqZ7tw&t=3377)
   - 1:00:04 - [Evaluating final answers versus the agent's trajectory](https://www.youtube.com/watch?v=oWVmQDqZ7tw&t=3604)
   - 1:03:04 - [Faster judging and further evaluation resources](https://www.youtube.com/watch?v=oWVmQDqZ7tw&t=3784)
+
+### The Real Cost of a Useful AI Feature
+
+- Local page: [https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html](https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html)
+- Original episode: https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html
+- Source file: `content/podcasts/s26/e01.yaml`
+- Guests: [Ian Vanagas](https://datatalks.club/people/ianvanagas.html)
+- Source topics: No source topics.
+- Topic candidates: product analytics, ai features, editorial role posthog, makes product engineer, product engineer posthog, open-source product context, product context layer, building product engineering, product engineering muscle, engineering muscle through
+- Short summary: Ian Vanagas discusses the real costs of building and shipping AI features, including monitoring token spend, preventing runaway bills, pricing agents, and using product and MCP analytics to understand users.
+- Chapter summary:
+  - 0:40 - [Ian's background and editorial role at PostHog](https://www.youtube.com/watch?v=gmalsS9G7yw&t=40)
+  - 3:24 - [What makes a product engineer at PostHog](https://www.youtube.com/watch?v=gmalsS9G7yw&t=204)
+  - 6:08 - [How PostHog works as an open-source product context layer](https://www.youtube.com/watch?v=gmalsS9G7yw&t=368)
+  - 8:05 - [Building the product engineering muscle through user feedback loops](https://www.youtube.com/watch?v=gmalsS9G7yw&t=485)
+  - 11:44 - [When AI features and agents cause surprise bills](https://www.youtube.com/watch?v=gmalsS9G7yw&t=704)
+  - 15:48 - [Side project insurance, rate limits, and absorbing viral costs](https://www.youtube.com/watch?v=gmalsS9G7yw&t=948)
+  - 20:13 - [Monitoring AI spend with observability from day one](https://www.youtube.com/watch?v=gmalsS9G7yw&t=1213)
+  - 25:42 - [Why pricing AI features is still unsolved](https://www.youtube.com/watch?v=gmalsS9G7yw&t=1542)
+  - 29:19 - [Free MCP access, bring-your-own subscriptions, and credit-based billing](https://www.youtube.com/watch?v=gmalsS9G7yw&t=1759)
+  - 32:38 - [Launching an AI product safely without going bankrupt](https://www.youtube.com/watch?v=gmalsS9G7yw&t=1958)
+  - 40:11 - [Using waitlists and feature flags for alpha and beta rollouts](https://www.youtube.com/watch?v=gmalsS9G7yw&t=2411)
+  - 43:07 - [Key product analytics: activation, retention, and session replays](https://www.youtube.com/watch?v=gmalsS9G7yw&t=2587)
+  - 50:01 - [AI session tracking, error tracking, and MCP intent analytics](https://www.youtube.com/watch?v=gmalsS9G7yw&t=3001)
+  - 54:17 - [How PostHog gets recommended by AI assistants (SEO and word of mouth)](https://www.youtube.com/watch?v=gmalsS9G7yw&t=3257)
+  - 1 more chapter clips in the source file.
 
 ## People Index
 
@@ -5671,7 +5697,7 @@ Use it before opening full podcast source files.
 - [Himanshu Upreti](https://datatalks.club/people/himanshuupreti.html): No podcast appearances found.
 - [Hrishi Olickel](https://datatalks.club/people/hrishiolickel.html): No podcast appearances found.
 - [Hugo Bowne-Anderson](https://datatalks.club/people/hugobowneanderson.html): [https://datatalks.club/podcast/devrel-open-source-machine-learning.html](https://datatalks.club/podcast/devrel-open-source-machine-learning.html), [https://datatalks.club/podcast/practical-llm-engineering-and-rag.html](https://datatalks.club/podcast/practical-llm-engineering-and-rag.html)
-- [Ian Vanagas](https://datatalks.club/people/ianvanagas.html): No podcast appearances found.
+- [Ian Vanagas](https://datatalks.club/people/ianvanagas.html): [https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html](https://datatalks.club/podcast/s26e01-the-real-cost-of-a-useful-ai-feature.html)
 - [Igor Demidov](https://datatalks.club/people/igordemidov.html): No podcast appearances found.
 - [Igor Susmelj](https://datatalks.club/people/igorsusmelj.html): No podcast appearances found.
 - [Ilia Ivanov](https://datatalks.club/people/iliaivanov.html): No podcast appearances found.
@@ -5972,28 +5998,28 @@ Use it before opening full podcast source files.
 
 - `search` (119): search. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html)
 - `machine-learning` (112): machine learning. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/crisp-dm.html](https://datatalks.club/podcast/crisp-dm.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html)
-- `data-science` (103): data science. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/crisp-dm.html](https://datatalks.club/podcast/crisp-dm.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html)
+- `data-science` (104): data science. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/crisp-dm.html](https://datatalks.club/podcast/crisp-dm.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html)
 - `mlops` (79): mlops. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html)
-- `data-engineering` (70): data engineering. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
-- `hiring` (59): hiring. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html](https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html)
-- `rag` (56): rag. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html)
+- `data-engineering` (69): data engineering. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
+- `hiring` (60): hiring. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html](https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html)
 - `career-growth` (55): career growth. Episodes: [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/personal-brand-for-data-professionals.html](https://datatalks.club/podcast/personal-brand-for-data-professionals.html)
-- `career-transition` (53): career transition. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
-- `leadership` (48): leadership. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
+- `career-transition` (54): career transition. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
+- `rag` (54): rag. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html)
+- `leadership` (49): leadership. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
 - `tools` (45): tools. Episodes: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
-- `portfolio` (43): portfolio. Episodes: [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
+- `portfolio` (44): portfolio. Episodes: [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html)
 - `open-source` (42): open source. Episodes: [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
 - `llms` (35): llms. Episodes: [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html](https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html), [https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html](https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html), [https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html](https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html), [https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html](https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html)
 - `software-engineering` (29): software engineering. Episodes: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/machine-learning-decision-optimization.html](https://datatalks.club/podcast/machine-learning-decision-optimization.html), [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html), [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html)
-- `data-quality` (28): data quality. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html), [https://datatalks.club/podcast/cloud-data-governance.html](https://datatalks.club/podcast/cloud-data-governance.html), [https://datatalks.club/podcast/analytics-engineer-skills-tools.html](https://datatalks.club/podcast/analytics-engineer-skills-tools.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html), [https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html](https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html)
+- `data-quality` (29): data quality. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html), [https://datatalks.club/podcast/cloud-data-governance.html](https://datatalks.club/podcast/cloud-data-governance.html), [https://datatalks.club/podcast/analytics-engineer-skills-tools.html](https://datatalks.club/podcast/analytics-engineer-skills-tools.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - `orchestration` (21): orchestration. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html](https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html), [https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html](https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html), [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html)
 - `computer-vision` (21): computer vision. Episodes: [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html), [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html), [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html), [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html](https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html)
 - `reproducibility` (19): reproducibility. Episodes: [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html), [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - `freelance` (19): freelance. Episodes: [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html), [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html](https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html), [https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html](https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html), [https://datatalks.club/podcast/how-to-break-into-data-science.html](https://datatalks.club/podcast/how-to-break-into-data-science.html)
+- `data-teams` (18): data teams. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html), [https://datatalks.club/podcast/building-and-scaling-data-team.html](https://datatalks.club/podcast/building-and-scaling-data-team.html)
 - `job-search` (18): job search. Episodes: [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html), [https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html](https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html), [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html), [https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html](https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html)
 - `data-governance` (18): data governance. Episodes: [https://datatalks.club/podcast/cloud-data-governance.html](https://datatalks.club/podcast/cloud-data-governance.html), [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html), [https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html](https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html), [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html), [https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html](https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html)
 - `ai` (18): ai. Episodes: [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html), [https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html](https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html), [https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html](https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html), [https://datatalks.club/podcast/scaling-enterprise-ai-mlops-data-first-strategy.html](https://datatalks.club/podcast/scaling-enterprise-ai-mlops-data-first-strategy.html), [https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html](https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html)
-- `data-teams` (17): data teams. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html), [https://datatalks.club/podcast/building-and-scaling-data-team.html](https://datatalks.club/podcast/building-and-scaling-data-team.html)
 - `production` (16): production. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/project-manager-to-data-scientist.html](https://datatalks.club/podcast/project-manager-to-data-scientist.html), [https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html](https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html), [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - `experimentation` (16): experimentation. Episodes: [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html](https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html), [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html), [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html), [https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html](https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html)
 - `generative-ai` (16): generative ai. Episodes: [https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html](https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html), [https://datatalks.club/podcast/data-privacy-engineering-gdpr-machine-learning.html](https://datatalks.club/podcast/data-privacy-engineering-gdpr-machine-learning.html), [https://datatalks.club/podcast/devrel-open-source-machine-learning.html](https://datatalks.club/podcast/devrel-open-source-machine-learning.html), [https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html](https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html), [https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html](https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html)
@@ -6004,12 +6030,12 @@ Use it before opening full podcast source files.
 - `data-product` (14): data product. Episodes: [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html), [https://datatalks.club/podcast/building-and-scaling-data-team.html](https://datatalks.club/podcast/building-and-scaling-data-team.html), [https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html](https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html), [https://datatalks.club/podcast/product-designer-to-data-product-manager.html](https://datatalks.club/podcast/product-designer-to-data-product-manager.html), [https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html](https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html)
 - `team-building` (13): team building. Episodes: [https://datatalks.club/podcast/data-team-roles.html](https://datatalks.club/podcast/data-team-roles.html), [https://datatalks.club/podcast/building-data-team.html](https://datatalks.club/podcast/building-data-team.html), [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html), [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html), [https://datatalks.club/podcast/building-and-scaling-data-team.html](https://datatalks.club/podcast/building-and-scaling-data-team.html)
 - `ml-engineering` (13): ml engineering. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/data-science-career-abc-framework.html](https://datatalks.club/podcast/data-science-career-abc-framework.html), [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html), [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
-- `retrieval` (13): retrieval. Episodes: [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html](https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html), [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html), [https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html](https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html), [https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html](https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html)
-- `embeddings` (12): embeddings. Episodes: [https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html](https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html), [https://datatalks.club/podcast/machine-learning-system-design-interview.html](https://datatalks.club/podcast/machine-learning-system-design-interview.html), [https://datatalks.club/podcast/data-centric-ai.html](https://datatalks.club/podcast/data-centric-ai.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html), [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html)
-- `nlp` (12): nlp. Episodes: [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html](https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html), [https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html](https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html), [https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html](https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html)
+- `retrieval` (12): retrieval. Episodes: [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html](https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html), [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html), [https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html](https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html), [https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html](https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html)
 - `ai-engineer` (12): ai engineer. Episodes: [https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html](https://datatalks.club/podcast/from-academia-to-staff-ai-engineer-interviews-and-career-growth.html), [https://datatalks.club/podcast/trends-in-modern-data-engineering.html](https://datatalks.club/podcast/trends-in-modern-data-engineering.html), [https://datatalks.club/podcast/production-ready-ai-engineering.html](https://datatalks.club/podcast/production-ready-ai-engineering.html), [https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html](https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html), [https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html](https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html)
 - `dataops` (11): dataops. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html](https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html), [https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html](https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html), [https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html](https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html)
 - `data-strategy` (11): data strategy. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html), [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html), [https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html](https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html), [https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html](https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html), [https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html](https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html)
+- `embeddings` (11): embeddings. Episodes: [https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html](https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html), [https://datatalks.club/podcast/machine-learning-system-design-interview.html](https://datatalks.club/podcast/machine-learning-system-design-interview.html), [https://datatalks.club/podcast/data-centric-ai.html](https://datatalks.club/podcast/data-centric-ai.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html), [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html)
+- `nlp` (11): nlp. Episodes: [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html](https://datatalks.club/podcast/hugging-face-contributions-and-nlp-portfolio.html), [https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html](https://datatalks.club/podcast/nlp-dataset-creation-annotation-tools-workflows.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html), [https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html](https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html)
 - `entrepreneurship` (10): entrepreneurship. Episodes: [https://datatalks.club/podcast/building-mlops-startup.html](https://datatalks.club/podcast/building-mlops-startup.html), [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html), [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html](https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html), [https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html](https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html)
 - `communication` (9): communication. Episodes: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html), [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html), [https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html](https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html)
 - `model-monitoring` (9): model monitoring. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/building-mlops-startup.html](https://datatalks.club/podcast/building-mlops-startup.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html), [https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html](https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html), [https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html](https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html)
@@ -6019,13 +6045,13 @@ Use it before opening full podcast source files.
 - `practices` (7): practices. Episodes: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/ab-testing-and-product-experimentation.html](https://datatalks.club/podcast/ab-testing-and-product-experimentation.html), [https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html](https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html), [https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html](https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html), [https://datatalks.club/podcast/interpretable-machine-learning.html](https://datatalks.club/podcast/interpretable-machine-learning.html)
 - `developer-relations` (7): developer relations. Episodes: [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/public-speaking-for-data-scientists.html](https://datatalks.club/podcast/public-speaking-for-data-scientists.html), [https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html](https://datatalks.club/podcast/visualizing-machine-learning-concepts-to-explain-ml.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html), [https://datatalks.club/podcast/devrel-open-source-machine-learning.html](https://datatalks.club/podcast/devrel-open-source-machine-learning.html)
 - `startups` (7): startups. Episodes: [https://datatalks.club/podcast/solopreneur-data-scientist.html](https://datatalks.club/podcast/solopreneur-data-scientist.html), [https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html](https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html), [https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html](https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html), [https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html](https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html), [https://datatalks.club/podcast/building-ai-digital-health-startups.html](https://datatalks.club/podcast/building-ai-digital-health-startups.html)
+- `product-analytics` (6): product analytics. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html), [https://datatalks.club/podcast/ab-testing-and-product-experimentation.html](https://datatalks.club/podcast/ab-testing-and-product-experimentation.html), [https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html](https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html), [https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html](https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html), [https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html](https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html)
 - `analytics-engineering` (6): analytics engineering. Episodes: [https://datatalks.club/podcast/analytics-engineer-skills-tools.html](https://datatalks.club/podcast/analytics-engineer-skills-tools.html), [https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html](https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html), [https://datatalks.club/podcast/data-engineering-career-path-and-skills.html](https://datatalks.club/podcast/data-engineering-career-path-and-skills.html), [https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html](https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html), [https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html](https://datatalks.club/podcast/modern-data-pipelines-orchestration-ingestion-modeling.html)
 - `consulting` (6): consulting. Episodes: [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html](https://datatalks.club/podcast/solopreneur-developer-and-data-professional.html), [https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html](https://datatalks.club/podcast/data-consulting-business-pricing-and-client-acquisition.html), [https://datatalks.club/podcast/becoming-data-freelancer.html](https://datatalks.club/podcast/becoming-data-freelancer.html), [https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html](https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html)
 - `academic-research` (6): academic research. Episodes: [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html](https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html), [https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html](https://datatalks.club/podcast/postdoc-to-data-science-lead-career-transition.html), [https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html](https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html), [https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html](https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html)
 - `career-development` (5): career development. Episodes: [https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html](https://datatalks.club/podcast/mentoring-in-tech-how-to-find-and-become-a-mentor.html), [https://datatalks.club/podcast/open-source-ml-contributions.html](https://datatalks.club/podcast/open-source-ml-contributions.html), [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html), [https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html](https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html), [https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html](https://datatalks.club/podcast/open-source-and-volunteering-in-ai-for-data-ml-career-growth.html)
 - `use-cases` (5): use cases. Episodes: [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html](https://datatalks.club/podcast/algorithms-data-structures-for-engineers.html), [https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html](https://datatalks.club/podcast/building-open-source-data-product-for-identity-resolution.html), [https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html](https://datatalks.club/podcast/building-and-scaling-data-engineering-systems-for-fraud-detection.html)
 - `strategy` (5): strategy. Episodes: [https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html](https://datatalks.club/podcast/make-money-with-machine-learning-roles-skills.html), [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html](https://datatalks.club/podcast/ml-engineering-kpis-and-metrics-strategy.html), [https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html](https://datatalks.club/podcast/ai-ml-product-design-and-experimentation.html), [https://datatalks.club/podcast/building-open-source-nlp-tool.html](https://datatalks.club/podcast/building-open-source-nlp-tool.html)
-- `product-analytics` (5): product analytics. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html), [https://datatalks.club/podcast/ab-testing-and-product-experimentation.html](https://datatalks.club/podcast/ab-testing-and-product-experimentation.html), [https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html](https://datatalks.club/podcast/dataops-and-gitops-best-practices-for-data-teams.html), [https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html](https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html), [https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html](https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html)
 - `teaching` (5): teaching. Episodes: [https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html](https://datatalks.club/podcast/teaching-mentoring-data-analytics-fintech.html), [https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html](https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html), [https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html](https://datatalks.club/podcast/community-building-and-teaching-in-ai-tech.html), [https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html](https://datatalks.club/podcast/datatalksclub-scaling-and-free-courses.html), [https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html](https://datatalks.club/podcast/kaggle-grandmaster-to-production-ml-and-education.html)
 - `vector-databases` (5): vector databases. Episodes: [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html), [https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html](https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html), [https://datatalks.club/podcast/building-production-search-systems.html](https://datatalks.club/podcast/building-production-search-systems.html), [https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html](https://datatalks.club/podcast/knowledge-graphs-and-llms-for-automotive-rnd.html), [https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html](https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html)
 - `ml-platform` (4): ml platform. Episodes: [https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html](https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html), [https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html](https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html), [https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html](https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html), [https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html](https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html)
@@ -6069,6 +6095,7 @@ Use it before opening full podcast source files.
 - `management` (2): management. Episodes: [https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html](https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html), [https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html](https://datatalks.club/podcast/data-science-management-and-agile-machine-learning.html)
 - `learning-system-design` (2): learning system design. Episodes: [https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html](https://datatalks.club/podcast/building-scalable-and-reliable-machine-learning-systems.html), [https://datatalks.club/podcast/ml-system-design.html](https://datatalks.club/podcast/ml-system-design.html)
 - `interpretability` (2): interpretability. Episodes: [https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html](https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html), [https://datatalks.club/podcast/interpretable-machine-learning.html](https://datatalks.club/podcast/interpretable-machine-learning.html)
+- `career-journey-electrical` (2): career journey electrical. Episodes: [https://datatalks.club/podcast/building-ai-digital-health-startups.html](https://datatalks.club/podcast/building-ai-digital-health-startups.html), [https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html](https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html)
 - `information-retrieval` (2): information retrieval. Episodes: [https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html](https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html), [https://datatalks.club/podcast/building-production-search-systems.html](https://datatalks.club/podcast/building-production-search-systems.html)
 - `ai-infrastructure` (2): ai infrastructure. Episodes: [https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html](https://datatalks.club/podcast/ai-infrastructure-hybrid-cloud-on-prem-distributed-training.html), [https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html](https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html)
 - `ai-platform` (2): ai platform. Episodes: [https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html](https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html), [https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html](https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html)
@@ -6157,11 +6184,6 @@ Use it before opening full podcast source files.
 - `profile-barr-moses` (1): profile barr moses. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
 - `barr-moses-career` (1): barr moses career. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
 - `moses-career-gainsight` (1): moses career gainsight. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html)
-- `product-data` (1): product data. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
-- `career-path-engineer` (1): career path engineer. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
-- `path-engineer-recommenders` (1): path engineer recommenders. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
-- `engineer-recommenders-data` (1): engineer recommenders data. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
-- `recommenders-data-science` (1): recommenders data science. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
 - `theme-bridging-data` (1): theme bridging data. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
 - `bridging-data-management` (1): bridging data management. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
 - `lior-data-product` (1): lior data product. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
@@ -6169,17 +6191,22 @@ Use it before opening full podcast source files.
 - `role-defined-data` (1): role defined data. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
 - `defined-data-strategist` (1): defined data strategist. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
 - `translator-between-business` (1): translator between business. Episodes: [https://datatalks.club/podcast/data-translator-role-and-data-strategy.html](https://datatalks.club/podcast/data-translator-role-and-data-strategy.html)
+- `product-data` (1): product data. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
+- `career-path-engineer` (1): career path engineer. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
+- `path-engineer-recommenders` (1): path engineer recommenders. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
+- `engineer-recommenders-data` (1): engineer recommenders data. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
+- `recommenders-data-science` (1): recommenders data science. Episodes: [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html)
 - `physics` (1): physics. Episodes: [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html)
 - `maternity-leave` (1): maternity leave. Episodes: [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html)
 - `learn-public` (1): learn public. Episodes: [https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html](https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html)
 - `swyx-learn-public` (1): swyx learn public. Episodes: [https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html](https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html)
 - `learn-public-movement` (1): learn public movement. Episodes: [https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html](https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html)
+- `reverse-etl` (1): reverse etl. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `dataled-academy-free` (1): dataled academy free. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `academy-free-learning` (1): academy free learning. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `free-learning-repository` (1): free learning repository. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `career-trajectory-integrations` (1): career trajectory integrations. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `trajectory-integrations-integromat` (1): trajectory integrations integromat. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
-- `integrations-integromat-community` (1): integrations integromat community. Episodes: [https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html](https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html)
 - `theme-failures-linkedin` (1): theme failures linkedin. Episodes: [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html)
 - `failures-linkedin-omissions` (1): failures linkedin omissions. Episodes: [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html)
 - `career-journey-aviation` (1): career journey aviation. Episodes: [https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html](https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html)
@@ -6214,7 +6241,6 @@ Use it before opening full podcast source files.
 - `elena-samuylova-ml` (1): elena samuylova ml. Episodes: [https://datatalks.club/podcast/building-mlops-startup.html](https://datatalks.club/podcast/building-mlops-startup.html)
 - `career-path` (1): career path. Episodes: [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html)
 - `ben-wilson-databricks` (1): ben wilson databricks. Episodes: [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html)
-- `humans-loop-mlops` (1): humans loop mlops. Episodes: [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - `team-formation` (1): team formation. Episodes: [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html)
 - `topic-freelancing-machine` (1): topic freelancing machine. Episodes: [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html)
 - `freelancing-machine-learning` (1): freelancing machine learning. Episodes: [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html)

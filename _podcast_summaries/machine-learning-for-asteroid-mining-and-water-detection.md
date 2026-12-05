@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Asteroid Mining: Using ML & Hyperspectral Spectroscopy to Detect Water for ISRU"
-source_episode: "datatalksclub.github.io/_podcast/machine-learning-for-asteroid-mining-and-water-detection.md"
+source_episode: "content/podcasts/s09/e02.yaml"
 source_url: "https://datatalks.club/podcast/machine-learning-for-asteroid-mining-and-water-detection.html"
 season: 9
 episode: 2
@@ -65,4 +65,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-in-marketing-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/machine-learning-for-asteroid-mining-and-water-detection.md`
+- `content/podcasts/s09/e02.yaml`

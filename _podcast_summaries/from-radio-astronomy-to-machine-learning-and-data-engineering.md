@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Radio Astronomy to Applied ML: MEERKAT Data Pipelines, Multi-Wavelength Cross-Matching & Production-Grade ML Systems"
-source_episode: "datatalksclub.github.io/_podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.md"
+source_episode: "content/podcasts/s21/e05.yaml"
 source_url: "https://datatalks.club/podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.html"
 season: 21
 episode: 5
@@ -78,4 +78,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-astronomy-to-applied-ml-d
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-radio-astronomy-to-machine-learning-and-data-engineering.md`
+- `content/podcasts/s21/e05.yaml`

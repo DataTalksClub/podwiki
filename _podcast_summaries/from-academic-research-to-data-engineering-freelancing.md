@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Academic Research to Lean Data Consulting: MVP Strategy, Problem-First Thinking & Freelance Practice Building"
-source_episode: "datatalksclub.github.io/_podcast/from-academic-research-to-data-engineering-freelancing.md"
+source_episode: "content/podcasts/s21/e01.yaml"
 source_url: "https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html"
 season: 21
 episode: 1
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-simulations-to-freelance-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-academic-research-to-data-engineering-freelancing.md`
+- `content/podcasts/s21/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Human-Centered MLOps: Stakeholder Buy-In, Monitoring, Debugging & Incident Response"
-source_episode: "datatalksclub.github.io/_podcast/human-centered-mlops-and-model-monitoring.md"
+source_episode: "content/podcasts/s04/e06.yaml"
 source_url: "https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html"
 season: 4
 episode: 6
@@ -69,8 +69,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/humans-in-the-loop-lina-weichb
 - 50:30 - [End-User Research: mystery shopping and direct user testing](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=3030)
 - 52:39 - [Idea Sourcing: proposing ML projects vs refining stakeholder problems](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=3159)
 - 54:49 - [Data Literacy: educating teams and community building inside companies](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=3289)
-- 56:28 - [People Skills & Tactical Hacks: convincing stakeholders and improving data](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=3388)
+- 56:28 - [People Skills & Tactical Hacks: convincing stakeholders and improving data quality](https://www.youtube.com/watch?v=o50j_Ndx2Hg&t=3388)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/human-centered-mlops-and-model-monitoring.md`
+- `content/podcasts/s04/e06.yaml`

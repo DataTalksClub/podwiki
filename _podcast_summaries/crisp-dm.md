@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "CRISP-DM Methodology for Data Science Projects: Business Understanding, Data Preparation, Modeling, Evaluation & Deployment"
-source_episode: "datatalksclub.github.io/_podcast/crisp-dm.md"
+source_episode: "content/podcasts/s01/e02.yaml"
 source_url: "https://datatalks.club/podcast/crisp-dm.html"
 season: 1
 episode: 2
@@ -54,4 +54,4 @@ youtube_url: "https://www.youtube.com/watch?v=SesVTDklFYQ"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/crisp-dm.md`
+- `content/podcasts/s01/e02.yaml`

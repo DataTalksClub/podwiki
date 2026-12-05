@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "AI in Healthcare & Digital Therapeutics: Building Data Teams, Personalization, A/B Testing & Ethics"
-source_episode: "datatalksclub.github.io/_podcast/ai-in-healthcare-and-digital-therapeutics.md"
+source_episode: "content/podcasts/s08/e04.yaml"
 source_url: "https://datatalks.club/podcast/ai-in-healthcare-and-digital-therapeutics.html"
 season: 8
 episode: 4
@@ -44,7 +44,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-and-personali
 - 0:38 - [Career Snapshot: Developer to AI & Data Leader](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=38)
 - 2:08 - [Building AI Teams at King and H&M](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=128)
 - 6:07 - [Machine Learning in Healthcare: Diagnosis, Drug Discovery & AlphaFold](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=367)
-- 10:02 - [Sidekick Health Overview: Gamified Digital Therapeutics & Quality-of-Life](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=602)
+- 10:02 - [Sidekick Health Overview: Gamified Digital Therapeutics & Quality-of-Life Goals](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=602)
 - 15:04 - [Behavioral Design & Habit Formation: Low In-App Time Strategy](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=904)
 - 19:27 - [Building Data Culture: Metrics, Buy-in, and Responsible Experimentation](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=1167)
 - 25:43 - [Engagement & Rewards: Charity Incentives vs. Leaderboards](https://www.youtube.com/watch?v=IDzhmmKeNG4&t=1543)
@@ -63,4 +63,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-and-personali
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ai-in-healthcare-and-digital-therapeutics.md`
+- `content/podcasts/s08/e04.yaml`

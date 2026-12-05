@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Engineering Your Own AI Assistant"
-source_episode: "datatalksclub.github.io/_podcast/s24e09-engineering-your-own-ai-assistant.md"
+source_episode: "content/podcasts/s24/e09.yaml"
 source_url: "https://datatalks.club/podcast/s24e09-engineering-your-own-ai-assistant.html"
 season: 24
 episode: 9
@@ -56,4 +56,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/engineering-your-own-ai-assist
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e09-engineering-your-own-ai-assistant.md`
+- `content/podcasts/s24/e09.yaml`

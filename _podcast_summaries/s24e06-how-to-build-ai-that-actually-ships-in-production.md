@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build AI That Actually Ships in Production"
-source_episode: "datatalksclub.github.io/_podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.md"
+source_episode: "content/podcasts/s24/e06.yaml"
 source_url: "https://datatalks.club/podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.html"
 season: 24
 episode: 6
@@ -54,4 +54,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-build-ai-that-actually-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e06-how-to-build-ai-that-actually-ships-in-production.md`
+- `content/podcasts/s24/e06.yaml`

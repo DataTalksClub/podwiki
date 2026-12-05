@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Turn Data Science Project Failures into Career Wins: Production Lessons, MLOps Fixes & Framing Failures on LinkedIn"
-source_episode: "datatalksclub.github.io/_podcast/data-science-failures-and-mlops-lessons.md"
+source_episode: "content/podcasts/s03/e09.yaml"
 source_url: "https://datatalks.club/podcast/data-science-failures-and-mlops-lessons.html"
 season: 3
 episode: 9
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/what-data-scientists-dont-ment
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-failures-and-mlops-lessons.md`
+- `content/podcasts/s03/e09.yaml`

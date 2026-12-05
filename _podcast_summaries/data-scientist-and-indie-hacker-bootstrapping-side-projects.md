@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Indie Hacking and Bootstrapping Side Projects for Data Scientists: Build, Launch & Monetize Indie Hacker Products"
-source_episode: "datatalksclub.github.io/_podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.md"
+source_episode: "content/podcasts/s12/e05.yaml"
 source_url: "https://datatalks.club/podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.html"
 season: 12
 episode: 5
@@ -77,4 +77,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/indie-hacking-pauline-clavello
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-scientist-and-indie-hacker-bootstrapping-side-projects.md`
+- `content/podcasts/s12/e05.yaml`

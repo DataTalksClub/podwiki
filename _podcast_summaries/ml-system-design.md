@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "ML System Design Playbook: Fail-Fast Design Docs, Modular Architecture & Data Drift Monitoring"
-source_episode: "datatalksclub.github.io/_podcast/ml-system-design.md"
+source_episode: "content/podcasts/s15/e01.yaml"
 source_url: "https://datatalks.club/podcast/ml-system-design.html"
 season: 15
 episode: 1
@@ -61,4 +61,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/why-machine-learning-design-is
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ml-system-design.md`
+- `content/podcasts/s15/e01.yaml`

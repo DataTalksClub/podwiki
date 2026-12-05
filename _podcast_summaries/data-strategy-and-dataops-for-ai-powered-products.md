@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Actionable Data Strategy & DataOps for AI-Powered Products: Pitch, Measure, Use GPT"
-source_episode: "datatalksclub.github.io/_podcast/data-strategy-and-dataops-for-ai-powered-products.md"
+source_episode: "content/podcasts/s14/e03.yaml"
 source_url: "https://datatalks.club/podcast/data-strategy-and-dataops-for-ai-powered-products.html"
 season: 14
 episode: 3
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-strategy-key-principles-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-strategy-and-dataops-for-ai-powered-products.md`
+- `content/podcasts/s14/e03.yaml`

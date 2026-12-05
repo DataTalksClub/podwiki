@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building a Domestic Risk Assessment Tool: Data Cleaning, Risk Scoring Models and Privacy Compliance"
-source_episode: "datatalksclub.github.io/_podcast/building-domestic-risk-assessment-tool.md"
+source_episode: "content/podcasts/s18/e07.yaml"
 source_url: "https://datatalks.club/podcast/building-domestic-risk-assessment-tool.html"
 season: 18
 episode: 7
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-a-domestic-risk-asses
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-domestic-risk-assessment-tool.md`
+- `content/podcasts/s18/e07.yaml`

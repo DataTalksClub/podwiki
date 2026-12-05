@@ -1,12 +1,12 @@
 ---
 layout: podcast_summary
 title: "Data Engineer Career in 2026: Roles, Specializations, and What Companies Look for"
-source_episode: "datatalksclub.github.io/_podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.md"
+source_episode: "content/podcasts/s23/e06.yaml"
 source_url: "https://datatalks.club/podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.html"
 season: 23
 episode: 6
 guests: ["slawomirtulski"]
-topics: ["data engineering", "portfolio"]
+topics: ["data engineering", "hiring", "portfolio"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=bTHhvKMursI"
 spotify_url: "https://open.spotify.com/episode/2aVzaqVuBzpf10LW9jWTCF?si=f7zy5l7ETlC8jIJ9WJAlPQ"
@@ -30,6 +30,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-engineer-career-in-2026-r
 ## Key Concepts
 
 - data engineering
+- hiring
 - portfolio
 
 ## Agent Summary
@@ -55,4 +56,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-engineer-career-in-2026-r
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for.md`
+- `content/podcasts/s23/e06.yaml`

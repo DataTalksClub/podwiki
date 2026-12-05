@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Manager vs Expert: Hiring Strategy, Skills, Team Building & When to Use ML"
-source_episode: "datatalksclub.github.io/_podcast/data-science-manager-vs-expert-hiring-guide.md"
+source_episode: "content/podcasts/s06/e03.yaml"
 source_url: "https://datatalks.club/podcast/data-science-manager-vs-expert-hiring-guide.html"
 season: 6
 episode: 3
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-science-manager-vs-data-s
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-manager-vs-expert-hiring-guide.md`
+- `content/podcasts/s06/e03.yaml`

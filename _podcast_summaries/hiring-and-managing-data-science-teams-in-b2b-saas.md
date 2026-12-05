@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Hire, Manage, and Grow a Data Science Team in B2B SaaS"
-source_episode: "datatalksclub.github.io/_podcast/hiring-and-managing-data-science-teams-in-b2b-saas.md"
+source_episode: "content/podcasts/s11/e02.yaml"
 source_url: "https://datatalks.club/podcast/hiring-and-managing-data-science-teams-in-b2b-saas.html"
 season: 11
 episode: 2
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-science-career-developmen
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/hiring-and-managing-data-science-teams-in-b2b-saas.md`
+- `content/podcasts/s11/e02.yaml`

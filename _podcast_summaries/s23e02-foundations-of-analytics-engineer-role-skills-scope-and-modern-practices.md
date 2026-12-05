@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Foundations of Analytics Engineer Role: Skills, Scope, and Modern Practices"
-source_episode: "datatalksclub.github.io/_podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.md"
+source_episode: "content/podcasts/s23/e02.yaml"
 source_url: "https://datatalks.club/podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.html"
 season: 23
 episode: 2
@@ -61,4 +61,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/foundations-of-analytics-engin
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices.md`
+- `content/podcasts/s23/e02.yaml`

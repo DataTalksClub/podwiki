@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Early-Stage Investing in Open Source Developer Tools: Deal Sourcing, Due Diligence & Commercialization Models"
-source_episode: "datatalksclub.github.io/_podcast/investing-in-open-source-developer-tools.md"
+source_episode: "content/podcasts/s15/e02.yaml"
 source_url: "https://datatalks.club/podcast/investing-in-open-source-developer-tools.html"
 season: 15
 episode: 2
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/investing-in-open-source-data-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/investing-in-open-source-developer-tools.md`
+- `content/podcasts/s15/e02.yaml`

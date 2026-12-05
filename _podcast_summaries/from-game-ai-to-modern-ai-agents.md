@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Game AI to LLM Agents: 20-Year Evolution of Multi-Agent Systems, Evolutionary Algorithms & Modern AI Tooling"
-source_episode: "datatalksclub.github.io/_podcast/from-game-ai-to-modern-ai-agents.md"
+source_episode: "content/podcasts/s21/e07.yaml"
 source_url: "https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html"
 season: 21
 episode: 7
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/lessons-from-two-decades-of-ai
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-game-ai-to-modern-ai-agents.md`
+- `content/podcasts/s21/e07.yaml`

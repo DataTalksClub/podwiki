@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Hardening Generative AI Chatbots: Prevent Prompt Injection, Data Exfiltration & Hallucinations"
-source_episode: "datatalksclub.github.io/_podcast/generative-ai-chatbots-in-production-security.md"
+source_episode: "content/podcasts/s19/e06.yaml"
 source_url: "https://datatalks.club/podcast/generative-ai-chatbots-in-production-security.html"
 season: 19
 episode: 6
@@ -47,7 +47,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-in-industry-trust-return-on
 
 - 0:00 - [Episode Introduction & Guest Overview](https://www.youtube.com/watch?v=bT7-HRNCltk&t=0)
 - 2:13 - [Career Path: From Linguist to Computational Linguistics and Industry](https://www.youtube.com/watch?v=bT7-HRNCltk&t=133)
-- 4:11 - [Role Definition: Principal Key Expert in AI - Advising on Technology and](https://www.youtube.com/watch?v=bT7-HRNCltk&t=251)
+- 4:11 - [Role Definition: Principal Key Expert in AI - Advising on Technology and Risk](https://www.youtube.com/watch?v=bT7-HRNCltk&t=251)
 - 5:42 - [Democratization of Generative AI: Rise of Prompting and New "AI Experts"](https://www.youtube.com/watch?v=bT7-HRNCltk&t=342)
 - 9:28 - [Bot Safety Challenge: Large-Scale Chatbot Hacking Exercise and Findings](https://www.youtube.com/watch?v=bT7-HRNCltk&t=568)
 - 11:38 - [Chatbot Failures: Hallucinations, Legal Exposure, and Financial Incidents](https://www.youtube.com/watch?v=bT7-HRNCltk&t=698)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-in-industry-trust-return-on
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/generative-ai-chatbots-in-production-security.md`
+- `content/podcasts/s19/e06.yaml`

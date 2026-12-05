@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Developer Advocacy Through Community Impact: Technical Leadership, Open Source Mentorship & Demo-Driven Communication"
-source_episode: "datatalksclub.github.io/_podcast/practical-devrel-demofirst-education-and-open-source.md"
+source_episode: "content/podcasts/s20/e08.yaml"
 source_url: "https://datatalks.club/podcast/practical-devrel-demofirst-education-and-open-source.html"
 season: 20
 episode: 8
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-hackathons-to-developer-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/practical-devrel-demofirst-education-and-open-source.md`
+- `content/podcasts/s20/e08.yaml`

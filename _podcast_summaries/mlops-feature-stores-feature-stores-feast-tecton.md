@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Feature Stores for MLOps: Real-Time Feature Engineering, Feast & Tecton Guide"
-source_episode: "datatalksclub.github.io/_podcast/mlops-feature-stores-feature-stores-feast-tecton.md"
+source_episode: "content/podcasts/s02/e05.yaml"
 source_url: "https://datatalks.club/podcast/mlops-feature-stores-feature-stores-feast-tecton.html"
 season: 2
 episode: 5
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/feature-stores-cutting-through
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mlops-feature-stores-feature-stores-feast-tecton.md`
+- `content/podcasts/s02/e05.yaml`

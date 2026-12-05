@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Launching a Freelance Generative AI Business: NLP Services and Client Acquisition"
-source_episode: "datatalksclub.github.io/_podcast/practical-generative-ai-consulting-from-expertise-to-impact.md"
+source_episode: "content/podcasts/s16/e05.yaml"
 source_url: "https://datatalks.club/podcast/practical-generative-ai-consulting-from-expertise-to-impact.html"
 season: 16
 episode: 5
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-a-research-scientist-at-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/practical-generative-ai-consulting-from-expertise-to-impact.md`
+- `content/podcasts/s16/e05.yaml`

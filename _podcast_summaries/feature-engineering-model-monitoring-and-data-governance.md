@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical Data Science & ML: Feature Engineering, Model Monitoring, Data Governance & Storytelling"
-source_episode: "datatalksclub.github.io/_podcast/feature-engineering-model-monitoring-and-data-governance.md"
+source_episode: "content/podcasts/s05/e09.yaml"
 source_url: "https://datatalks.club/podcast/feature-engineering-model-monitoring-and-data-governance.html"
 season: 5
 episode: 9
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-business-acumen-for-d
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/feature-engineering-model-monitoring-and-data-governance.md`
+- `content/podcasts/s05/e09.yaml`

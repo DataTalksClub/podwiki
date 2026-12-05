@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
-title: "Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining"
-source_episode: "datatalksclub.github.io/_podcast/mlops-kubeflow-model-monitoring.md"
+title: "MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining"
+source_episode: "content/podcasts/s02/e04.yaml"
 source_url: "https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html"
 season: 2
 episode: 4
@@ -13,7 +13,7 @@ spotify_url: "https://open.spotify.com/episode/3YPvzGQnfxl7Mo1VKE0l1K"
 apple_url: "https://podcasts.apple.com/us/podcast/the-rise-of-mlops-theofilos-papapanagiotou/id1541710331?i=1000507907719"
 ---
 
-# Episode: Mastering MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining
+# Episode: MLOps: Kubeflow Pipelines, Model Monitoring & Automated Retraining
 
 ## Source
 
@@ -77,4 +77,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-rise-of-mlops-theofilos-pa
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/mlops-kubeflow-model-monitoring.md`
+- `content/podcasts/s02/e04.yaml`

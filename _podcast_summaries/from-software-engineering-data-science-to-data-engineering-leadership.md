@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Become a Data Engineer: Skills, MLOps, Pipelines, SQL, CI/CD & Cloud"
-source_episode: "datatalksclub.github.io/_podcast/from-software-engineering-data-science-to-data-engineering-leadership.md"
+source_episode: "content/podcasts/s07/e08.yaml"
 source_url: "https://datatalks.club/podcast/from-software-engineering-data-science-to-data-engineering-leadership.html"
 season: 7
 episode: 8
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-data-science-to-data-engi
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-software-engineering-data-science-to-data-engineering-leadership.md`
+- `content/podcasts/s07/e08.yaml`

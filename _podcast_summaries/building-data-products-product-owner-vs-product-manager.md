@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Data Products at Scale: Recommenders, Domain Ownership, and Hiring for Production ML"
-source_episode: "datatalksclub.github.io/_podcast/building-data-products-product-owner-vs-product-manager.md"
+source_episode: "content/podcasts/s11/e06.yaml"
 source_url: "https://datatalks.club/podcast/building-data-products-product-owner-vs-product-manager.html"
 season: 11
 episode: 6
@@ -53,7 +53,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/product-owners-in-data-science
 - 22:08 - [Recommender systems at METRO: API-first design and scaling](https://www.youtube.com/watch?v=rTRTjB6cGng&t=1328)
 - 30:01 - [Hiring strategy for production ML: data scientist, ML engineer, MLOps](https://www.youtube.com/watch?v=rTRTjB6cGng&t=1801)
 - 34:53 - [Recommender algorithms: collaborative filtering and Word2Vec variants](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2093)
-- 35:55 - [Essential skills: metrics, trade-offs, and technical literacy for product](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2155)
+- 35:55 - [Essential skills: metrics, trade-offs, and technical literacy for product owners](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2155)
 - 38:32 - [Domain owner role: aligning data scientists across product teams](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2312)
 - 40:01 - [People management at scale: directs, reviews, and cross-team enablement](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2401)
 - 41:34 - [Price markdown modeling: reducing waste and optimal discounting](https://www.youtube.com/watch?v=rTRTjB6cGng&t=2494)
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/product-owners-in-data-science
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-data-products-product-owner-vs-product-manager.md`
+- `content/podcasts/s11/e06.yaml`

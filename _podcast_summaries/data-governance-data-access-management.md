@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Governance & Data Access Management: Access Controls, Data Catalogs & Access-as-Code"
-source_episode: "datatalksclub.github.io/_podcast/data-governance-data-access-management.md"
+source_episode: "content/podcasts/s14/e04.yaml"
 source_url: "https://datatalks.club/podcast/data-governance-data-access-management.html"
 season: 14
 episode: 4
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-access-management-bart-va
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-governance-data-access-management.md`
+- `content/podcasts/s14/e04.yaml`

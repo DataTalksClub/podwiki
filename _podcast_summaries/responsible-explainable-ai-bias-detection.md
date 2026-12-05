@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Responsible & Explainable AI: Practical Guide to Bias Detection, Fairness & Governance"
-source_episode: "datatalksclub.github.io/_podcast/responsible-explainable-ai-bias-detection.md"
+source_episode: "content/podcasts/s10/e09.yaml"
 source_url: "https://datatalks.club/podcast/responsible-explainable-ai-bias-detection.html"
 season: 10
 episode: 9
@@ -45,7 +45,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/responsible-and-explainable-ai
 ## Chapter Headers
 
 - 0:00 - [Episode Introduction: Responsible and Explainable AI](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=0)
-- 2:14 - [Career Journey: Master''s, Consulting, and Founding DataBuzz](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=134)
+- 2:14 - [Career Journey: Master's, Consulting, and Founding DataBuzz](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=134)
 - 3:54 - [Data Strategy Role: Building AI Products at Morgan Stanley](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=234)
 - 4:43 - [Responsible AI: Definition, Trust, and Stakeholder Collaboration](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=283)
 - 6:42 - [Credit Decision Bias Example: Explaining Disparate Outcomes](https://www.youtube.com/watch?v=8Eb5mG-pC3o&t=402)
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/responsible-and-explainable-ai
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/responsible-explainable-ai-bias-detection.md`
+- `content/podcasts/s10/e09.yaml`

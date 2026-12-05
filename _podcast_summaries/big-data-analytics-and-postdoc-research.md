@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Spatial Big Data Analytics: Nebula Stream Systems, Postdoc Mentoring & PhD Tips"
-source_episode: "datatalksclub.github.io/_podcast/big-data-analytics-and-postdoc-research.md"
+source_episode: "content/podcasts/s06/e05.yaml"
 source_url: "https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html"
 season: 6
 episode: 5
@@ -42,9 +42,9 @@ apple_url: "https://podcasts.apple.com/us/podcast/advancing-big-data-analytics-p
 
 ## Chapter Headers
 
-- 1:13 - [Guest Introduction: Eleni Tzirita-Zacharatou, postdoctoral researcher at](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=73)
+- 1:13 - [Guest Introduction: Eleni Tzirita-Zacharatou, postdoctoral researcher at DIMA, TU Berlin](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=73)
 - 2:49 - [Academic Journey: Athens undergrad → EPFL PhD → Berlin postdoc](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=169)
-- 3:50 - [Spatial Big Data Analytics: Definitions, examples (GPS, trajectories, satellite](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=230)
+- 3:50 - [Spatial Big Data Analytics: Definitions, examples (GPS, trajectories, satellite imagery)](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=230)
 - 5:56 - [Postdoc Role Overview: Research, mentoring, teaching, reviewing, dissemination](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=356)
 - 7:29 - [Time Management for Research: Focused days vs. multitasking](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=449)
 - 8:46 - [Publishing Realities: When research yields publishable outcomes](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=526)
@@ -58,16 +58,16 @@ apple_url: "https://podcasts.apple.com/us/podcast/advancing-big-data-analytics-p
 - 30:27 - [Peer Reviewing: Invitations, visibility, and networking in academic service](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=1827)
 - 33:38 - [Beyond Performance Metrics: Usability, energy, adoption as research priorities](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2018)
 - 36:21 - [Data Cleaning Research: Automation challenges and evaluation difficulties](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2181)
-- 38:40 - [Multidisciplinary Collaboration: Remote sensing, neuroscience, and cross-domain](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2320)
+- 38:40 - [Multidisciplinary Collaboration: Remote sensing, neuroscience, and cross-domain work](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2320)
 - 41:10 - [Facilitating Cross-Group Collaboration: Physical spaces and informal interactions](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2470)
-- 44:17 - [Preparing for PhD Applications: Field choice, research quality, and AI/ML](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2657)
-- 47:06 - [Master''s Thesis Selection: Advertised topics, mentor fit, internships and](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2826)
+- 44:17 - [Preparing for PhD Applications: Field choice, research quality, and AI/ML trends](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2657)
+- 47:06 - [Master's Thesis Selection: Advertised topics, mentor fit, internships and skill alignment](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=2826)
 - 52:07 - [Deciding on a PhD: Trial research in Master's or internships before committing](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3127)
 - 54:59 - [PhD Expectations: Publication requirements and top-conference pressure](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3299)
-- 55:19 - [Increasing Female Participation in CS: Early outreach, role models, institutional](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3319)
+- 55:19 - [Increasing Female Participation in CS: Early outreach, role models, institutional support](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3319)
 - 1:00:51 - [Personal Reflections: Stereotypes, belonging, and career persistence](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3651)
 - 1:01:54 - [Contact and Follow-Up: DIMA page and email for questions](https://www.youtube.com/watch?v=7jgmIQGMhGE&t=3714)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/big-data-analytics-and-postdoc-research.md`
+- `content/podcasts/s06/e05.yaml`

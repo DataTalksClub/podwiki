@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From GenAI Pilots to Production"
-source_episode: "datatalksclub.github.io/_podcast/s24e04-from-genai-pilots-to-production.md"
+source_episode: "content/podcasts/s24/e04.yaml"
 source_url: "https://datatalks.club/podcast/s24e04-from-genai-pilots-to-production.html"
 season: 24
 episode: 4
@@ -60,4 +60,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-genai-pilots-to-productio
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e04-from-genai-pilots-to-production.md`
+- `content/podcasts/s24/e04.yaml`

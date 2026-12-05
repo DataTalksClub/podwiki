@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Marketing Data Science: Attribution, Media Mix Modeling, Uplift & Cookieless Tracking"
-source_episode: "datatalksclub.github.io/_podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.md"
+source_episode: "content/podcasts/s09/e01.yaml"
 source_url: "https://datatalks.club/podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.html"
 season: 9
 episode: 1
@@ -60,7 +60,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-in-marketing-
 - 39:41 - [Learning Decay Rates: Estimating channel decay with Bayesian regression](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=2381)
 - 40:46 - [Learning Resources: Books, courses, talks and Juan's blog](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=2446)
 - 42:06 - [Bayesian vs Frequentist: When to use priors and hierarchical models](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=2526)
-- 48:06 - [Building a Marketing Data Function: Data integrations and infrastructure](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=2886)
+- 48:06 - [Building a Marketing Data Function: Data integrations and infrastructure first](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=2886)
 - 50:50 - [Cross-functional Collaboration: Analysts, engineers and marketing stakeholders](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=3050)
 - 53:37 - [KPI Definition: Short-term vs long-term conversion objectives](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=3217)
 - 55:12 - [Hard Problems in Marketing: Offline channels, data quality, creative solutions](https://www.youtube.com/watch?v=jsAxUd_bZpw&t=3312)
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/machine-learning-in-marketing-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/machine-learning-in-marketing-attribution-marketing-mix-modeling.md`
+- `content/podcasts/s09/e01.yaml`

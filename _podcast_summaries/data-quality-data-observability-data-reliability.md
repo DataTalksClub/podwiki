@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Observability Explained: 5 Pillars to Prevent Downtime, Drift & False Positives"
-source_episode: "datatalksclub.github.io/_podcast/data-quality-data-observability-data-reliability.md"
+source_episode: "content/podcasts/s03/e03.yaml"
 source_url: "https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html"
 season: 3
 episode: 3
@@ -46,7 +46,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-observability-barr-moses/
 - 6:56 - [Observability Origins: DevOps pillars (metrics, logs, traces)](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=416)
 - 9:49 - [Batch Data Challenges: Why data observability differs from app monitoring](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=589)
 - 13:40 - [Silent Failures: Invisible data quality incidents and model drift](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=820)
-- 16:38 - [Five Pillars of Data Observability: Freshness, Volume, Distribution, Schema,](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=998)
+- 16:38 - [Five Pillars of Data Observability: Freshness, Volume, Distribution, Schema, Lineage](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=998)
 - 19:10 - [Schema Change Case Study: Downstream breakage and missed notifications](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1150)
 - 21:57 - [Good Pipelines, Bad Data: Need for engineering and data observability](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1317)
 - 24:31 - [Monitoring vs Observability: Detection versus diagnosis](https://www.youtube.com/watch?v=TrMG1SOqZkQ&t=1471)
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-observability-barr-moses/
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-quality-data-observability-data-reliability.md`
+- `content/podcasts/s03/e03.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Solo Data Scientist Playbook: 90-Day Roadmap, Pipelines, A/B Tests & Prioritization"
-source_episode: "datatalksclub.github.io/_podcast/solopreneur-data-scientist.md"
+source_episode: "content/podcasts/s05/e04.yaml"
 source_url: "https://datatalks.club/podcast/solopreneur-data-scientist.html"
 season: 5
 episode: 4
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/introducing-data-science-in-st
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/solopreneur-data-scientist.md`
+- `content/podcasts/s05/e04.yaml`

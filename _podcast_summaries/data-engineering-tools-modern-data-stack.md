@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "ETL vs ELT & Data Lake vs Warehouse: Airbyte, dbt, CDC for Modern Data Engineering"
-source_episode: "datatalksclub.github.io/_podcast/data-engineering-tools-modern-data-stack.md"
+source_episode: "content/podcasts/s05/e02.yaml"
 source_url: "https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html"
 season: 5
 episode: 2
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/making-sense-of-data-engineeri
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-engineering-tools-modern-data-stack.md`
+- `content/podcasts/s05/e02.yaml`

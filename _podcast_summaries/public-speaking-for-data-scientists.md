@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Public Speaking for Data Scientists: Master AI Evangelism, Storytelling & Keynotes"
-source_episode: "datatalksclub.github.io/_podcast/public-speaking-for-data-scientists.md"
+source_episode: "content/podcasts/s02/e10.yaml"
 source_url: "https://datatalks.club/podcast/public-speaking-for-data-scientists.html"
 season: 2
 episode: 10
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/essentials-public-speaking-for
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/public-speaking-for-data-scientists.md`
+- `content/podcasts/s02/e10.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Become an ML Product Manager: MLOps Platforms, Observability & Adoption"
-source_episode: "datatalksclub.github.io/_podcast/ml-product-manager-and-mlops-platform-strategy.md"
+source_episode: "content/podcasts/s06/e07.yaml"
 source_url: "https://datatalks.club/podcast/ml-product-manager-and-mlops-platform-strategy.html"
 season: 6
 episode: 7
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/product-management-for-machine
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ml-product-manager-and-mlops-platform-strategy.md`
+- `content/podcasts/s06/e07.yaml`

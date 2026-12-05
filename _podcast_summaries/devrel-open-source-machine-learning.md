@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "DevRel Role for Machine Learning: ML Ecosystems, Open-Source Governance & Developer Experience with Metaflow"
-source_episode: "datatalksclub.github.io/_podcast/devrel-open-source-machine-learning.md"
+source_episode: "content/podcasts/s14/e06.yaml"
 source_url: "https://datatalks.club/podcast/devrel-open-source-machine-learning.html"
 season: 14
 episode: 6
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-developer-relations-hugo-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/devrel-open-source-machine-learning.md`
+- `content/podcasts/s14/e06.yaml`

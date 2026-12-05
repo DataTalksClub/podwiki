@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Last-Mile Data Delivery for the Modern Data Stack: Build Data Products to Boost Adoption"
-source_episode: "datatalksclub.github.io/_podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.md"
+source_episode: "content/podcasts/s05/e08.yaml"
 source_url: "https://datatalks.club/podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.html"
 season: 5
 episode: 8
@@ -64,9 +64,9 @@ apple_url: "https://podcasts.apple.com/us/podcast/conquering-the-last-mile-in-da
 - 53:46 - [Interviewing domain experts: curiosity, rapport, and job documentation](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3226)
 - 55:35 - [Building influence: soft skills and recommended reading](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3335)
 - 58:11 - [Managing uncertainty: linear projects vs circular (exploratory) projects](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3491)
-- 1:01:30 - [Advice for aspiring analysts: curiosity, business impact, and on-the-job](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3690)
+- 1:01:30 - [Advice for aspiring analysts: curiosity, business impact, and on-the-job learning](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3690)
 - 1:03:53 - [Where to find Caitlin and the Locally Optimistic community](https://www.youtube.com/watch?v=HfMpG2zpa2I&t=3833)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/last-mile-data-delivery-and-data-product-adoption-modern-data-stack.md`
+- `content/podcasts/s05/e08.yaml`

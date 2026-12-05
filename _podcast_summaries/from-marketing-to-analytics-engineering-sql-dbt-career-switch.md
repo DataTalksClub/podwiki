@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Marketing to Analytics Engineering: DBT, SQL, Data Modeling & Career Playbook"
-source_episode: "datatalksclub.github.io/_podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.md"
+source_episode: "content/podcasts/s11/e07.yaml"
 source_url: "https://datatalks.club/podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.html"
 season: 11
 episode: 7
@@ -53,23 +53,23 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-digital-marketing-to-anal
 - 12:50 - [Transition Phase: Balancing Marketing Work and BI Projects](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=770)
 - 14:14 - [Current Responsibilities: Analytics Engineering, Product Support & A/B Testing](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=854)
 - 18:34 - [Data Modeling in Practice: DBT Migration and Transformation Layers](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1114)
-- 20:34 - [Analytics Tooling Stack: Snowplow, DBT, Looker, Redshift, Airflow, Airbyte,](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1234)
+- 20:34 - [Analytics Tooling Stack: Snowplow, DBT, Looker, Redshift, Airflow, Airbyte, Redash](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1234)
 - 22:08 - [DBT Implementation: Leading a Migration Project and Data Modeling Learnings](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1328)
 - 23:12 - [Looker & LookML Experience: Reporting and Dashboard Building](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1392)
 - 24:51 - [Infrastructure Choices: Self-Hosted Tooling vs DBT Cloud](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1491)
-- 25:06 - [Role Definition: Analytics Engineer vs Data Analyst - Overlap & Organizational](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1506)
-- 28:40 - [DBT''s Influence: How DBT Shapes the Analytics Engineering Role](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1720)
+- 25:06 - [Role Definition: Analytics Engineer vs Data Analyst - Overlap & Organizational Fit](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1506)
+- 28:40 - [DBT's Influence: How DBT Shapes the Analytics Engineering Role](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1720)
 - 30:28 - [Data Modeling Theory: Wide vs Narrow Tables and Incrementalization Tradeoffs](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=1828)
 - 33:46 - [Learning Data Modeling: Practical Resources, Blog Posts and Mentorship](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2026)
-- 35:30 - [Nontraditional Background: Classics to Data - Just-In-Time Learning and Udemy](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2130)
+- 35:30 - [Nontraditional Background: Classics to Data - Just-In-Time Learning and Udemy SQL](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2130)
 - 38:27 - [Product Analytics Focus: Growth, Retention, RFM Analysis and NLP Experiments](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2307)
 - 39:36 - [Domain Knowledge Advantage: Marketing Funnel, User Journey & Empathy](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2376)
 - 41:50 - [Transition Playbook: Excel, SQL, Dashboard Practice and Small Projects](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2510)
 - 45:09 - [Mentorship & Sponsorship: Internal Champions, Confidence and Representation](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=2709)
 - 50:23 - [Networking Channels: LinkedIn, Meetups and DBT Slack for Mentors](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=3023)
-- 52:10 - [Reading List: Analytics Newsletters & Blogs (DBT roundup, Lenny's, Locally](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=3130)
+- 52:10 - [Reading List: Analytics Newsletters & Blogs (DBT roundup, Lenny's, Locally Optimistic)](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=3130)
 - 53:46 - [Contact & Wrap-Up: Finding Nikola on LinkedIn and Episode Close](https://www.youtube.com/watch?v=GawJ7mG5ElQ&t=3226)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-marketing-to-analytics-engineering-sql-dbt-career-switch.md`
+- `content/podcasts/s11/e07.yaml`

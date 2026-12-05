@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Modern Search Systems: Vector Databases, LLMs and Semantic Retrieval"
-source_episode: "datatalksclub.github.io/_podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.md"
+source_episode: "content/podcasts/s17/e02.yaml"
 source_url: "https://datatalks.club/podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.html"
 season: 17
 episode: 2
@@ -60,8 +60,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/navigating-challenges-and-inno
 - 50:52 - [Evaluation reading: Human-in-the-Loop and practical methodologies](https://www.youtube.com/watch?v=_fbe1QyJ1PY&t=3052)
 - 52:07 - [Vector databases for ML: session-based recommendations and re-ranking](https://www.youtube.com/watch?v=_fbe1QyJ1PY&t=3127)
 - 54:54 - [Personalization approaches: session-based vs collaborative filtering](https://www.youtube.com/watch?v=_fbe1QyJ1PY&t=3294)
-- 57:50 - [Learning resources: Intro to Information Retrieval, Relevant Search, Vector](https://www.youtube.com/watch?v=_fbe1QyJ1PY&t=3470)
+- 57:50 - [Learning resources: Intro to Information Retrieval, Relevant Search, Vector Hub](https://www.youtube.com/watch?v=_fbe1QyJ1PY&t=3470)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/modern-search-systems-vector-databases-llms-semantic-retrieval.md`
+- `content/podcasts/s17/e02.yaml`

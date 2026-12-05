@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Industrial Data: Synthetic Tabular Data, Small-Data Modeling, Sensors & MLOps"
-source_episode: "datatalksclub.github.io/_podcast/industrial-data-small-data-production-machine-learning.md"
+source_episode: "content/podcasts/s13/e08.yaml"
 source_url: "https://datatalks.club/podcast/industrial-data-small-data-production-machine-learning.html"
 season: 13
 episode: 8
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/navigating-industrial-data-cha
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/industrial-data-small-data-production-machine-learning.md`
+- `content/podcasts/s13/e08.yaml`

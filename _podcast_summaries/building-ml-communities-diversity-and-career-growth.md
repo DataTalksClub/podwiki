@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build & Scale a Data Science Community: Diversity, ML Deployment & Career Growth"
-source_episode: "datatalksclub.github.io/_podcast/building-ml-communities-diversity-and-career-growth.md"
+source_episode: "content/podcasts/s13/e01.yaml"
 source_url: "https://datatalks.club/podcast/building-ml-communities-diversity-and-career-growth.html"
 season: 13
 episode: 1
@@ -52,7 +52,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/accelerating-the-adoption-of-a
 - 11:17 - [Community Origin Story: From women's meetups to a broader support network](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=677)
 - 15:21 - [Community Growth: Monthly dinners, global expansion, and membership scale](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=921)
 - 16:45 - [Datalift Summit Origin: Organizing the first in-person conference post-COVID](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1005)
-- 19:51 - [Meetup Content Strategy: Curating panels on career options and practical](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1191)
+- 19:51 - [Meetup Content Strategy: Curating panels on career options and practical topics](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1191)
 - 23:15 - [Diversity in Berlin: Internationality, gender balance, and workplace culture](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1395)
 - 26:19 - [Broader Diversity Dimensions: Backgrounds, nationality, and neurodiversity](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1579)
 - 27:19 - [Business Case for Diversity: Inclusive teams, product fit, and market reach](https://www.youtube.com/watch?v=SRUwwvk_YCk&t=1639)
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/accelerating-the-adoption-of-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-ml-communities-diversity-and-career-growth.md`
+- `content/podcasts/s13/e01.yaml`

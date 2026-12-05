@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Notebooks to Production: Build Data Pipelines & Deploy ML (AWS, Kafka, Streaming)"
-source_episode: "datatalksclub.github.io/_podcast/production-ml-pipelines-with-aws-and-kafka.md"
+source_episode: "content/podcasts/s04/e02.yaml"
 source_url: "https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html"
 season: 4
 episode: 2
@@ -42,7 +42,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/build-your-own-data-pipeline-a
 
 ## Chapter Headers
 
-- 1:56 - [Episode Introduction & Andreas Kretz - "Plumber of Data Science](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=116)
+- 1:56 - [Episode Introduction & Andreas Kretz - "Plumber of Data Science"](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=116)
 - 3:19 - [Guest Bio: Andreas's path from software to big data and data engineering](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=199)
 - 5:43 - [Market Trend: Why data engineering demand is rising](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=343)
 - 8:46 - [Hiring Strategy: Hire a data scientist and engineer early](https://www.youtube.com/watch?v=IrZPAG6OBqo&t=526)
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/build-your-own-data-pipeline-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/production-ml-pipelines-with-aws-and-kafka.md`
+- `content/podcasts/s04/e02.yaml`

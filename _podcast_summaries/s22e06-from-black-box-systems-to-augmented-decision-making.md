@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Black-Box Systems to Augmented Decision-Making"
-source_episode: "datatalksclub.github.io/_podcast/s22e06-from-black-box-systems-to-augmented-decision-making.md"
+source_episode: "content/podcasts/s22/e06.yaml"
 source_url: "https://datatalks.club/podcast/s22e06-from-black-box-systems-to-augmented-decision-making.html"
 season: 22
 episode: 6
@@ -55,4 +55,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-black-box-systems-to-augm
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s22e06-from-black-box-systems-to-augmented-decision-making.md`
+- `content/podcasts/s22/e06.yaml`

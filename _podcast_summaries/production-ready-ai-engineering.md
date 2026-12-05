@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Production AI Engineering: Data Pipelines, Prompt Optimization and Caching"
-source_episode: "datatalksclub.github.io/_podcast/production-ready-ai-engineering.md"
+source_episode: "content/podcasts/s20/e05.yaml"
 source_url: "https://datatalks.club/podcast/production-ready-ai-engineering.html"
 season: 20
 episode: 5
@@ -47,7 +47,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-intensive-ai-bartosz-miku
 - 2:02 - [Book Contribution Clarified & Testing Focus](https://www.youtube.com/watch?v=BP6w_vKySN0&t=122)
 - 4:00 - [Career Path: Java → Data Engineering → AI Engineering](https://www.youtube.com/watch?v=BP6w_vKySN0&t=240)
 - 6:04 - [Publishing Routine: Blogging Frequency & Content Practice](https://www.youtube.com/watch?v=BP6w_vKySN0&t=364)
-- 9:05 - [Data Trust: Why Testing Prevents "This Number Doesn''t Look Correct"](https://www.youtube.com/watch?v=BP6w_vKySN0&t=545)
+- 9:05 - [Data Trust: Why Testing Prevents "This Number Doesn't Look Correct"](https://www.youtube.com/watch?v=BP6w_vKySN0&t=545)
 - 11:47 - [Test Strategy for Data Pipelines: Snapshot & Integration Testing](https://www.youtube.com/watch?v=BP6w_vKySN0&t=707)
 - 13:14 - [Testing Tools: Great Expectations, Soda, SQL Tests vs Spark Tests](https://www.youtube.com/watch?v=BP6w_vKySN0&t=794)
 - 17:10 - [Technology Choice: When to Use Apache Spark](https://www.youtube.com/watch?v=BP6w_vKySN0&t=1030)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-intensive-ai-bartosz-miku
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/production-ready-ai-engineering.md`
+- `content/podcasts/s20/e05.yaml`

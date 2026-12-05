@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Urban Data Science: Transport Analytics, Sensors and Liveable Cities"
-source_episode: "datatalksclub.github.io/_podcast/urban-data-science.md"
+source_episode: "content/podcasts/s19/e01.yaml"
 source_url: "https://datatalks.club/podcast/urban-data-science.html"
 season: 19
 episode: 1
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/using-data-to-create-liveable-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/urban-data-science.md`
+- `content/podcasts/s19/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Freelance Data Engineering Playbook: Pricing, Client Acquisition & Tools"
-source_episode: "datatalksclub.github.io/_podcast/freelance-data-engineering-pricing-and-clients.md"
+source_episode: "content/podcasts/s09/e04.yaml"
 source_url: "https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html"
 season: 9
 episode: 4
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/freelancing-and-consulting-wit
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/freelance-data-engineering-pricing-and-clients.md`
+- `content/podcasts/s09/e04.yaml`

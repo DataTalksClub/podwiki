@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Thriving in the AI Era with Human Skills"
-source_episode: "datatalksclub.github.io/_podcast/s24e08-thriving-in-ai-era-with-human-skills.md"
+source_episode: "content/podcasts/s24/e08.yaml"
 source_url: "https://datatalks.club/podcast/s24e08-thriving-in-ai-era-with-human-skills.html"
 season: 24
 episode: 8
@@ -55,4 +55,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/thriving-in-the-ai-era-with-hu
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e08-thriving-in-ai-era-with-human-skills.md`
+- `content/podcasts/s24/e08.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "DataOps 101 for Scaling Data Platforms: Immutable Pipelines, Self-Service Lakehouse & Reproducibility"
-source_episode: "datatalksclub.github.io/_podcast/dataops-principles-and-scalable-data-platforms.md"
+source_episode: "content/podcasts/s02/e11.yaml"
 source_url: "https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html"
 season: 2
 episode: 11
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/dataops-101-lars-albertsson/id
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/dataops-principles-and-scalable-data-platforms.md`
+- `content/podcasts/s02/e11.yaml`

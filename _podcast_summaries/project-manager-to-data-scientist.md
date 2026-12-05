@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Project Manager to Data Scientist: Skills, Tools, ML Courses & Job Search"
-source_episode: "datatalksclub.github.io/_podcast/project-manager-to-data-scientist.md"
+source_episode: "content/podcasts/s03/e01.yaml"
 source_url: "https://datatalks.club/podcast/project-manager-to-data-scientist.html"
 season: 3
 episode: 1
@@ -59,7 +59,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/transitioning-from-project-man
 - 22:32 - [Transferable PM Skills: planning, stakeholder communication, business KPIs](https://www.youtube.com/watch?v=rBKezdb9jEc&t=1352)
 - 30:20 - [Project Frameworks: using CRISP-DM to structure data projects](https://www.youtube.com/watch?v=rBKezdb9jEc&t=1820)
 - 32:43 - [Starting as a Data Analyst: apply analysis at work and build portfolio](https://www.youtube.com/watch?v=rBKezdb9jEc&t=1963)
-- 34:48 - [Tools Progression: spreadsheets → BI tools (Tableau/Trifacta) → Python &](https://www.youtube.com/watch?v=rBKezdb9jEc&t=2088)
+- 34:48 - [Tools Progression: spreadsheets → BI tools (Tableau/Trifacta) → Python & Pandas](https://www.youtube.com/watch?v=rBKezdb9jEc&t=2088)
 - 36:47 - [Community Learning: OpenDataScience, DataTalks, and mentorship](https://www.youtube.com/watch?v=rBKezdb9jEc&t=2207)
 - 38:54 - [Kaggle Practice: studying notebooks and collaborative competitions](https://www.youtube.com/watch?v=rBKezdb9jEc&t=2334)
 - 41:07 - [Production Readiness: Git, testing, Docker, deployment, and Clean Code](https://www.youtube.com/watch?v=rBKezdb9jEc&t=2467)
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/transitioning-from-project-man
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/project-manager-to-data-scientist.md`
+- `content/podcasts/s03/e01.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Engineering Leadership: Scale ETL to ELT, Build Robust Data Platforms & Teams"
-source_episode: "datatalksclub.github.io/_podcast/data-engineering-leadership-and-modern-data-platforms.md"
+source_episode: "content/podcasts/s07/e07.yaml"
 source_url: "https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html"
 season: 7
 episode: 7
@@ -42,7 +42,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-engineering-ma
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=FljnbUQ796w&t=0)
-- 1:56 - [Rahul''s Career Path: From ETL Developer to IoT Data Platform Lead](https://www.youtube.com/watch?v=FljnbUQ796w&t=116)
+- 1:56 - [Rahul's Career Path: From ETL Developer to IoT Data Platform Lead](https://www.youtube.com/watch?v=FljnbUQ796w&t=116)
 - 3:32 - [ETL Foundations to Big Data and Open Source Tooling](https://www.youtube.com/watch?v=FljnbUQ796w&t=212)
 - 4:52 - [Data Engineering Leadership: Stakeholder Management & Prioritization](https://www.youtube.com/watch?v=FljnbUQ796w&t=292)
 - 7:27 - [Technical Credibility: Hands-on Management and Code-Level Involvement](https://www.youtube.com/watch?v=FljnbUQ796w&t=447)
@@ -51,7 +51,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-engineering-ma
 - 13:15 - [Core Manager Traits: Empathy, Situational Awareness, and Quality Standards](https://www.youtube.com/watch?v=FljnbUQ796w&t=795)
 - 14:54 - [Continuous Learning: Evaluating New Tools and Prototypes (example: Prefect)](https://www.youtube.com/watch?v=FljnbUQ796w&t=894)
 - 16:32 - [Onboarding Challenges: Building Trust, Prioritization, and Delegation](https://www.youtube.com/watch?v=FljnbUQ796w&t=992)
-- 23:15 - [Expectation Framework: Non-Negotiable Deliverables vs. Stretch (Aspirational)](https://www.youtube.com/watch?v=FljnbUQ796w&t=1395)
+- 23:15 - [Expectation Framework: Non-Negotiable Deliverables vs. Stretch (Aspirational) Goals](https://www.youtube.com/watch?v=FljnbUQ796w&t=1395)
 - 25:04 - [Measuring Success: Data Culture, Consumers Served, and Data Quality Metrics](https://www.youtube.com/watch?v=FljnbUQ796w&t=1504)
 - 28:04 - [Data Reconciliation: Detecting Losses Between Sources and Targets](https://www.youtube.com/watch?v=FljnbUQ796w&t=1684)
 - 29:01 - [GDPR Strategies: Dynamic Data Masking and Role-Based Access Control](https://www.youtube.com/watch?v=FljnbUQ796w&t=1741)
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-engineering-ma
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-engineering-leadership-and-modern-data-platforms.md`
+- `content/podcasts/s07/e07.yaml`

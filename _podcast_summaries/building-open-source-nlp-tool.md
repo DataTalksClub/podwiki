@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build Open-Source NLP Tools: Weak Supervision, LLM Heuristics & Enterprise ML Product Strategy"
-source_episode: "datatalksclub.github.io/_podcast/building-open-source-nlp-tool.md"
+source_episode: "content/podcasts/s13/e09.yaml"
 source_url: "https://datatalks.club/podcast/building-open-source-nlp-tool.html"
 season: 13
 episode: 9
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-an-open-source-nlp-to
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-open-source-nlp-tool.md`
+- `content/podcasts/s13/e09.yaml`

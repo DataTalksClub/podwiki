@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Classical Guitar to Production ML: Nonlinear Career Path Through Semiconductors, Yield Analytics & Community-Driven Learning"
-source_episode: "datatalksclub.github.io/_podcast/from-semiconductor-data-to-applied-machine-learning.md"
+source_episode: "content/podcasts/s21/e08.yaml"
 source_url: "https://datatalks.club/podcast/from-semiconductor-data-to-applied-machine-learning.html"
 season: 21
 episode: 8
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-semiconductors-to-machine
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-semiconductor-data-to-applied-machine-learning.md`
+- `content/podcasts/s21/e08.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build and Scale ML Teams: Hiring, MLOps & Product-Driven AI for Startups"
-source_episode: "datatalksclub.github.io/_podcast/building-data-team.md"
+source_episode: "content/podcasts/s01/e03.yaml"
 source_url: "https://datatalks.club/podcast/building-data-team.html"
 season: 1
 episode: 3
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-a-data-science-team-d
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-data-team.md`
+- `content/podcasts/s01/e03.yaml`

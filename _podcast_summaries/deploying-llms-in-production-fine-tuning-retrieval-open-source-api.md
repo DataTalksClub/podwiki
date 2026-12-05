@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Deploying LLMs in Production: Fine-Tuning, Retrieval & Open-Source vs API Tradeoffs"
-source_episode: "datatalksclub.github.io/_podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.md"
+source_episode: "content/podcasts/s15/e03.yaml"
 source_url: "https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html"
 season: 15
 episode: 3
@@ -69,9 +69,9 @@ apple_url: "https://podcasts.apple.com/us/podcast/llms-for-everyone-meryem-arik/
 - 51:35 - [Latency & Cost Tradeoffs: self-hosting performance and hardware choices](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3095)
 - 53:34 - [Data Quality Metrics: gold-standard examples and output-driven evaluation](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3214)
 - 55:32 - [Dataset Expansion: LLM-assisted augmentation for training data](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3332)
-- 56:39 - [Evaluation & Benchmarking: classification vs generative metrics and human](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3399)
+- 56:39 - [Evaluation & Benchmarking: classification vs generative metrics and human review](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3399)
 - 59:08 - [Learning Resources: Hugging Face, Cohere LLM University, community content](https://www.youtube.com/watch?v=6dn6uZFkk04&t=3548)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.md`
+- `content/podcasts/s15/e03.yaml`

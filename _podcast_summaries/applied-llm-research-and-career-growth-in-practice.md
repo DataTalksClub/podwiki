@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Applied LLM Research & Career Growth: Long-Context Evaluation, Prototyping & Industry Publishing"
-source_episode: "datatalksclub.github.io/_podcast/applied-llm-research-and-career-growth-in-practice.md"
+source_episode: "content/podcasts/s20/e07.yaml"
 source_url: "https://datatalks.club/podcast/applied-llm-research-and-career-growth-in-practice.html"
 season: 20
 episode: 7
@@ -44,7 +44,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/build-a-strong-career-in-data-
 ## Chapter Headers
 
 - 0:00 - [Episode Introduction & Topic Overview](https://www.youtube.com/watch?v=ekG5zJioyFs&t=0)
-- 2:02 - [Career Overview: From Software Engineering to ML & Master''s](https://www.youtube.com/watch?v=ekG5zJioyFs&t=122)
+- 2:02 - [Career Overview: From Software Engineering to ML & Master's](https://www.youtube.com/watch?v=ekG5zJioyFs&t=122)
 - 3:25 - [Origin of ML Interest: Hackathons and Computer Vision](https://www.youtube.com/watch?v=ekG5zJioyFs&t=205)
 - 4:55 - [Early Project Case Study: OCR for Organization Charts](https://www.youtube.com/watch?v=ekG5zJioyFs&t=295)
 - 8:43 - [Role Snapshot: LLM Benchmarking at a Financial Institution](https://www.youtube.com/watch?v=ekG5zJioyFs&t=523)
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/build-a-strong-career-in-data-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/applied-llm-research-and-career-growth-in-practice.md`
+- `content/podcasts/s20/e07.yaml`
