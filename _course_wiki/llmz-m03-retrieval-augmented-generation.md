@@ -4,6 +4,7 @@ summary: "--- video_url: 'https://www.youtube.com/watch?v=FhGZV173xrk&list=PL3Mm
 related_course:
   - llmz-module-03
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 3: Orchestration](/course-wiki/llmz-module-03/) › Retrieval Augmented Generation
 
@@ -184,3 +185,4 @@ Flow: `3_rag_with_websearch.yaml`
 
 - [Video](https://www.youtube.com/watch?v=FhGZV173xrk&list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv)
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/03-orchestration/05-rag.md)
+{% endraw %}

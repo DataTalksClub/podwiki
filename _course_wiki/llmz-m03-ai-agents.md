@@ -4,6 +4,7 @@ summary: "--- video_url: 'https://www.youtube.com/watch?v=7tvpR8EE0gs&list=PL3Mm
 related_course:
   - llmz-module-03
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 3: Orchestration](/course-wiki/llmz-module-03/) › AI Agents
 
@@ -192,3 +193,4 @@ The agent autonomously decides when to use tools, can loop (search → evaluate 
 
 - [Video](https://www.youtube.com/watch?v=7tvpR8EE0gs&list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv)
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/03-orchestration/06-agents.md)
+{% endraw %}

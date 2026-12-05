@@ -4,6 +4,7 @@ summary: "<a href='https://www.youtube.com/watch?v=lxpW2mR7dGk&list=PL3MmuxUbc_h
 related_course:
   - llmz-module-07
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 7: End-to-End Project](/course-wiki/llmz-module-07/) › Evaluating RAG
 
@@ -212,3 +213,4 @@ results for most questions.
 
 - [Video](https://www.youtube.com/watch?v=lxpW2mR7dGk&list=PL3MmuxUbc_hIB4fSqLy_0AfTjVLpgjV3R)
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/07-project-example/03-evaluating-rag.md)
+{% endraw %}

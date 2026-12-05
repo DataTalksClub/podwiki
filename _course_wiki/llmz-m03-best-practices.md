@@ -4,6 +4,7 @@ summary: "| Scenario | Use This | Why | |----------|----------|-----| | Creating
 related_course:
   - llmz-module-03
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 3: Orchestration](/course-wiki/llmz-module-03/) › Best Practices
 
@@ -166,3 +167,4 @@ Before deploying AI workflows to production:
 ## Sources
 
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/03-orchestration/08-best-practices.md)
+{% endraw %}

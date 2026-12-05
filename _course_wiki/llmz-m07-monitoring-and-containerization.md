@@ -4,6 +4,7 @@ summary: "<a href='https://www.youtube.com/watch?v=nQda9etJWW8&list=PL3MmuxUbc_h
 related_course:
   - llmz-module-07
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 7: End-to-End Project](/course-wiki/llmz-module-07/) › Monitoring and Containerization
 
@@ -233,3 +234,4 @@ def init_db():
 
 - [Video](https://www.youtube.com/watch?v=nQda9etJWW8&list=PL3MmuxUbc_hIB4fSqLy_0AfTjVLpgjV3R)
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/07-project-example/05-monitoring.md)
+{% endraw %}

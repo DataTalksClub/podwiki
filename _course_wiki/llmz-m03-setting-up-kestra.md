@@ -4,6 +4,7 @@ summary: "--- video_url: 'https://www.youtube.com/watch?v=ghkf93rfb2w&list=PL3Mm
 related_course:
   - llmz-module-03
 ---
+{% raw %}
 
 [LLM Zoomcamp](/course-wiki/llm-zoomcamp/) › [Module 3: Orchestration](/course-wiki/llmz-module-03/) › Setting up Kestra
 
@@ -167,3 +168,4 @@ Alternatively, copy-paste the flow YAML directly into Kestra's UI.
 
 - [Video](https://www.youtube.com/watch?v=ghkf93rfb2w&list=PL3MmuxUbc_hLZFNgSad56pDBKK8KO0XIv)
 - [Lesson file](https://github.com/llm-zoomcamp/blob/main/llm-zoomcamp/cohorts/2026/03-orchestration/03-setup.md)
+{% endraw %}
