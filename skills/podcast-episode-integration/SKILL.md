@@ -19,11 +19,11 @@ canonical procedure—read them before editing:
 
 ## Source and queue
 
-The sibling `../datatalksclub.github.io/_podcast/` directory is source truth and
-is read-only from this repository. Only public episode files are eligible:
-ignore `README.md`, templates, and every source filename beginning with `_`.
-Never create a summary, person appearance, citation, graph node, or search entry
-for an excluded source file.
+The sibling `../content/podcasts/` checkout of the DataTalksClub/content repo
+is source truth and is read-only from this repository: one `sNN/eMM.yaml`
+record and one `sNN/eMM-transcript.yaml` transcript per episode. Pull it before
+syncing. Only published episode records are eligible; never create a summary,
+person appearance, citation, graph node, or search entry for anything else.
 
 Refresh the local source layers before triage:
 

@@ -27,7 +27,7 @@ the claim instead.
 
 When the source episode is known, public content pages should link to the
 canonical episode:
-`https://datatalks.club/podcast/<source-file-slug>.html`. Use
+`https://datatalks.club/podcast/<slug>.html`. Use
 `https://datatalks.club/podcast.html` only when the specific episode slug is not
 known yet.
 
@@ -38,7 +38,7 @@ guest or author actually shared with us. Every claim on a public page must trace
 to one of three sources:
 
 1. The DataTalks.Club **podcast archive** — what a guest said in an interview
-   (`../datatalksclub.github.io/_podcast`, summarized in `_podcast_summaries/`).
+   (`../content/podcasts`, summarized in `_podcast_summaries/`).
 2. **Books** — what a book author shared in a podcast interview, or the
    `_books/` summaries we already hold. Use only the ideas the author actually
    discussed; do not extract new material from the book itself.
@@ -170,7 +170,7 @@ podcast-grounded synthesis when the topic becomes important enough to cover.
 
 Podcast summaries live in `_podcast_summaries/`. They are not public podcast
 pages and must not copy full transcripts. Their job is to help future agents decide
-whether to open the original source episode in `../datatalksclub.github.io`.
+whether to open the original source episode in `../content/podcasts`.
 They also provide source metadata for graph/search. Public wiki citations should
 resolve to the canonical DataTalks.Club episode URL.
 
@@ -183,8 +183,8 @@ Required structure:
 - source pointers back to `https://datatalks.club/podcast/<slug>.html` and source files
 
 Generate or refresh these source-derived podcast records with
-`python scripts/sync_podcast_pages.py`. The source of truth is still
-`../datatalksclub.github.io/_podcast`.
+`python scripts/sync_podcast_pages.py`. The source of truth is the
+DataTalksClub/content repo's `podcasts/` folder (`../content/podcasts`).
 
 Before topic writeups, run `make sources`. This extracts podcast episodes,
 people, chapter summaries, topic candidates, `artifacts/podcast/source-index.json`,
