@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Practical Skills for Data Professionals in SaaS: Bridging the Gap between Data and Business"
-source_episode: "datatalksclub.github.io/_podcast/data-professionals-business-skills-in-saas.md"
+source_episode: "content/podcasts/s12/e02.yaml"
 source_url: "https://datatalks.club/podcast/data-professionals-business-skills-in-saas.html"
 season: 12
 episode: 2
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/business-skills-for-data-profe
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-professionals-business-skills-in-saas.md`
+- `content/podcasts/s12/e02.yaml`

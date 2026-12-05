@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building an AI Platform: Memory, Tools, Guardrails, Observability & Shipping a Production Agent"
-source_episode: "datatalksclub.github.io/_podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.md"
+source_episode: "content/podcasts/s25/e07.yaml"
 source_url: "https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html"
 season: 25
 episode: 7
@@ -10,6 +10,7 @@ topics: ["orchestration"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=T1R-IfYrRFY"
 spotify_url: "https://open.spotify.com/episode/6KBRD5TGLggGuPFvvXGPyR"
+apple_url: "https://podcasts.apple.com/us/podcast/ai-platform-memory-tools-guardrails-observability-shipping/id1541710331?i=1000796698970"
 ---
 
 # Episode: Building an AI Platform: Memory, Tools, Guardrails, Observability & Shipping a Production Agent
@@ -19,6 +20,7 @@ spotify_url: "https://open.spotify.com/episode/6KBRD5TGLggGuPFvvXGPyR"
 - [DataTalks.Club episode](https://datatalks.club/podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.html)
 - [Watch on YouTube](https://www.youtube.com/watch?v=T1R-IfYrRFY)
 - [Listen on Spotify](https://open.spotify.com/episode/6KBRD5TGLggGuPFvvXGPyR)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/ai-platform-memory-tools-guardrails-observability-shipping/id1541710331?i=1000796698970)
 
 ## People
 
@@ -51,4 +53,4 @@ spotify_url: "https://open.spotify.com/episode/6KBRD5TGLggGuPFvvXGPyR"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e07-building-ai-platform-memory-tools-guardrails-observability-production-agent.md`
+- `content/podcasts/s25/e07.yaml`

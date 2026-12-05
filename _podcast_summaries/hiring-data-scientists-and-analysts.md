@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Hiring Data Scientists & Analysts: Talent Pipelines, Job Specs, CV Screening & Salary Tips"
-source_episode: "datatalksclub.github.io/_podcast/hiring-data-scientists-and-analysts.md"
+source_episode: "content/podcasts/s07/e02.yaml"
 source_url: "https://datatalks.club/podcast/hiring-data-scientists-and-analysts.html"
 season: 7
 episode: 2
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/recruiting-data-professionals-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/hiring-data-scientists-and-analysts.md`
+- `content/podcasts/s07/e02.yaml`

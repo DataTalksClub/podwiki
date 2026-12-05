@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build a Data-Led Growth Stack: Event Tracking, Tracking Plans & Reverse ETL"
-source_episode: "datatalksclub.github.io/_podcast/data-led-growth-event-tracking-and-reverse-etl.md"
+source_episode: "content/podcasts/s03/e08.yaml"
 source_url: "https://datatalks.club/podcast/data-led-growth-event-tracking-and-reverse-etl.html"
 season: 3
 episode: 8
@@ -56,10 +56,10 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-led-profession
 - 28:52 - [Data warehousing & transformation: warehouses, DBT and BI analysis](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=1732)
 - 30:03 - [Data activation: sending event data to support, sales and engagement tools](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=1803)
 - 33:41 - [Data collection platforms: Segment, RudderStack, MetaRouter, Freshpaint](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2021)
-- 35:27 - [Warehouse-centric analytics: Snowflake, BigQuery, Redshift & warehouse-first](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2127)
+- 35:27 - [Warehouse-centric analytics: Snowflake, BigQuery, Redshift & warehouse-first tools](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2127)
 - 37:25 - [Reverse ETL / operational analytics: Census, HighTouch, Grouparoo](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2245)
 - 38:20 - [Customer Data Platforms (CDP): all-in-one trade-offs for marketers](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2300)
-- 41:30 - [Modern data stack for growth: CDI, product analytics, warehouse & reverse](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2490)
+- 41:30 - [Modern data stack for growth: CDI, product analytics, warehouse & reverse ETL](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2490)
 - 43:50 - [Buy vs. build: cost, maintenance and open-source alternatives](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2630)
 - 46:13 - [Team composition: data engineer, analyst, analytics engineer & product ops](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=2773)
 - 51:40 - [Data democratization: data literacy, documentation & self-serve analytics](https://www.youtube.com/watch?v=8v5KpHWgyYw&t=3100)
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-led-profession
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-led-growth-event-tracking-and-reverse-etl.md`
+- `content/podcasts/s03/e08.yaml`

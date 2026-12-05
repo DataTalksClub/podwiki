@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Biology to ML: Build a Data Science Portfolio with Open-Source, Computer Vision & Transformers"
-source_episode: "datatalksclub.github.io/_podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.md"
+source_episode: "content/podcasts/s19/e07.yaml"
 source_url: "https://datatalks.club/podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.html"
 season: 19
 episode: 7
@@ -43,7 +43,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/career-advice-learning-and-fea
 
 ## Chapter Headers
 
-- 0:00 - [Episode Introduction: Continuous Learning in Data Science (guest Isabella](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=0)
+- 0:00 - [Episode Introduction: Continuous Learning in Data Science (guest Isabella Bicalho)](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=0)
 - 7:01 - [Career Overview: Transition from Biology to Machine Learning](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=421)
 - 8:29 - [Statistics as Gateway to Machine Learning; Progression to Transformers](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=509)
 - 9:14 - [Education: University of Maranhão and University of Marseille](https://www.youtube.com/watch?v=GifY8Zn-pnU&t=554)
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/career-advice-learning-and-fea
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-biology-to-machine-learning-data-science-portfolio-open-source-computer-vision-transformers.md`
+- `content/podcasts/s19/e07.yaml`

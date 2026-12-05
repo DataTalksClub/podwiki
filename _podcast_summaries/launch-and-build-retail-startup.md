@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build a Grocery Retail OS to Cut Supermarket Food Waste & Scale Your Startup"
-source_episode: "datatalksclub.github.io/_podcast/launch-and-build-retail-startup.md"
+source_episode: "content/podcasts/s04/e07.yaml"
 source_url: "https://datatalks.club/podcast/launch-and-build-retail-startup.html"
 season: 4
 episode: 7
@@ -63,7 +63,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/launching-a-startup-from-idea-
 - 43:47 - [Hiring Strategy: First Hires, Freelancers, Delegation, and Remote Talent](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=2627)
 - 48:52 - [Product Roadmap: Scaling to a Grocery Retail OS and Supply-Chain Expansion](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=2932)
 - 50:14 - [Forecasting & Just-in-Time Supply Chain: Reducing Waste and Inventory](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3014)
-- 53:09 - [Tech Infrastructure Lesson: Kubeflow Challenges and Choosing Managed Cloud](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3189)
+- 53:09 - [Tech Infrastructure Lesson: Kubeflow Challenges and Choosing Managed Cloud (GCP)](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3189)
 - 55:51 - [Startup Advice: Resilience, Focus, and Emotional Intelligence](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3351)
 - 57:09 - [Hiring Criteria: Prioritizing Motivation and Behavior Over Skills](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3429)
 - 59:14 - [Sustaining Motivation: Mission-Driven Work on Food Waste and Climate](https://www.youtube.com/watch?v=s-w8_GDgIlU&t=3554)
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/launching-a-startup-from-idea-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/launch-and-build-retail-startup.md`
+- `content/podcasts/s04/e07.yaml`

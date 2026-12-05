@@ -1,10 +1,10 @@
 ---
 layout: podcast_summary
 title: "Data Science Interview Guide: CV Optimization, Take-Home Projects, Mock Interviews & Negotiation"
-source_episode: "datatalksclub.github.io/_podcast/data-science-interview-and-cv-guide.md"
+source_episode: "content/podcasts/s03/e05.yaml"
 source_url: "https://datatalks.club/podcast/data-science-interview-and-cv-guide.html"
 season: 3
-episode: 4
+episode: 5
 guests: ["olegnovikov"]
 topics: ["data science", "software engineering", "machine learning", "career growth", "career transition", "job search"]
 summary_status: source-index
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/what-i-learned-after-interview
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-interview-and-cv-guide.md`
+- `content/podcasts/s03/e05.yaml`

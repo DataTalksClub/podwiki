@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Mesh Implementation: Build Decentralized Data Products, Contracts & Federated Governance"
-source_episode: "datatalksclub.github.io/_podcast/data-mesh-architecture-decentralized-data-products.md"
+source_episode: "content/podcasts/s10/e06.yaml"
 source_url: "https://datatalks.club/podcast/data-mesh-architecture-decentralized-data-products.html"
 season: 10
 episode: 6
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-mesh-101-zhamak-dehghani/
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-mesh-architecture-decentralized-data-products.md`
+- `content/podcasts/s10/e06.yaml`

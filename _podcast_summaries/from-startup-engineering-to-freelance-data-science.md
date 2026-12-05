@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Freelance Data Scientist Playbook: MLOps, Model Monitoring, Upwork & Startup Skills"
-source_episode: "datatalksclub.github.io/_podcast/from-startup-engineering-to-freelance-data-science.md"
+source_episode: "content/podcasts/s14/e05.yaml"
 source_url: "https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html"
 season: 14
 episode: 5
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/lessons-learned-from-freelanci
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-startup-engineering-to-freelance-data-science.md`
+- `content/podcasts/s14/e05.yaml`

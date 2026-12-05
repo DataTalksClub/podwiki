@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Data Products at Scale: Intake, A/B Testing, and MLOps in a Marketing Organization"
-source_episode: "datatalksclub.github.io/_podcast/building-data-products-lead-data-scientist.md"
+source_episode: "content/podcasts/s16/e03.yaml"
 source_url: "https://datatalks.club/podcast/building-data-products-lead-data-scientist.html"
 season: 16
 episode: 3
@@ -49,14 +49,14 @@ apple_url: "https://podcasts.apple.com/us/podcast/collaborative-data-science-in-
 - 8:32 - [Stakeholder collaboration: weekly embedded meetings and observation](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=512)
 - 11:15 - [Business domain knowledge: PPC, SEO, keywords and conversion optimization](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=675)
 - 14:00 - [Operating model for data products: four-phase funnel and accountability](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=840)
-- 15:23 - [Project intake & prioritization: "single front door" and cross-functional](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=923)
+- 15:23 - [Project intake & prioritization: "single front door" and cross-functional kickoff](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=923)
 - 17:37 - [Definition of Done: template, KPIs, success criteria and fail‑fast checks](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1057)
 - 20:54 - [Inception & EDA: data access, GDPR considerations and feasibility assessment](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1254)
 - 21:12 - [Data science vs analytics: choosing technical approach and leads](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1272)
 - 22:48 - [Research & development: modeling work, sprint planning and Kanban usage](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1368)
-- 25:17 - [Pilot & A/B testing: validating models against baseline KPIs and feedback](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1517)
+- 25:17 - [Pilot & A/B testing: validating models against baseline KPIs and feedback loops](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1517)
 - 27:25 - [Production rollout: spectrum of production and evolving MLOps capabilities](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1645)
-- 28:18 - [Organizational structure: domain-focused lead data scientists (scheduling,](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1698)
+- 28:18 - [Organizational structure: domain-focused lead data scientists (scheduling, ops, pricing)](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1698)
 - 30:21 - [Handling uncertainty in ML: MVPs, estimation practices and Kanban preference](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=1821)
 - 35:38 - [Sprint cadence: planning, stand-ups, bi‑weekly demos and stakeholder demos](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=2138)
 - 38:17 - [Estimation techniques: T-shirt sizing, Planning Poker and Fibonacci points](https://www.youtube.com/watch?v=1pExOVuCF8Q&t=2297)
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/collaborative-data-science-in-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-data-products-lead-data-scientist.md`
+- `content/podcasts/s16/e03.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Product Analytics & A/B Testing: Causality, Metrics, Power Analysis, A/A Tests"
-source_episode: "datatalksclub.github.io/_podcast/ab-testing-and-product-experimentation.md"
+source_episode: "content/podcasts/s07/e06.yaml"
 source_url: "https://datatalks.club/podcast/ab-testing-and-product-experimentation.html"
 season: 7
 episode: 6
@@ -63,4 +63,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/a-b-testing-jakob-graff/id1541
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ab-testing-and-product-experimentation.md`
+- `content/podcasts/s07/e06.yaml`

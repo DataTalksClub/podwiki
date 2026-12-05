@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Learn in Public: Personal Branding & Career Marketing for Developers"
-source_episode: "datatalksclub.github.io/_podcast/developer-personal-brand-learn-in-public.md"
+source_episode: "content/podcasts/s03/e07.yaml"
 source_url: "https://datatalks.club/podcast/developer-personal-brand-learn-in-public.html"
 season: 3
 episode: 7
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-to-market-yourself-without
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/developer-personal-brand-learn-in-public.md`
+- `content/podcasts/s03/e07.yaml`

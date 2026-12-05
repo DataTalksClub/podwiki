@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "AI Engineering: Skill Stack, Agents, LLMOps, and How to Ship AI Products"
-source_episode: "datatalksclub.github.io/_podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.md"
+source_episode: "content/podcasts/s23/e01.yaml"
 source_url: "https://datatalks.club/podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.html"
 season: 23
 episode: 1
@@ -57,4 +57,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-engineering-skill-stack-age
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products.md`
+- `content/podcasts/s23/e01.yaml`

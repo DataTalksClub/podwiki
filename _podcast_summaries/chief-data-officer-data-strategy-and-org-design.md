@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
-title: "Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI"
-source_episode: "datatalksclub.github.io/_podcast/chief-data-officer-data-strategy-and-org-design.md"
+title: "The Chief Data Officer Role: Build Data Strategy, Org Design & AI"
+source_episode: "content/podcasts/s04/e09.yaml"
 source_url: "https://datatalks.club/podcast/chief-data-officer-data-strategy-and-org-design.html"
 season: 4
 episode: 9
@@ -13,7 +13,7 @@ spotify_url: "https://open.spotify.com/episode/64lEB0Wv0a6DfkDi672Ulk"
 apple_url: "https://podcasts.apple.com/us/podcast/chief-data-officer-marco-de-sa/id1541710331?i=1000533326308"
 ---
 
-# Episode: Mastering the Chief Data Officer Role: Build Data Strategy, Org Design & AI
+# Episode: The Chief Data Officer Role: Build Data Strategy, Org Design & AI
 
 ## Source
 
@@ -46,12 +46,12 @@ apple_url: "https://podcasts.apple.com/us/podcast/chief-data-officer-marco-de-sa
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=IdaZOD46FEw&t=0)
-- 1:18 - [Guest Overview: Marco''s Career & Roles](https://www.youtube.com/watch?v=IdaZOD46FEw&t=78)
+- 1:18 - [Guest Overview: Marco's Career & Roles](https://www.youtube.com/watch?v=IdaZOD46FEw&t=78)
 - 3:23 - [Industry Experience: Yahoo, Facebook, Twitter, Spotify](https://www.youtube.com/watch?v=IdaZOD46FEw&t=203)
 - 5:41 - [Transition to OLX Group and CDO Appointment](https://www.youtube.com/watch?v=IdaZOD46FEw&t=341)
 - 6:08 - [Chief Data Officer Scope: Data Strategy, Governance, AI](https://www.youtube.com/watch?v=IdaZOD46FEw&t=368)
 - 7:17 - [Traditional Responsibilities vs Modern CDO Expectations](https://www.youtube.com/watch?v=IdaZOD46FEw&t=437)
-- 10:19 - [Future-Proofing Data: Collecting for Tomorrow''s Products](https://www.youtube.com/watch?v=IdaZOD46FEw&t=619)
+- 10:19 - [Future-Proofing Data: Collecting for Tomorrow's Products](https://www.youtube.com/watch?v=IdaZOD46FEw&t=619)
 - 11:40 - [Delegation and Organisational Design for Data Leadership](https://www.youtube.com/watch?v=IdaZOD46FEw&t=700)
 - 14:24 - [Career Progression: From Head of Data to CDO](https://www.youtube.com/watch?v=IdaZOD46FEw&t=864)
 - 17:37 - [Strategy vs Tactics: Vision, KPIs, and Execution](https://www.youtube.com/watch?v=IdaZOD46FEw&t=1057)
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/chief-data-officer-marco-de-sa
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/chief-data-officer-data-strategy-and-org-design.md`
+- `content/podcasts/s04/e09.yaml`

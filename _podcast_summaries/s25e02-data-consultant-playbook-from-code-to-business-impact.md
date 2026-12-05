@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "The Data Consultant Playbook From Code to Business Impact"
-source_episode: "datatalksclub.github.io/_podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.md"
+source_episode: "content/podcasts/s25/e02.yaml"
 source_url: "https://datatalks.club/podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.html"
 season: 25
 episode: 2
@@ -54,4 +54,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-data-consultant-playbook-f
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e02-data-consultant-playbook-from-code-to-business-impact.md`
+- `content/podcasts/s25/e02.yaml`

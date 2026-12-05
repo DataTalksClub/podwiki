@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Developer to Startup Founder: Building a Career Through Open Source"
-source_episode: "datatalksclub.github.io/_podcast/open-source-turned-into-career-and-startup-creation.md"
+source_episode: "content/podcasts/s09/e08.yaml"
 source_url: "https://datatalks.club/podcast/open-source-turned-into-career-and-startup-creation.html"
 season: 9
 episode: 8
@@ -67,4 +67,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/designing-a-data-science-organ
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/open-source-turned-into-career-and-startup-creation.md`
+- `content/podcasts/s09/e08.yaml`

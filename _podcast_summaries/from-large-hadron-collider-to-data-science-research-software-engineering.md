@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Collider Physics to Data Science: Research Software Engineering, Interview Prep & Mentorship"
-source_episode: "datatalksclub.github.io/_podcast/from-large-hadron-collider-to-data-science-research-software-engineering.md"
+source_episode: "content/podcasts/s19/e05.yaml"
 source_url: "https://datatalks.club/podcast/from-large-hadron-collider-to-data-science-research-software-engineering.html"
 season: 19
 episode: 5
@@ -74,4 +74,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/large-hadron-collider-and-ment
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-large-hadron-collider-to-data-science-research-software-engineering.md`
+- `content/podcasts/s19/e05.yaml`

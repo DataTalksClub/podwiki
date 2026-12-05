@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Running a Company on a Multi Agent Dispatch System"
-source_episode: "datatalksclub.github.io/_podcast/s25e03-running-company-on-multi-agent-dispatch-system.md"
+source_episode: "content/podcasts/s25/e03.yaml"
 source_url: "https://datatalks.club/podcast/s25e03-running-company-on-multi-agent-dispatch-system.html"
 season: 25
 episode: 3
@@ -52,4 +52,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/running-a-company-on-a-multi-a
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e03-running-company-on-multi-agent-dispatch-system.md`
+- `content/podcasts/s25/e03.yaml`

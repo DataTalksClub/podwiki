@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build Data Governance in the Cloud: Classification, Catalogs, Policies & ROI"
-source_episode: "datatalksclub.github.io/_podcast/cloud-data-governance.md"
+source_episode: "content/podcasts/s03/e10.yaml"
 source_url: "https://datatalks.club/podcast/cloud-data-governance.html"
 season: 3
 episode: 10
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-governance-jessi-ashdown-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/cloud-data-governance.md`
+- `content/podcasts/s03/e10.yaml`

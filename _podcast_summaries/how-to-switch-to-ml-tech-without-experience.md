@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Switch to Tech: Community Meetups, Open Source Fellowships & Landing an Ecosia Internship"
-source_episode: "datatalksclub.github.io/_podcast/how-to-switch-to-ml-tech-without-experience.md"
+source_episode: "content/podcasts/s08/e07.yaml"
 source_url: "https://datatalks.club/podcast/how-to-switch-to-ml-tech-without-experience.html"
 season: 8
 episode: 7
@@ -60,7 +60,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-roasting-coffee-to-backen
 - 38:03 - [Hybrid Events & Outreach: Remote Reach vs. In-Person Help](https://www.youtube.com/watch?v=BKqmNdxsBko&t=2283)
 - 40:51 - [Organizing Benefits: Networking, Company Access & Management Skills](https://www.youtube.com/watch?v=BKqmNdxsBko&t=2451)
 - 42:54 - [Public Speaking: Start Small, Dry Runs & Crafting a Personal Edge](https://www.youtube.com/watch?v=BKqmNdxsBko&t=2574)
-- 46:51 - [Handling Q&A: Graceful "I Don''t Know" & Turning Questions into Learning](https://www.youtube.com/watch?v=BKqmNdxsBko&t=2811)
+- 46:51 - [Handling Q&A: Graceful "I Don't Know" & Turning Questions into Learning](https://www.youtube.com/watch?v=BKqmNdxsBko&t=2811)
 - 50:32 - [Speaking ROI: Visibility, Networking & Career Opportunities](https://www.youtube.com/watch?v=BKqmNdxsBko&t=3032)
 - 55:36 - [Ecosia Overview: Green Search Engine, Tree-Planting Mission & Backend (Go)](https://www.youtube.com/watch?v=BKqmNdxsBko&t=3336)
 - 58:10 - [Diversity Challenges: Gender, Privilege & Inclusion in Tech](https://www.youtube.com/watch?v=BKqmNdxsBko&t=3490)
@@ -68,4 +68,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-roasting-coffee-to-backen
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/how-to-switch-to-ml-tech-without-experience.md`
+- `content/podcasts/s08/e07.yaml`

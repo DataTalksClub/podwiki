@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data-Centric AI: Improve Label Quality & Edit Datasets to Boost Model Performance"
-source_episode: "datatalksclub.github.io/_podcast/data-centric-ai.md"
+source_episode: "content/podcasts/s12/e03.yaml"
 source_url: "https://datatalks.club/podcast/data-centric-ai.html"
 season: 12
 episode: 3
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/data-centric-ai-marysia-winkel
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-centric-ai.md`
+- `content/podcasts/s12/e03.yaml`

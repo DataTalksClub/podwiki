@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building a Sustainable Data Freelancing Career: Market Validation, Client Acquisition & Strategic Positioning"
-source_episode: "datatalksclub.github.io/_podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.md"
+source_episode: "content/podcasts/s20/e09.yaml"
 source_url: "https://datatalks.club/podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.html"
 season: 20
 episode: 9
@@ -63,4 +63,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/can-you-quit-your-job-and-stil
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-freelancing-career-strategy-market-demand-and-client-acquisition.md`
+- `content/podcasts/s20/e09.yaml`

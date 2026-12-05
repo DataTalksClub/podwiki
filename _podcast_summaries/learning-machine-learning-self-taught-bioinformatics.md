@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Teach Yourself Bioinformatics & ML: Project-First Learning, Resources, and MLOps"
-source_episode: "datatalksclub.github.io/_podcast/learning-machine-learning-self-taught-bioinformatics.md"
+source_episode: "content/podcasts/s13/e07.yaml"
 source_url: "https://datatalks.club/podcast/learning-machine-learning-self-taught-bioinformatics.html"
 season: 13
 episode: 7
@@ -42,7 +42,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/mastering-self-learning-in-mac
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=0)
-- 1:14 - [Guest Overview: Aaisha - self-taught bioinformatician, ML engineer, scientific](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=74)
+- 1:14 - [Guest Overview: Aaisha - self-taught bioinformatician, ML engineer, scientific illustrator](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=74)
 - 2:17 - [Early Learning & Homeschooling: Python, web development, and flexible study](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=137)
 - 8:33 - [Choosing What to Learn: prioritization, filtering, and avoiding FOMO](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=513)
 - 9:21 - [Open Curricula: OSSU pathway for bioinformatics](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=561)
@@ -56,7 +56,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/mastering-self-learning-in-mac
 - 28:38 - [ML Zoomcamp Experience: why the course appealed and structure](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=1718)
 - 31:05 - [Zoomcamp Projects: frog toxicity capstone and landscape classifier](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=1865)
 - 35:56 - [Bioinformatics Motivation: research interest meeting practical tech](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2156)
-- 36:55 - [Deadlines & Productivity Tactics: self-imposed deadlines and sticky-note](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2215)
+- 36:55 - [Deadlines & Productivity Tactics: self-imposed deadlines and sticky-note hacks](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2215)
 - 42:02 - [Study Habits: note-taking, time tracking, and personal workflow](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2522)
 - 43:50 - [Drawbacks of Independent Study: discipline risks and curriculum gaps](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2630)
 - 45:40 - [Community Learning: study groups, Slack, and teaching-to-learn](https://www.youtube.com/watch?v=Kc3Puh3UCRQ&t=2740)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/mastering-self-learning-in-mac
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/learning-machine-learning-self-taught-bioinformatics.md`
+- `content/podcasts/s13/e07.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Ace Data Interviews: Behavioral STARs, Case Strategy, Portfolios & Cold Emails"
-source_episode: "datatalksclub.github.io/_podcast/data-interview-behavioral-and-portfolio-prep-guide.md"
+source_episode: "content/podcasts/s06/e02.yaml"
 source_url: "https://datatalks.club/podcast/data-interview-behavioral-and-portfolio-prep-guide.html"
 season: 6
 episode: 2
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ace-non-technical-data-science
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-interview-behavioral-and-portfolio-prep-guide.md`
+- `content/podcasts/s06/e02.yaml`

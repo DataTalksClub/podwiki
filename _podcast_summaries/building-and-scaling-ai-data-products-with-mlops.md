@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Build & Scale Data Products for AI: Roadmaps, MLOps, Customer Research & Metrics"
-source_episode: "datatalksclub.github.io/_podcast/building-and-scaling-ai-data-products-with-mlops.md"
+source_episode: "content/podcasts/s07/e03.yaml"
 source_url: "https://datatalks.club/podcast/building-and-scaling-ai-data-products-with-mlops.html"
 season: 7
 episode: 3
@@ -64,4 +64,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/product-management-essentials-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-and-scaling-ai-data-products-with-mlops.md`
+- `content/podcasts/s07/e03.yaml`

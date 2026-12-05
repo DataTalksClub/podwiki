@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "AI for Ecology, Biodiversity, and Conservation: Computer Vision, Remote Sensing and Citizen Science"
-source_episode: "datatalksclub.github.io/_podcast/ai-for-ecology-biodiversity-and-conservation.md"
+source_episode: "content/podcasts/s18/e03.yaml"
 source_url: "https://datatalks.club/podcast/ai-for-ecology-biodiversity-and-conservation.html"
 season: 18
 episode: 3
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-for-ecology-biodiversity-an
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/ai-for-ecology-biodiversity-and-conservation.md`
+- `content/podcasts/s18/e03.yaml`

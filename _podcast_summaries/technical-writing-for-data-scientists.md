@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Master Technical Writing: 7-Day Workflow to Accelerate Your Data Science Career"
-source_episode: "datatalksclub.github.io/_podcast/technical-writing-for-data-scientists.md"
+source_episode: "content/podcasts/s02/e01.yaml"
 source_url: "https://datatalks.club/podcast/technical-writing-for-data-scientists.html"
 season: 2
 episode: 1
@@ -61,4 +61,4 @@ youtube_url: "https://www.youtube.com/watch?v=vXWGd7olv3c"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/technical-writing-for-data-scientists.md`
+- `content/podcasts/s02/e01.yaml`

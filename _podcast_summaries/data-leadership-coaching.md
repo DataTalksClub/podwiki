@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Leadership Coaching: Transition to Manager, Stakeholder Skills and Team Impact"
-source_episode: "datatalksclub.github.io/_podcast/data-leadership-coaching.md"
+source_episode: "content/podcasts/s18/e01.yaml"
 source_url: "https://datatalks.club/podcast/data-leadership-coaching.html"
 season: 18
 episode: 1
@@ -63,12 +63,12 @@ apple_url: "https://podcasts.apple.com/us/podcast/inclusive-data-leadership-coac
 - 36:14 - [Self-Promotion vs. Bragging: CV culture and owning achievements](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2174)
 - 38:33 - [Personal Retrospectives: Tracking wins and the two-year rule for topics](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2313)
 - 43:38 - [Communication Overhead: Behind-the-scenes work for models and open source](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2618)
-- 46:00 - [Influencing Without Authority: Speaking different work languages & active](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2760)
-- 49:20 - [Stakeholder Framing: Connecting projects to what''s important for others](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2960)
+- 46:00 - [Influencing Without Authority: Speaking different work languages & active listening](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2760)
+- 49:20 - [Stakeholder Framing: Connecting projects to what's important for others](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=2960)
 - 50:23 - [Empathy in Practice: Role perspective-taking for better collaboration](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=3023)
 - 53:50 - [Cross-Functional Leadership: Emotional intelligence and people care](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=3230)
-- 54:24 - [Inclusive Leadership: Defining inclusion, avoiding exclusivity, and cultural](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=3264)
+- 54:24 - [Inclusive Leadership: Defining inclusion, avoiding exclusivity, and cultural diversity](https://www.youtube.com/watch?v=Z4vOTgzLkJQ&t=3264)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-leadership-coaching.md`
+- `content/podcasts/s18/e01.yaml`

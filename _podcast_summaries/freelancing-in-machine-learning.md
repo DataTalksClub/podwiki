@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Freelancing in Machine Learning: Pricing, Client Acquisition & Proposals"
-source_episode: "datatalksclub.github.io/_podcast/freelancing-in-machine-learning.md"
+source_episode: "content/podcasts/s04/e08.yaml"
 source_url: "https://datatalks.club/podcast/freelancing-in-machine-learning.html"
 season: 4
 episode: 8
@@ -45,7 +45,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/freelancing-in-machine-learnin
 ## Chapter Headers
 
 - 0:00 - [Episode Introduction & Topic Overview (Freelancing in Machine Learning)](https://www.youtube.com/watch?v=HfF791e0HR8&t=0)
-- 1:59 - [Guest Background - Academic Research to Industry Roles (TU Berlin → Zalando](https://www.youtube.com/watch?v=HfF791e0HR8&t=119)
+- 1:59 - [Guest Background - Academic Research to Industry Roles (TU Berlin → Zalando → GetYourGuide)](https://www.youtube.com/watch?v=HfF791e0HR8&t=119)
 - 6:13 - [Consulting Scope - Advising on ML Production, Infrastructure, and Teams](https://www.youtube.com/watch?v=HfF791e0HR8&t=373)
 - 7:53 - [Freelance Launch - First Clients and Early Momentum](https://www.youtube.com/watch?v=HfF791e0HR8&t=473)
 - 8:47 - [Client Lead Sources - Network, Referrals, and Direct Outreach](https://www.youtube.com/watch?v=HfF791e0HR8&t=527)
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/freelancing-in-machine-learnin
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/freelancing-in-machine-learning.md`
+- `content/podcasts/s04/e08.yaml`

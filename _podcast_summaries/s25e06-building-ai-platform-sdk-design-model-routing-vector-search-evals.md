@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building an AI Platform: SDK Design, Model Routing, Vector Search & Evals"
-source_episode: "datatalksclub.github.io/_podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.md"
+source_episode: "content/podcasts/s25/e06.yaml"
 source_url: "https://datatalks.club/podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.html"
 season: 25
 episode: 6
@@ -54,4 +54,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-an-ai-platform-sdk-de
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e06-building-ai-platform-sdk-design-model-routing-vector-search-evals.md`
+- `content/podcasts/s25/e06.yaml`

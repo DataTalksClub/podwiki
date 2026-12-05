@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Tech Job Search Strategy: Portfolio Projects, Resume Tips and Networking"
-source_episode: "datatalksclub.github.io/_podcast/job-search-strategy-in-tech-projects-skills-cv-networking.md"
+source_episode: "content/podcasts/s17/e06.yaml"
 source_url: "https://datatalks.club/podcast/job-search-strategy-in-tech-projects-skills-cv-networking.html"
 season: 17
 episode: 6
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/accelerating-the-job-hunt-for-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/job-search-strategy-in-tech-projects-skills-cv-networking.md`
+- `content/podcasts/s17/e06.yaml`

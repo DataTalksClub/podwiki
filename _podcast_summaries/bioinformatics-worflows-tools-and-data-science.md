@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Bioinformatics Workflows in Practice: Sequencing, Metagenomics, and Open-Source Tools"
-source_episode: "datatalksclub.github.io/_podcast/bioinformatics-worflows-tools-and-data-science.md"
+source_episode: "content/podcasts/s22/e03.yaml"
 source_url: "https://datatalks.club/podcast/bioinformatics-worflows-tools-and-data-science.html"
 season: 22
 episode: 3
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-biotechnology-to-bioinfor
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/bioinformatics-worflows-tools-and-data-science.md`
+- `content/podcasts/s22/e03.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Software Engineer to VP of Machine Learning: Stakeholder Buy-In, Rapid POCs and Full-Stack Skills"
-source_episode: "datatalksclub.github.io/_podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.md"
+source_episode: "content/podcasts/s16/e06.yaml"
 source_url: "https://datatalks.club/podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.html"
 season: 16
 episode: 6
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-unwritten-rules-for-succes
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership.md`
+- `content/podcasts/s16/e06.yaml`

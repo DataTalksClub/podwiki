@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Lead NLP Teams: Hiring, Production Pipelines, MLOps & LLM Tradeoffs (GPT-3, spaCy)"
-source_episode: "datatalksclub.github.io/_podcast/nlp-team-hiring-and-production-mlops.md"
+source_episode: "content/podcasts/s06/e08.yaml"
 source_url: "https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html"
 season: 6
 episode: 8
@@ -47,7 +47,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/leading-nlp-teams-ivan-bilan/i
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=0)
-- 1:54 - [Episode Overview: Leading NLP Teams & Ivan''s Current Role](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=114)
+- 1:54 - [Episode Overview: Leading NLP Teams & Ivan's Current Role](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=114)
 - 2:55 - [Personio Role: Identity and Access Management Responsibilities](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=175)
 - 4:39 - [Career Origins: From Linguistics to Computational NLP](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=279)
 - 7:22 - [Early Tech Stack: From Perl to Python and Web Scraping](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=442)
@@ -62,15 +62,15 @@ apple_url: "https://podcasts.apple.com/us/podcast/leading-nlp-teams-ivan-bilan/i
 - 28:38 - [Linguists in NLP: Parsing, Information Extraction & Multilingual Needs](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=1718)
 - 30:11 - [When to Hire NLP Specialists: Task Complexity, Data Needs & Feature Engineering](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=1811)
 - 32:21 - [Future of NLP: Library Ecosystem, AutoML & Research Velocity](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=1941)
-- 34:57 - [NLP Pipeline Anatomy: Data Annotation, Task Engineering, Testing, Production](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2097)
+- 34:57 - [NLP Pipeline Anatomy: Data Annotation, Task Engineering, Testing, Production & Observability](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2097)
 - 38:55 - [Large Language Models & Prompting: GPT-3 Capabilities and Simplification](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2335)
 - 43:05 - [GPT-3 Limitations: Cost, Control, Bias & Privacy Risks](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2585)
 - 46:10 - [GPT-3 vs In-house Pipelines: MVP Strategy, Control & Open-Source Alternatives](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2770)
 - 48:39 - [What NLP Really Is: Industry Productization vs Academic Linguistic Research](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=2919)
 - 52:57 - [AI Benchmarking: Human-level Claims, Dataset Limits & Real-world Gaps](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=3177)
-- 53:45 - [Machine Translation State: Google Translate, DeepL, Data Coverage & Language](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=3225)
-- 58:08 - [NLP Pandect & Related Projects: GitHub Resources for NLP, Microservices &](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=3488)
+- 53:45 - [Machine Translation State: Google Translate, DeepL, Data Coverage & Language Pairs](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=3225)
+- 58:08 - [NLP Pandect & Related Projects: GitHub Resources for NLP, Microservices & Engineering Managers](https://www.youtube.com/watch?v=RJEf6mzxh1w&t=3488)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/nlp-team-hiring-and-production-mlops.md`
+- `content/podcasts/s06/e08.yaml`

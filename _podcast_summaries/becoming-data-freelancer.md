@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Becoming a Data Freelancer: Pricing, Client Acquisition and Contract Strategy"
-source_episode: "datatalksclub.github.io/_podcast/becoming-data-freelancer.md"
+source_episode: "content/podcasts/s16/e09.yaml"
 source_url: "https://datatalks.club/podcast/becoming-data-freelancer.html"
 season: 16
 episode: 9
@@ -48,7 +48,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/become-a-data-freelancer-dimit
 - 2:20 - [Career Path: From Marketing to Data](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=140)
 - 3:04 - [Startup Experience: Translation, SQL & User Analysis](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=184)
 - 5:43 - [Corporate Analytics: Hewlett Packard Sales BI & KPIs](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=343)
-- 7:38 - [Education & Transition: UCL Master''s to Data Scientist](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=458)
+- 7:38 - [Education & Transition: UCL Master's to Data Scientist](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=458)
 - 9:08 - [Consulting Exposure: Google Partner & Consulting Foundations](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=548)
 - 11:25 - [Motivation to Freelance: Frustration, Freedom & Purpose](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=685)
 - 13:29 - [Making the Leap: Resignation, Outreach & Early Leads](https://www.youtube.com/watch?v=R_EnSa9aZtE&t=809)
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/become-a-data-freelancer-dimit
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/becoming-data-freelancer.md`
+- `content/podcasts/s16/e09.yaml`

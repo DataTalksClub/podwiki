@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
-title: "Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines"
-source_episode: "datatalksclub.github.io/_podcast/dataops-automation-and-reliable-data-pipelines.md"
+title: "DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines"
+source_episode: "content/podcasts/s08/e05.yaml"
 source_url: "https://datatalks.club/podcast/dataops-automation-and-reliable-data-pipelines.html"
 season: 8
 episode: 5
@@ -13,7 +13,7 @@ spotify_url: "https://open.spotify.com/episode/2PcBsHslUVnjXFhC9hv6zk"
 apple_url: "https://podcasts.apple.com/us/podcast/storytime-for-dataops-christopher-bergh/id1541710331?i=1000558399936"
 ---
 
-# Episode: Mastering DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines
+# Episode: DataOps: Automation, Observability & CI/CD for Reliable Data Pipelines
 
 ## Source
 
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/storytime-for-dataops-christop
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/dataops-automation-and-reliable-data-pipelines.md`
+- `content/podcasts/s08/e05.yaml`

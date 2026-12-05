@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Data Freelancer to Startup: Open-Source Products and Bottom-Up Adoption"
-source_episode: "datatalksclub.github.io/_podcast/from-data-freelancer-to-startup-open-source-products.md"
+source_episode: "content/podcasts/s17/e01.yaml"
 source_url: "https://datatalks.club/podcast/from-data-freelancer-to-startup-open-source-products.html"
 season: 17
 episode: 1
@@ -77,4 +77,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-entrepreneurship-journey-f
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-data-freelancer-to-startup-open-source-products.md`
+- `content/podcasts/s17/e01.yaml`

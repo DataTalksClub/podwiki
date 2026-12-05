@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Scale Data Engineering Teams: Build Self-Service Data Platforms, Hire Senior Engineers & Use Kafka"
-source_episode: "datatalksclub.github.io/_podcast/scaling-data-engineering-teams-self-service-platforms.md"
+source_episode: "content/podcasts/s10/e05.yaml"
 source_url: "https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html"
 season: 10
 episode: 5
@@ -69,4 +69,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/growing-data-engineering-team-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/scaling-data-engineering-teams-self-service-platforms.md`
+- `content/podcasts/s10/e05.yaml`

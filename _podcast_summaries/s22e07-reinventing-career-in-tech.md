@@ -1,12 +1,12 @@
 ---
 layout: podcast_summary
 title: "Reinventing a Career in Tech"
-source_episode: "datatalksclub.github.io/_podcast/s22e07-reinventing-career-in-tech.md"
+source_episode: "content/podcasts/s22/e07.yaml"
 source_url: "https://datatalks.club/podcast/s22e07-reinventing-career-in-tech.html"
 season: 22
 episode: 7
 guests: ["xiahebleinagel"]
-topics: []
+topics: ["data science", "leadership"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=D2rw52SOFfM"
 spotify_url: "https://open.spotify.com/episode/1tscHrL9qePgCbVGIhzqti"
@@ -29,7 +29,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-full-time-mom-to-head-of-
 
 ## Key Concepts
 
-- No explicit topic metadata is available. Use the chapter summary before relying on this episode.
+- data science
+- leadership
 
 ## Agent Summary
 
@@ -54,4 +55,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-full-time-mom-to-head-of-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s22e07-reinventing-career-in-tech.md`
+- `content/podcasts/s22/e07.yaml`

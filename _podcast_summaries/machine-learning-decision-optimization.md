@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Optimize Decisions with ML: Prescriptive & Robust Optimization for Supply Chain and Pricing"
-source_episode: "datatalksclub.github.io/_podcast/machine-learning-decision-optimization.md"
+source_episode: "content/podcasts/s02/e06.yaml"
 source_url: "https://datatalks.club/podcast/machine-learning-decision-optimization.html"
 season: 2
 episode: 6
@@ -65,4 +65,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/translating-ml-predictions-int
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/machine-learning-decision-optimization.md`
+- `content/podcasts/s02/e06.yaml`

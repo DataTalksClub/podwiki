@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Jobs: How to Spot Misleading Job Titles, Hiring Red Flags & Build Better Data Teams"
-source_episode: "datatalksclub.github.io/_podcast/data-science-job-red-flags-and-mismatched-roles.md"
+source_episode: "content/podcasts/s10/e02.yaml"
 source_url: "https://datatalks.club/podcast/data-science-job-red-flags-and-mismatched-roles.html"
 season: 10
 episode: 2
@@ -76,4 +76,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/decoding-data-science-job-desc
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-job-red-flags-and-mismatched-roles.md`
+- `content/podcasts/s10/e02.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "LLM Value Creation: GPT Communities, Business Use Cases & Human-in-the-Loop AI Applications"
-source_episode: "datatalksclub.github.io/_podcast/practical-llm-use-cases-and-product-patterns.md"
+source_episode: "content/podcasts/s15/e04.yaml"
 source_url: "https://datatalks.club/podcast/practical-llm-use-cases-and-product-patterns.html"
 season: 15
 episode: 4
@@ -63,4 +63,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/the-good-the-bad-and-the-ugly-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/practical-llm-use-cases-and-product-patterns.md`
+- `content/podcasts/s15/e04.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Research to Production: Build Reproducible, Deployable Full-Stack ML Systems"
-source_episode: "datatalksclub.github.io/_podcast/research-to-production-ml-systems-roadmap.md"
+source_episode: "content/podcasts/s05/e05.yaml"
 source_url: "https://datatalks.club/podcast/research-to-production-ml-systems-roadmap.html"
 season: 5
 episode: 5
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/what-researchers-and-engineers
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/research-to-production-ml-systems-roadmap.md`
+- `content/podcasts/s05/e05.yaml`

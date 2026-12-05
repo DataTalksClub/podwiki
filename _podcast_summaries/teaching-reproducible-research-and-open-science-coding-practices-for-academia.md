@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Teaching Open Science & Reproducible Research: Research Software Engineering Practices for Academia"
-source_episode: "datatalksclub.github.io/_podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.md"
+source_episode: "content/podcasts/s12/e04.yaml"
 source_url: "https://datatalks.club/podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.html"
 season: 12
 episode: 4
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/doing-software-engineering-in-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/teaching-reproducible-research-and-open-science-coding-practices-for-academia.md`
+- `content/podcasts/s12/e04.yaml`

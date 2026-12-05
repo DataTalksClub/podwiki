@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Notebook to Production: Building End-to-End AI Systems"
-source_episode: "datatalksclub.github.io/_podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.md"
+source_episode: "content/podcasts/s24/e03.yaml"
 source_url: "https://datatalks.club/podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.html"
 season: 24
 episode: 3
@@ -58,4 +58,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/from-notebook-to-production-bu
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e03-from-notebook-to-production-building-end-to-end-ai-systems.md`
+- `content/podcasts/s24/e03.yaml`

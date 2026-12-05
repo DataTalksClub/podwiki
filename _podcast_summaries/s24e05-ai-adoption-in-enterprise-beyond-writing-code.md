@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "AI Adoption in Enterprise Beyond Writing Code"
-source_episode: "datatalksclub.github.io/_podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.md"
+source_episode: "content/podcasts/s24/e05.yaml"
 source_url: "https://datatalks.club/podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.html"
 season: 24
 episode: 5
@@ -61,4 +61,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-adoption-in-enterprise-beyo
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s24e05-ai-adoption-in-enterprise-beyond-writing-code.md`
+- `content/podcasts/s24/e05.yaml`

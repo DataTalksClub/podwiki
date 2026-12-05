@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Science Leadership: Product-First ML, Recommenders & RTB, MLOps, Hiring & Mentoring"
-source_episode: "datatalksclub.github.io/_podcast/data-science-leadership-hiring-mlops.md"
+source_episode: "content/podcasts/s06/e09.yaml"
 source_url: "https://datatalks.club/podcast/data-science-leadership-hiring-mlops.html"
 season: 6
 episode: 9
@@ -77,4 +77,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/becoming-a-data-science-manage
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-science-leadership-hiring-mlops.md`
+- `content/podcasts/s06/e09.yaml`

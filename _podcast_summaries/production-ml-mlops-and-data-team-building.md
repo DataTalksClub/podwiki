@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "From Analytics to Production ML: Team Building, Experiments, MLOps & Fraud Detection"
-source_episode: "datatalksclub.github.io/_podcast/production-ml-mlops-and-data-team-building.md"
+source_episode: "content/podcasts/s05/e07.yaml"
 source_url: "https://datatalks.club/podcast/production-ml-mlops-and-data-team-building.html"
 season: 5
 episode: 7
@@ -56,7 +56,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/similarities-and-differences-b
 - 13:48 - [Machine Learning Day-to-Day: Models, APIs, Predictions and SLAs](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=828)
 - 17:38 - [Fraud Detection: From Rule-Based Systems to Machine Learning](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1058)
 - 18:39 - [Analyst Responsibilities: Dashboards, Reports and Ad-hoc Queries](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1119)
-- 24:23 - [Domain Expertise: Analysts'' Tribal Knowledge and SQL Proficiency](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1463)
+- 24:23 - [Domain Expertise: Analysts' Tribal Knowledge and SQL Proficiency](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1463)
 - 26:33 - [Documentation Limitations and Attempts to Improve Knowledge Sharing](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1593)
 - 28:42 - [Experimental Workflows: Model Experiments, A/B Testing and Shadow Mode](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1722)
 - 31:19 - [Experiment Analysis: Segmentation, Uplift and Root Cause Investigation](https://www.youtube.com/watch?v=rMRUa8WxDz4&t=1879)
@@ -70,4 +70,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/similarities-and-differences-b
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/production-ml-mlops-and-data-team-building.md`
+- `content/podcasts/s05/e07.yaml`

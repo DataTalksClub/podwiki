@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building Digital Health Startups: MVP Strategy, AI Diagnosis and Telemedicine"
-source_episode: "datatalksclub.github.io/_podcast/building-ai-digital-health-startups.md"
+source_episode: "content/podcasts/s16/e08.yaml"
 source_url: "https://datatalks.club/podcast/building-ai-digital-health-startups.html"
 season: 16
 episode: 8
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/ai-for-digital-health-maria-br
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-ai-digital-health-startups.md`
+- `content/podcasts/s16/e08.yaml`

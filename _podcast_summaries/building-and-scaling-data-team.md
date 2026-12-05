@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How to Build & Scale a Data Team: Hiring, Production ML, Forecasting & Driving Adoption"
-source_episode: "datatalksclub.github.io/_podcast/building-and-scaling-data-team.md"
+source_episode: "content/podcasts/s05/e06.yaml"
 source_url: "https://datatalks.club/podcast/building-and-scaling-data-team.html"
 season: 5
 episode: 6
@@ -46,7 +46,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-and-leading-data-team
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=0)
 - 1:14 - [Guest Background: Tammy Liang's career path into data](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=74)
 - 4:07 - [Chief of Data Responsibilities: Marketing, e-commerce, and operations](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=247)
-- 6:44 - [Data Challenges for Sensitive Products: Social media restrictions & creative](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=404)
+- 6:44 - [Data Challenges for Sensitive Products: Social media restrictions & creative tracking](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=404)
 - 7:22 - [First Project: Business health monitoring and dashboards](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=442)
 - 8:51 - [Cross-team Collaboration: Streamlining reporting and building trust](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=531)
 - 10:06 - [Handling Resistance: Spreadsheet culture and adoption hurdles](https://www.youtube.com/watch?v=kI4V2iBbaH0&t=606)
@@ -75,4 +75,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-and-leading-data-team
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-and-scaling-data-team.md`
+- `content/podcasts/s05/e06.yaml`

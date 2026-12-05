@@ -1,19 +1,19 @@
 ---
 layout: podcast_summary
-title: "Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing"
-source_episode: "datatalksclub.github.io/_podcast/production-ml-search-vector-search-embeddings-hybrid-search.md"
+title: "Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews"
+source_episode: "content/podcasts/s17/e08.yaml"
 source_url: "https://datatalks.club/podcast/production-ml-search-vector-search-embeddings-hybrid-search.html"
 season: 17
 episode: 8
 guests: ["reemmahmoud"]
-topics: ["LLMs", "NLP", "machine learning", "MLOps", "data engineering"]
+topics: ["machine learning", "data science", "HR tech", "LLMs", "career transition"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=m45tNY-8gY8"
 spotify_url: "https://open.spotify.com/episode/4jNredXndQ2b2evgfSmD2G?si=gU2kT-zXSX27hDPgLtwMgQ"
 apple_url: "https://podcasts.apple.com/us/podcast/building-machine-learning-products-reem-mahmoud/id1541710331?i=1000649393833"
 ---
 
-# Episode: Production ML Search: Embeddings, Hybrid Architectures and Scalable Indexing
+# Episode: Building Machine Learning Products: Problem Definition, Domain Experts and AI Video Interviews
 
 ## Source
 
@@ -29,11 +29,11 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-machine-learning-prod
 
 ## Key Concepts
 
-- LLMs
-- NLP
 - machine learning
-- MLOps
-- data engineering
+- data science
+- HR tech
+- LLMs
+- career transition
 
 ## Agent Summary
 
@@ -43,32 +43,22 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-machine-learning-prod
 
 ## Chapter Headers
 
-- 1:47 - [Guest Introduction: Daniel, Superlinked, and VectorHub](https://www.youtube.com/watch?v=m45tNY-8gY8&t=107)
-- 2:29 - [Career Journey: Competitive programming, startups, and YouTube Ads](https://www.youtube.com/watch?v=m45tNY-8gY8&t=149)
-- 6:20 - [Competitive Programming to Infrastructure: relevance of algorithms](https://www.youtube.com/watch?v=m45tNY-8gY8&t=380)
-- 8:00 - [Defining Search: Information retrieval as a decision problem](https://www.youtube.com/watch?v=m45tNY-8gY8&t=480)
-- 9:10 - [Search vs Recommenders: Representation learning overview](https://www.youtube.com/watch?v=m45tNY-8gY8&t=550)
-- 10:45 - [Search Constraints: Latency and user experience impact](https://www.youtube.com/watch?v=m45tNY-8gY8&t=645)
-- 11:29 - [Text Search Fundamentals: Inverted index and Lucene basics](https://www.youtube.com/watch?v=m45tNY-8gY8&t=689)
-- 12:45 - [Search Architecture: Candidate generation (retrieval) and ML ranking](https://www.youtube.com/watch?v=m45tNY-8gY8&t=765)
-- 17:40 - [Indexing Documents: Practical tools and why not to hand-roll indexes](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1060)
-- 20:02 - [Keyword Search Challenges: Brittleness, synonyms, and rule complexity](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1202)
-- 21:55 - [Vector Search Fundamentals: Embeddings as shared representations](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1315)
-- 29:00 - [Vector Compute vs Storage: Embedding generation and ingestion pipelines](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1740)
-- 33:13 - [Multimodal Embeddings: Images, text, CLIP, and modality fusion](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1993)
-- 34:00 - [Hybrid Search: Combining vector similarity with filters and recency](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2040)
-- 38:50 - [Feature Fusion: Encoding metadata, behavior, and popularity into vectors](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2330)
-- 39:53 - [Expressing Constraints: Translating filters and business rules to vectors](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2393)
-- 41:56 - [Time Encoding in Embeddings: Timestamps, positional encodings, and decay](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2516)
-- 45:11 - [Query-Time Weighting: Normalization, weights, and context-specific tuning](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2711)
-- 47:37 - [LLMs vs Specialized Encoders: Prompting trade-offs and efficiency limits](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2857)
-- 49:36 - [Learning Resources: VectorHub tutorials, graph and multimodal examples](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2976)
-- 52:35 - [Vector DB Selection: Vendor comparison and trade-offs](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3155)
-- 55:53 - [Monolithic vs Specialized Systems: Lucene/elasticsearch versus dedicated](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3353)
-- 58:17 - [E-commerce Personalization: Prototyping with embeddings and CLIP](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3497)
-- 1:01:25 - [Search Metrics: Business KPIs, A/B tests, and revenue attribution](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3685)
-- 1:03:50 - [Operationalization: Enabling engineers, offline tests, and fast iteration](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3830)
+- 0:00 - [Episode Introduction](https://www.youtube.com/watch?v=m45tNY-8gY8&t=0)
+- 2:36 - [Guest introduction: Reem Mahmoud, intervu.ai](https://www.youtube.com/watch?v=m45tNY-8gY8&t=156)
+- 4:17 - [Career journey: from electrical engineering to AI](https://www.youtube.com/watch?v=m45tNY-8gY8&t=257)
+- 7:21 - [PhD research: multitask learning and transfer learning](https://www.youtube.com/watch?v=m45tNY-8gY8&t=441)
+- 11:32 - [Moving from academia to industry](https://www.youtube.com/watch?v=m45tNY-8gY8&t=692)
+- 18:12 - [intervu.ai: AI video interviews for candidate screening](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1092)
+- 23:47 - [How candidates feel about being interviewed by an avatar](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1427)
+- 28:37 - [Journey of an ML project: problem definition, domain experts, and data](https://www.youtube.com/watch?v=m45tNY-8gY8&t=1717)
+- 33:47 - [Translating criteria into data science problems; start simple](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2027)
+- 36:05 - [Serving models simply, ignoring MLOps noise, and iterating](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2165)
+- 40:12 - [Collecting the right data: improving interview questions and UX](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2412)
+- 44:48 - [Do LLMs change the ML product process?](https://www.youtube.com/watch?v=m45tNY-8gY8&t=2688)
+- 53:19 - [Mitigating bias in ML-based candidate assessment](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3199)
+- 58:46 - [Adjusting soft skill expectations for different roles](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3526)
+- 1:02:43 - [Resources and communities: DataTalks.Club, Omdena, MLOps Community](https://www.youtube.com/watch?v=m45tNY-8gY8&t=3763)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/production-ml-search-vector-search-embeddings-hybrid-search.md`
+- `content/podcasts/s17/e08.yaml`

@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Engineering Job Prep & Interview Guide: Python, SQL, Portfolio & Job Search Tips"
-source_episode: "datatalksclub.github.io/_podcast/get-data-engineering-job-prep-and-interview.md"
+source_episode: "content/podcasts/s09/e03.yaml"
 source_url: "https://datatalks.club/podcast/get-data-engineering-job-prep-and-interview.html"
 season: 9
 episode: 3
@@ -71,4 +71,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/getting-a-data-engineering-job
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/get-data-engineering-job-prep-and-interview.md`
+- `content/podcasts/s09/e03.yaml`

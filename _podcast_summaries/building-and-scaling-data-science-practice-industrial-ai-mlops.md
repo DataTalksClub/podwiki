@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Building and Scaling Data Science Practice in Industrial Enterprises: AI Adoption, MLOps Maturity & Career Growth"
-source_episode: "datatalksclub.github.io/_podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.md"
+source_episode: "content/podcasts/s11/e05.yaml"
 source_url: "https://datatalks.club/podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.html"
 season: 11
 episode: 5
@@ -66,4 +66,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/building-data-science-practice
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/building-and-scaling-data-science-practice-industrial-ai-mlops.md`
+- `content/podcasts/s11/e05.yaml`

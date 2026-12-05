@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "How AI Agents are Reshaping Modern Work"
-source_episode: "datatalksclub.github.io/_podcast/s25e04-how-ai-agents-reshaping-modern-work.md"
+source_episode: "content/podcasts/s25/e04.yaml"
 source_url: "https://datatalks.club/podcast/s25e04-how-ai-agents-reshaping-modern-work.html"
 season: 25
 episode: 4
@@ -54,4 +54,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/how-ai-agents-are-reshaping-mo
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/s25e04-how-ai-agents-reshaping-modern-work.md`
+- `content/podcasts/s25/e04.yaml`

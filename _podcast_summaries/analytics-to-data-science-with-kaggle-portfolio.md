@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Career Transition from Analytics to Data Science: Build a Kaggle Notebook Portfolio, Learn Python & Get Hired"
-source_episode: "datatalksclub.github.io/_podcast/analytics-to-data-science-with-kaggle-portfolio.md"
+source_episode: "content/podcasts/s03/e02.yaml"
 source_url: "https://datatalks.club/podcast/analytics-to-data-science-with-kaggle-portfolio.html"
 season: 3
 episode: 2
@@ -44,7 +44,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/shifting-career-from-analytics
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=ixmTewD5Waw&t=0)
 - 1:37 - [Episode Overview: Transitioning from Analytics to Data Science](https://www.youtube.com/watch?v=ixmTewD5Waw&t=97)
 - 2:10 - [Career Path: Statistics Degree → Avon Data Analyst → Master's → Data Scientist](https://www.youtube.com/watch?v=ixmTewD5Waw&t=130)
-- 5:21 - [Recommended Course: Python for Data Science & Machine Learning (Jose Portilla,](https://www.youtube.com/watch?v=ixmTewD5Waw&t=321)
+- 5:21 - [Recommended Course: Python for Data Science & Machine Learning (Jose Portilla, Udemy)](https://www.youtube.com/watch?v=ixmTewD5Waw&t=321)
 - 8:18 - [Kaggle Introduction: First Encounters and Community Motivation](https://www.youtube.com/watch?v=ixmTewD5Waw&t=498)
 - 9:43 - [Kaggle Notebooks: Iowa House Prices, Hyperparameter Tuning & Model Improvement](https://www.youtube.com/watch?v=ixmTewD5Waw&t=583)
 - 14:26 - [Project-Based Learning: Kaggle as Primary Practice Environment](https://www.youtube.com/watch?v=ixmTewD5Waw&t=866)
@@ -59,8 +59,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/shifting-career-from-analytics
 - 49:27 - [Master's Degree Value: Structured Curriculum vs Independent Study](https://www.youtube.com/watch?v=ixmTewD5Waw&t=2967)
 - 52:54 - [Self-Paced Pivot: Udemy, Kaggle and YouTube Path to Data Science in ~1 Year](https://www.youtube.com/watch?v=ixmTewD5Waw&t=3174)
 - 57:01 - [Kaggle Ecosystem: Notebooks, Datasets and Community Discussions](https://www.youtube.com/watch?v=ixmTewD5Waw&t=3421)
-- 1:01:00 - [Networking Strategy: Use LinkedIn & Twitter to Showcase Projects and Build](https://www.youtube.com/watch?v=ixmTewD5Waw&t=3660)
+- 1:01:00 - [Networking Strategy: Use LinkedIn & Twitter to Showcase Projects and Build Community](https://www.youtube.com/watch?v=ixmTewD5Waw&t=3660)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/analytics-to-data-science-with-kaggle-portfolio.md`
+- `content/podcasts/s03/e02.yaml`

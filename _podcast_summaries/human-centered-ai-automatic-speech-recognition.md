@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Human-Centered Speech Recognition: ASR for Disordered Speech and Accents"
-source_episode: "datatalksclub.github.io/_podcast/human-centered-ai-automatic-speech-recognition.md"
+source_episode: "content/podcasts/s19/e02.yaml"
 source_url: "https://datatalks.club/podcast/human-centered-ai-automatic-speech-recognition.html"
 season: 19
 episode: 2
@@ -73,4 +73,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/human-centered-ai-for-disorder
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/human-centered-ai-automatic-speech-recognition.md`
+- `content/podcasts/s19/e02.yaml`

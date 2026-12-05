@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Applying Computer Vision Research to Building Production-Ready AI Systems for Real-World Deployment"
-source_episode: "datatalksclub.github.io/_podcast/from-computer-vision-research-to-autonomous-driving-ai.md"
+source_episode: "content/podcasts/s22/e02.yaml"
 source_url: "https://datatalks.club/podcast/from-computer-vision-research-to-autonomous-driving-ai.html"
 season: 22
 episode: 2
@@ -54,7 +54,7 @@ apple_url: "https://podcasts.apple.com/us/podcast/lessons-from-applied-ai-tesla-
 - 9:14 - [AI Guide Dog: Beta Testing, Iterative Development, Hardware Constraints](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=554)
 - 11:22 - [Sensor Tradeoffs: LiDAR, Radar, and Cost Considerations](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=682)
 - 11:58 - [LiDAR vs Cameras: Principles and Automotive Use Cases](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=718)
-- 14:45 - [Tesla''s Camera-First Perception: 360° Vision without LiDAR](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=885)
+- 14:45 - [Tesla's Camera-First Perception: 360° Vision without LiDAR](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=885)
 - 16:06 - [Autopilot Use Cases: Driver Assistance vs Full Autonomy](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=966)
 - 19:41 - [Waymo Ride-Hailing: App, Service Model, and Driverless Rides](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=1181)
 - 19:57 - [Gesture Recognition for Traffic Control: Police & Construction Signals](https://www.youtube.com/watch?v=vK_SxyqIfwk&t=1197)
@@ -77,4 +77,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/lessons-from-applied-ai-tesla-
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/from-computer-vision-research-to-autonomous-driving-ai.md`
+- `content/podcasts/s22/e02.yaml`

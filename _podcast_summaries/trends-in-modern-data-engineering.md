@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Modern Data Engineering: Iceberg, Delta Lake & AI-Powered Pipelines"
-source_episode: "datatalksclub.github.io/_podcast/trends-in-modern-data-engineering.md"
+source_episode: "content/podcasts/s20/e03.yaml"
 source_url: "https://datatalks.club/podcast/trends-in-modern-data-engineering.html"
 season: 20
 episode: 3
@@ -58,9 +58,9 @@ apple_url: "https://podcasts.apple.com/us/podcast/trends-in-data-engineering-adr
 - 27:40 - [Cost-efficient pipelines: DuckDB with GitHub Actions and headless table formats](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=1660)
 - 30:31 - [Headless table formats and DLT support for Delta Lake and Iceberg](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=1831)
 - 31:29 - [dbt's influence on engineering workflows and alternatives like SQLMesh](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=1889)
-- 35:37 - [Workflow orchestration options in 2025: Airflow, Prefect, Dagster, GitHub](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2137)
+- 35:37 - [Workflow orchestration options in 2025: Airflow, Prefect, Dagster, GitHub Actions](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2137)
 - 38:02 - [AI engineering convergence: data engineers building AI agents](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2282)
-- 41:06 - [Beginner roadmap: SQL, Python, capturing business requirements, building](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2466)
+- 41:06 - [Beginner roadmap: SQL, Python, capturing business requirements, building a portfolio](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2466)
 - 44:42 - [Tool selection guidance and vendor caution for modern data stacks](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2682)
 - 45:56 - [Transition paths: senior backend engineers moving into data engineering](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2756)
 - 48:04 - [Job market outlook: senior vs junior data engineering opportunities](https://www.youtube.com/watch?v=AlCFKbFIEM8&t=2884)
@@ -72,4 +72,4 @@ apple_url: "https://podcasts.apple.com/us/podcast/trends-in-data-engineering-adr
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/trends-in-modern-data-engineering.md`
+- `content/podcasts/s20/e03.yaml`

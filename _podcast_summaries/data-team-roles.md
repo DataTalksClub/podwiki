@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "Data Team Roles Explained: Skills, Responsibilities, and How Teams Ship ML Products"
-source_episode: "datatalksclub.github.io/_podcast/data-team-roles.md"
+source_episode: "content/podcasts/s01/e01.yaml"
 source_url: "https://datatalks.club/podcast/data-team-roles.html"
 season: 1
 episode: 1
@@ -68,4 +68,4 @@ youtube_url: "https://www.youtube.com/watch?v=UukjwSIAnpw"
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/data-team-roles.md`
+- `content/podcasts/s01/e01.yaml`

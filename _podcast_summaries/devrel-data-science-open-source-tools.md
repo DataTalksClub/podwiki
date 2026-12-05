@@ -1,7 +1,7 @@
 ---
 layout: podcast_summary
 title: "DevRel for Data Science: Build Community, Create Content, and Grow Your Career"
-source_episode: "datatalksclub.github.io/_podcast/devrel-data-science-open-source-tools.md"
+source_episode: "content/podcasts/s02/e02.yaml"
 source_url: "https://datatalks.club/podcast/devrel-data-science-open-source-tools.html"
 season: 2
 episode: 2
@@ -43,15 +43,15 @@ apple_url: "https://podcasts.apple.com/us/podcast/developer-advocacy-for-data-sc
 ## Chapter Headers
 
 - 0:00 - [Podcast Introduction](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=0)
-- 2:57 - [Introduction: Developer Advocacy for Data Science - Elle O''Brien (Iterative,](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=177)
+- 2:57 - [Introduction: Developer Advocacy for Data Science - Elle O'Brien (Iterative, DVC, CML)](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=177)
 - 4:10 - [Background: Neuroscience research, PhD, and computational modeling](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=250)
 - 7:50 - [Teaching focus: Applied Data Science curriculum & research reproducibility](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=470)
 - 9:33 - [Career pivot: Viral StyleGAN project to DevRel role at Iterative](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=573)
 - 12:20 - [Role scope: product work, CML, docs, PRs, videos, and hiring](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=740)
 - 15:02 - [Prioritization as a solo DevRel: scheduling releases vs evergreen content](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=902)
-- 16:44 - [Release promotion: real-time engagement on Hacker News, Reddit, and social](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1004)
+- 16:44 - [Release promotion: real-time engagement on Hacker News, Reddit, and social media](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1004)
 - 17:54 - [Managing toxicity: choosing communities and setting boundaries](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1074)
-- 19:47 - [DevRel job realities: content creation, community management, and support](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1187)
+- 19:47 - [DevRel job realities: content creation, community management, and support trade-offs](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1187)
 - 23:51 - [Community feedback: being the product signal and user insight channel](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1431)
 - 26:01 - [Community metrics: signals, analytics, and full-time analysis potential](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1561)
 - 27:04 - [Role distinctions: DevRel, developer advocate, and evangelist explained](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=1624)
@@ -67,8 +67,8 @@ apple_url: "https://podcasts.apple.com/us/podcast/developer-advocacy-for-data-sc
 - 50:19 - [Branding & engagement: mascots, tone, and consistent visuals (Divi owl)](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=3019)
 - 52:06 - [Teaching & DevRel synergy: curriculum design and reusable video content](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=3126)
 - 54:46 - [University plans: recording lectures and open educational resources on YouTube](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=3286)
-- 56:39 - [Closing thoughts: encouraging diverse DevRels and where to follow Elle (Twitter,](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=3399)
+- 56:39 - [Closing thoughts: encouraging diverse DevRels and where to follow Elle (Twitter, YouTube, LinkedIn)](https://www.youtube.com/watch?v=jv5W4jXk4P4&t=3399)
 
 ## Source File
 
-- `datatalksclub.github.io/_podcast/devrel-data-science-open-source-tools.md`
+- `content/podcasts/s02/e02.yaml`
