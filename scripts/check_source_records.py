@@ -13,7 +13,6 @@ from podcast_source_data import (
     ROOT,
     read_people,
     read_podcasts,
-    should_skip_podcast,
     split_frontmatter,
 )
 from sync_event_pages import DEFAULT_EVENT_SOURCE, event_speakers, expected_slugs

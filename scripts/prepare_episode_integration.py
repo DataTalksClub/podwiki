@@ -8,26 +8,13 @@ import re
 from datetime import date
 from pathlib import Path
 
-from podcast_source_data import DEFAULT_PODCAST_SOURCE, read_podcast
+from podcast_source_data import DEFAULT_PODCAST_SOURCE, find_podcast, read_podcast
 from search_podwiki import DEFAULT_INDEX, search
 
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUTPUT_DIR = ROOT / ".tmp" / "episode-integration"
 PUBLIC_LEVELS = {"wiki", "guide", "comparison", "roadmap", "transition", "how_to"}
-
-
-def resolve_episode(slug: str, source_dir: Path) -> Path:
-    exact = source_dir / f"{slug}.md"
-    if exact.exists():
-        return exact
-    matches = sorted(source_dir.glob(f"*{slug}*.md"))
-    if len(matches) == 1:
-        return matches[0]
-    if not matches:
-        raise FileNotFoundError(f"episode source not found for {slug!r} in {source_dir}")
-    choices = ", ".join(path.stem for path in matches)
-    raise ValueError(f"episode selector {slug!r} is ambiguous: {choices}")
 
 
 def query_candidates(podcast: dict[str, object], limit: int) -> list[str]:
@@ -187,7 +174,7 @@ def render_worksheet(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("episode", help="canonical episode slug or a unique substring")
+    parser.add_argument("episode", help="canonical episode slug, an sNNeMM id, or a unique slug substring")
     parser.add_argument("--source", type=Path, default=DEFAULT_PODCAST_SOURCE)
     parser.add_argument("--index", type=Path, default=DEFAULT_INDEX)
     parser.add_argument("--output", type=Path)
@@ -196,7 +183,7 @@ def main() -> None:
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args()
 
-    source_path = resolve_episode(args.episode, args.source)
+    source_path = find_podcast(args.episode, args.source)
     podcast = read_podcast(source_path)
     output = args.output or DEFAULT_OUTPUT_DIR / f"{podcast['slug']}.md"
     if output.exists() and not args.force:
