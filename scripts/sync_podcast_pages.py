@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create source-derived podcast records from the DataTalks.Club podcast source."""
+"""Create source-derived podcast records from the DataTalksClub/content podcast source."""
 
 from __future__ import annotations
 
@@ -12,8 +12,8 @@ from podcast_source_data import (
     DEFAULT_PODCAST_SOURCE,
     ROOT,
     read_people,
+    podcast_source_files,
     read_podcast,
-    should_skip_podcast,
     yaml_list,
     yaml_string,
 )
@@ -324,9 +324,7 @@ def main() -> None:
     changed = 0
     total = 0
     expected: set[str] = set()
-    for source in sorted(args.source.glob("*.md")):
-        if should_skip_podcast(source):
-            continue
+    for source in podcast_source_files(args.source):
         total += 1
         podcast = read_podcast(source)
         expected.add(str(podcast["slug"]))

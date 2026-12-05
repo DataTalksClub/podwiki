@@ -95,10 +95,10 @@ class StaleReconciliationTest(unittest.TestCase):
     def test_podcast_sync_removes_stale(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
-            podcast_source = tmp_path / "_podcast"
-            podcast_source.mkdir()
-            (podcast_source / "kept-episode.md").write_text(
-                "---\ntitle: Kept\n---\nbody\n", encoding="utf-8"
+            podcast_source = tmp_path / "content" / "podcasts"
+            (podcast_source / "s01").mkdir(parents=True)
+            (podcast_source / "s01" / "e01.yaml").write_text(
+                "slug: kept-episode\nseason: 1\nepisode: 1\ntitle: Kept\n", encoding="utf-8"
             )
             target = tmp_path / "_summaries"
             target.mkdir()
@@ -123,6 +123,58 @@ class StaleReconciliationTest(unittest.TestCase):
                 sys.argv = argv
             self.assertFalse(stale.exists())
             self.assertTrue((target / "kept-episode.md").exists())
+
+
+class ContentRepoPodcastSourceTest(unittest.TestCase):
+    """Episodes are read from the DataTalksClub/content ``podcasts/sNN/eMM.yaml`` layout."""
+
+    def write_episode(self, source: Path) -> Path:
+        season = source / "s26"
+        season.mkdir(parents=True)
+        record = season / "e01.yaml"
+        record.write_text(
+            "slug: s26e01-doubled-name.md\n"
+            "season: 26\n"
+            "episode: 1\n"
+            "guests:\n- someguest\n"
+            "links:\n  youtube: https://www.youtube.com/watch?v=abc\n"
+            "title: 'It''s a Title'\n"
+            "description: First paragraph.\n"
+            "transcript: e01-transcript.yaml\n",
+            encoding="utf-8",
+        )
+        (season / "e01-transcript.yaml").write_text(
+            "podcast: s26e01-doubled-name.md\n"
+            "segments:\n"
+            "- header: Opening chapter\n"
+            "- line: Hello\n  sec: 40\n  time: '0:40'\n  who: Host\n",
+            encoding="utf-8",
+        )
+        return record
+
+    def test_reads_record_and_transcript(self) -> None:
+        from podcast_source_data import find_podcast, read_podcast, read_podcasts
+
+        with tempfile.TemporaryDirectory() as tmp:
+            source = Path(tmp) / "content" / "podcasts"
+            record = self.write_episode(source)
+            podcast = read_podcast(record)
+            self.assertEqual(podcast["slug"], "s26e01-doubled-name")
+            self.assertEqual(podcast["title"], "It's a Title")
+            self.assertEqual(podcast["guests"], ["someguest"])
+            self.assertEqual(podcast["season"], "26")
+            self.assertEqual(podcast["source_episode"], "content/podcasts/s26/e01.yaml")
+            self.assertEqual(
+                podcast["source_url"],
+                "https://datatalks.club/podcast/s26e01-doubled-name.html",
+            )
+            self.assertEqual(
+                podcast["chapters"][0]["url"], "https://www.youtube.com/watch?v=abc&t=40"
+            )
+            self.assertEqual(podcast["chapters"][0]["title"], "Opening chapter")
+            self.assertEqual([p["slug"] for p in read_podcasts(source)], ["s26e01-doubled-name"])
+            self.assertEqual(find_podcast("s26e01", source), record)
+            self.assertEqual(find_podcast("doubled", source), record)
 
     def test_people_sync_removes_stale(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

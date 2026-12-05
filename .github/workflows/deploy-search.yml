@@ -19,6 +19,12 @@ jobs:
         with:
           repository: DataTalksClub/datatalksclub.github.io
           path: datatalksclub.github.io
+      - name: Checkout podcast source
+        uses: actions/checkout@v4
+        with:
+          repository: DataTalksClub/content
+          path: content
+          sparse-checkout: podcasts
 
       - uses: actions/setup-python@v5
         with:

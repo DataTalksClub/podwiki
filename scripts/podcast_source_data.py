@@ -1,14 +1,23 @@
 #!/usr/bin/env python3
-"""Helpers for reading DataTalks.Club podcast source files."""
+"""Helpers for reading DataTalks.Club podcast and people source files."""
 
 from __future__ import annotations
 
+import os
 import re
 from pathlib import Path
 
+import yaml
+
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_PODCAST_SOURCE = ROOT.parent / "datatalksclub.github.io" / "_podcast"
+# Podcast episodes are published in the DataTalksClub/content repo
+# (``podcasts/sNN/eMM.yaml`` plus ``eMM-transcript.yaml``). People profiles
+# still live only in the retired website repo.
+# PODWIKI_PODCAST_SOURCE points every script at another checkout's podcasts/.
+DEFAULT_PODCAST_SOURCE = Path(
+    os.environ.get("PODWIKI_PODCAST_SOURCE") or ROOT.parent / "content" / "podcasts"
+)
 DEFAULT_PEOPLE_SOURCE = ROOT.parent / "datatalksclub.github.io" / "_people"
 
 
@@ -230,36 +239,108 @@ def normalize_source_topic(value: str) -> str:
     return normalized
 
 
-def should_skip_podcast(path: Path) -> bool:
-    # Jekyll treats underscore-prefixed collection files as drafts/private
-    # source records. They are not public podcast episodes and must not enter
-    # any generated registry, graph, search index, or archive summary.
-    return path.name == "README.md" or path.name.startswith("_")
+EPISODE_FILE_RE = re.compile(r"^e\d+\.yaml$")
 
 
-def source_slug(path: Path) -> str:
-    slug = path.stem.lstrip("_")
-    if slug.endswith(".md"):
-        slug = slug[:-3]
-    return slug
+def text_value(value: object) -> str:
+    """Return a parsed YAML scalar as stripped text (None becomes empty)."""
+    if value is None:
+        return ""
+    return str(value).strip()
+
+
+def podcast_source_files(source: Path = DEFAULT_PODCAST_SOURCE) -> list[Path]:
+    """List episode records in the content repo layout: ``sNN/eMM.yaml``.
+
+    Transcripts live next to each record as ``eMM-transcript.yaml`` and are
+    loaded through the record's ``transcript:`` field, so they are not listed.
+    """
+    if not source.exists():
+        return []
+    return sorted(
+        path
+        for path in source.glob("s*/e*.yaml")
+        if EPISODE_FILE_RE.match(path.name)
+    )
+
+
+def load_episode_record(path: Path) -> dict[str, object]:
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    if not isinstance(data, dict):
+        raise ValueError(f"episode record is not a mapping: {path}")
+    return data
+
+
+def record_slug(meta: dict[str, object], path: Path) -> str:
+    # Two legacy episodes were published with a doubled ``.md.md`` filename, so
+    # their source slug still ends in ``.md``. Podwiki has always keyed them
+    # without it; keep that key so existing summaries and citations resolve.
+    slug = text_value(meta.get("slug")) or f"{path.parent.name}{path.stem}"
+    return slug.removesuffix(".md")
+
+
+def podcast_slug(path: Path) -> str:
+    return record_slug(load_episode_record(path), path)
+
+
+def find_podcast(selector: str, source: Path = DEFAULT_PODCAST_SOURCE) -> Path:
+    """Resolve a slug, an ``sNNeMM`` id, or a unique slug substring to a record path."""
+    candidates = [(podcast_slug(path), path) for path in podcast_source_files(source)]
+    for slug, path in candidates:
+        if slug == selector:
+            return path
+    for slug, path in candidates:
+        if f"{path.parent.name}{path.stem}" == selector.lower():
+            return path
+    matches = [(slug, path) for slug, path in candidates if selector in slug]
+    if len(matches) == 1:
+        return matches[0][1]
+    if not matches:
+        raise FileNotFoundError(f"episode source not found for {selector!r} in {source}")
+    choices = ", ".join(slug for slug, _ in matches)
+    raise ValueError(f"episode selector {selector!r} is ambiguous: {choices}")
 
 
 def source_relative_path(path: Path) -> str:
-    resolved = path.resolve()
-    try:
-        return str(resolved.relative_to(ROOT.parent))
-    except ValueError:
-        return str(path)
+    # ``<repo>/podcasts/sNN/eMM.yaml``: stable regardless of where the content
+    # checkout lives, so generated records do not churn between machines.
+    return "/".join(path.resolve().parts[-4:])
+
+
+def string_items(items: object) -> list[dict[str, str]]:
+    if not isinstance(items, list):
+        return []
+    return [
+        {str(key): text_value(value) for key, value in item.items()}
+        for item in items
+        if isinstance(item, dict)
+    ]
+
+
+def load_transcript(path: Path, meta: dict[str, object]) -> list[dict[str, str]]:
+    name = text_value(meta.get("transcript"))
+    if not name:
+        return []
+    transcript_path = path.parent / name
+    if not transcript_path.exists():
+        return []
+    data = yaml.safe_load(transcript_path.read_text(encoding="utf-8")) or {}
+    segments = data.get("segments") if isinstance(data, dict) else None
+    return string_items(segments)
 
 
 def read_podcast(path: Path) -> dict[str, object]:
-    raw = path.read_text(encoding="utf-8")
-    meta, body, frontmatter = split_frontmatter(raw)
-    clips = parse_list_of_dicts(frontmatter, "quotableClips")
-    transcript_items = parse_list_of_dicts(frontmatter, "transcript")
-    links = meta.get("links") if isinstance(meta.get("links"), dict) else {}
-    slug = source_slug(path)
-    title = str(meta.get("title") or slug.replace("-", " ").title())
+    meta = load_episode_record(path)
+    clips = string_items(meta.get("quotableClips"))
+    transcript_items = load_transcript(path, meta)
+    raw_links = meta.get("links")
+    links = (
+        {str(key): text_value(value) for key, value in raw_links.items()}
+        if isinstance(raw_links, dict)
+        else {}
+    )
+    slug = record_slug(meta, path)
+    title = text_value(meta.get("title")) or slug.replace("-", " ").title()
     intro = first_paragraph(meta.get("intro") or meta.get("description"))
     chapters = [
         {
@@ -277,24 +358,27 @@ def read_podcast(path: Path) -> dict[str, object]:
     if not chapters:
         chapters = transcript_fallback_chapters(transcript_items, links.get("youtube", ""))
 
+    # Legacy flat URL: datatalks.club permanently redirects it to the
+    # canonical /podcast/sNN/eMM-<tail> page, and it is the form every
+    # existing citation and summary already uses.
     source_url = f"https://datatalks.club/podcast/{slug}.html"
 
     return {
         "slug": slug,
         "title": title,
-        "short": str(meta.get("short") or ""),
+        "short": text_value(meta.get("short")),
         "source_episode": source_relative_path(path),
         "source_url": source_url,
         "local_url": source_url,
-        "season": str(meta.get("season") or ""),
-        "episode": str(meta.get("episode") or ""),
+        "season": text_value(meta.get("season")),
+        "episode": text_value(meta.get("episode")),
         "guests": as_list(meta.get("guests")),
         "topics": [normalize_source_topic(topic) for topic in as_list(meta.get("topics"))],
         "description": first_paragraph(meta.get("description")),
         "intro": intro,
         "links": links,
         "chapters": chapters,
-        "body": body,
+        "body": text_value(meta.get("notes")),
     }
 
 
@@ -324,11 +408,7 @@ def read_people(source: Path = DEFAULT_PEOPLE_SOURCE) -> dict[str, dict[str, obj
 
 
 def read_podcasts(source: Path = DEFAULT_PODCAST_SOURCE) -> list[dict[str, object]]:
-    podcasts = []
-    for path in sorted(source.glob("*.md")):
-        if should_skip_podcast(path):
-            continue
-        podcasts.append(read_podcast(path))
+    podcasts = [read_podcast(path) for path in podcast_source_files(source)]
 
     def sort_key(podcast: dict[str, object]) -> tuple[int, int, str]:
         def numeric(value: object) -> int:
