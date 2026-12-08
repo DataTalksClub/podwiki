@@ -38,6 +38,11 @@ Use this roadmap when you want to decide what to learn next and how the pieces
 fit together. The same sequence can support analytics and software backgrounds.
 It also supports operations, QA, or a first technical role.
 
+To track your progress, download the free
+[Data Engineering Roadmap Tracker (PDF)](https://datatalks.club/downloads/data-engineering-roadmap-tracker.pdf).
+It follows the six core modules of the 2027 Data Engineering Zoomcamp, with
+readiness checks, a mini task for each module, and space to link your evidence.
+
 If you need to turn an existing background into hiring evidence, use the
 relevant transition page after this sequence:
 
