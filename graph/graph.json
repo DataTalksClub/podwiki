@@ -9,11 +9,11 @@
     "transitions": 16,
     "how_tos": 4,
     "podcasts": 216,
-    "persons": 460,
+    "persons": 461,
     "books": 100,
     "events": 221,
     "topics": 61,
-    "nodes": 1748,
+    "nodes": 1749,
     "links": 27808
   },
   "nodes": [
@@ -11027,6 +11027,16 @@
       "url": "https://datatalks.club/people/michaelmunn.html",
       "count": 1,
       "search": "Michael Munn Michael Munn's DataTalks.Club profile."
+    },
+    {
+      "id": "person:michaelshoemaker",
+      "type": "person",
+      "collection": "person",
+      "label": "Michael Shoemaker",
+      "title": "Michael Shoemaker",
+      "url": "https://datatalks.club/people/michaelshoemaker.html",
+      "count": 1,
+      "search": "Michael Shoemaker Michael Shoemaker's DataTalks.Club profile."
     },
     {
       "id": "person:michaeltaylor",

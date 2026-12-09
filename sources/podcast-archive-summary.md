@@ -6,7 +6,7 @@ Use it before opening full podcast source files.
 ## Counts
 
 - Episodes: 216
-- People: 459
+- People: 460
 - Topic candidates: 1105
 
 ## Episode Summaries
@@ -5820,6 +5820,7 @@ Use it before opening full podcast source files.
 - [Meryem Arik](https://datatalks.club/people/meryemarik.html): [https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html](https://datatalks.club/podcast/deploying-llms-in-production-fine-tuning-retrieval-open-source-api.html)
 - [Meysam Asgari-Chenaghlu](https://datatalks.club/people/meysamasgarichenaghlu.html): No podcast appearances found.
 - [Michael Munn](https://datatalks.club/people/michaelmunn.html): No podcast appearances found.
+- [Michael Shoemaker](https://datatalks.club/people/michaelshoemaker.html): No podcast appearances found.
 - [Michael Taylor](https://datatalks.club/people/michaeltaylor.html): No podcast appearances found.
 - [Micheal Lanham](https://datatalks.club/people/micheallanham.html): [https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html](https://datatalks.club/podcast/from-game-ai-to-modern-ai-agents.html)
 - [Miguel Morales](https://datatalks.club/people/miguelmorales.html): No podcast appearances found.
