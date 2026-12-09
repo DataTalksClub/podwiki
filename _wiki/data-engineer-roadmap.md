@@ -39,9 +39,9 @@ fit together. The same sequence can support analytics and software backgrounds.
 It also supports operations, QA, or a first technical role.
 
 To track your progress, download the free
-[Data Engineering Roadmap Tracker (PDF)](https://datatalks.club/downloads/data-engineering-roadmap-tracker.pdf).
-It follows the six core modules of the 2027 Data Engineering Zoomcamp, with
-readiness checks, a mini task for each module, and space to link your evidence.
+[Data Engineering Roadmap Tracker](https://datatalks.club/resources/data-engineering-roadmap-tracker).
+It lists the 14 concepts you need to learn to become a data engineer, each with
+a checklist and a mini task. The concepts follow the 2027 Data Engineering Zoomcamp.
 
 If you need to turn an existing background into hiring evidence, use the
 relevant transition page after this sequence:
