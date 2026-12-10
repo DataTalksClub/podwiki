@@ -43,7 +43,7 @@ To track your progress, download the free
 It lists the 14 concepts you need to learn to become a data engineer, each with
 a checklist and a mini task. The concepts follow the 2027 Data Engineering Zoomcamp.
 
-If you need to turn an existing background into hiring evidence, use the
+If you need to turn an existing background into portfolio work for hiring, use the
 relevant transition page after this sequence:
 
 - [[data-analyst-to-data-engineer=>Data Analyst to Data Engineer]] for analysts
@@ -54,7 +54,7 @@ relevant transition page after this sequence:
   moving toward data-platform automation.
   [[cite:from-devops-to-data-engineering-automation-open-source-volunteering=>From DevOps to Data Engineering]]
 - [[how-to-become-a-data-engineer-with-no-experience=>becoming a data engineer with no experience]]
-  when you need first-role evidence
+  when you need first-role projects
 
 The guidance is consistent across two episodes. [[person:jeffkatz=>Jeff Katz]]
 names the junior core as Python and SQL, plus cloud fundamentals and
@@ -73,7 +73,7 @@ early project around a real consumer problem before it adds more tools.
 That project requirement applies to every learner. Analysts who already have
 consumer and metric context should use
 [[data-analyst-to-data-engineer=>Data Analyst to Data Engineer]] to translate
-that context into transition evidence.
+that context into concrete transition projects.
 
 [[person:rahuljain=>Rahul Jain]] gives the hiring-side rule: candidates still
 need DBMS and SQL fundamentals. Data platforms change structure, but the
@@ -172,7 +172,7 @@ final tables. For deeper context, use
 
 After the fundamentals, build one small pipeline that moves data from a source
 to a trusted output. This is the center of the data engineer roadmap because it
-turns study into evidence.
+turns study into working code.
 
 The first pipeline should include:
 
@@ -206,7 +206,7 @@ catalog matching. He keeps uncertainty review in the workflow before he turns
 the work into reusable Python and cloud-based analysis habits.
 [[cite:from-radio-astronomy-to-machine-learning-and-data-engineering@10:39=>Applied ML]][[cite:from-radio-astronomy-to-machine-learning-and-data-engineering@21:31=>Applied ML]]
 
-Portfolio work later turns this stage into hiring evidence, but this stage has
+Portfolio work later turns this stage into concrete hiring projects, but this stage has
 a narrower goal. One pipeline should connect Python and SQL with orchestration.
 It should also include warehouse fundamentals and either Docker or a simple run command.
 [[cite:get-data-engineering-job-prep-and-interview=>Data Engineering Job Prep and Interview Guide]]
@@ -494,9 +494,9 @@ to tool collection.
 
 Use this as a pacing guide, not a promise. Move faster if you already know SQL,
 Python, or backend engineering, and move slower if you're learning programming
-from scratch. The sequence follows the podcast evidence above. Fundamentals
+from scratch. The sequence follows the podcast advice above. Fundamentals
 come before tool breadth, one finished pipeline comes before specialization,
-and reviewable proof comes before tool collecting.
+and reviewable projects come before tool collecting.
 
 Weeks 1-2 cover SQL and modeling through joins, windows, aggregations, and
 CTEs. Then add table grain, OLTP versus OLAP, and validation queries. Jeff
@@ -537,8 +537,8 @@ targeting, then use [[Job Search]] to
 turn the project into applications.
 
 If you add a certificate to the same period, use
-[[Data Engineering Certification]] to keep the credential tied to project
-evidence.
+[[Data Engineering Certification]] to keep the credential tied to finished
+projects.
 
 After that, choose one specialization based on your target role:
 
@@ -572,4 +572,4 @@ Turn the learning path into reviewable proof through
 [[Data Engineering Portfolio Projects]], then use [[Job Search]] for
 applications. If you come from another role, keep this sequence as the
 technical path. Use the analyst, data-science, QA, and DevOps transition pages
-for role-specific evidence.
+for role-specific examples.
