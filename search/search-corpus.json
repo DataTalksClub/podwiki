@@ -51351,6 +51351,19 @@
       "text": "The Real Cost of a Useful AI Feature podcast summary content/podcasts/s26/e01.yaml product analytics ianvanagas Episode: The Real Cost of a Useful AI Feature Source DataTalks.Club episode Watch on YouTube Listen on Spotify Listen on Apple Podcasts People Ian Vanagas Key Concepts product analytics Agent Summary Why it matters: The Real Cost of a Useful AI Feature Useful for: Future agents triaging product analytics and Ian's background and editorial role at PostHog; What makes a product engineer at PostHog; How PostHog works as an open source product context layer. Probably skip if: you do not need material from Ian Vanagas or you are not working on product analytics. Chapter Headers 0:40 Ian's background and editorial role at PostHog 3:24 What makes a product engineer at PostHog 6:08 How PostHog works as an open source product context layer 8:05 Building the product engineering muscle through user feedback loops 11:44 When AI features and agents cause surprise bills 15:48 Side project insurance, rate limits, and absorbing viral costs 20:13 Monitoring AI spend with observability from day one 25:42 Why pricing AI features is still unsolved 29:19 Free MCP access, bring your own subscriptions, and credit based billing 32:38 Launching an AI product safely without going bankrupt 40:11 Using waitlists and feature flags for alpha and beta rollouts 43:07 Key product analytics: activation, retention, and session replays 50:01 AI session tracking, error tracking, and MCP intent analytics 54:17 How PostHog gets recommended by AI assistants (SEO and word of mouth) 56:28 Choosing content topics and SEO/AEO tools at PostHog Source File content/podcasts/s26/e01.yaml"
     },
     {
+      "id": "podcast_summary:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "graph_id": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "level": "podcast_summary",
+      "document_type": "page",
+      "page_title": "From Ad-Hoc SQL to AI Agents",
+      "episode_slug": "s26e02-from-ad-hoc-sql-to-ai-agents",
+      "title": "From Ad-Hoc SQL to AI Agents",
+      "segment_title": "",
+      "url": "https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html",
+      "related_terms": "podcast_summary content/podcasts/s26/e02.yaml orchestration madhugurramkonda",
+      "text": "From Ad Hoc SQL to AI Agents podcast summary content/podcasts/s26/e02.yaml orchestration madhugurramkonda Episode: From Ad Hoc SQL to AI Agents Source DataTalks.Club episode Watch on YouTube Listen on Spotify People Madhu Gurramkonda Key Concepts orchestration Agent Summary Why it matters: From Ad Hoc SQL to AI Agents Useful for: Future agents triaging orchestration and Welcome and introduction to Madhu Gurramkonda; Career background and Amazon Fuse B2B partnerships; From ad hoc SQL requests and query banks to AI agents. Probably skip if: you do not need material from Madhu Gurramkonda or you are not working on orchestration. Chapter Headers 0:48 Welcome and introduction to Madhu Gurramkonda 2:59 Career background and Amazon Fuse B2B partnerships 6:52 From ad hoc SQL requests and query banks to AI agents 11:38 Early POC: training on SQL queries and structured instructions 16:55 Current two part architecture: user facing vs internal agents 21:18 User profiles, memory, and dataset knowledge base files 25:04 CI/CD updates and LLM as a judge validation 29:52 Escalating to human on call when the judge blocks a query 33:25 How the LLM judge evaluates queries online 39:17 Building trust through business user hackathons 44:09 Multi agent orchestration and on the fly HTML dashboards 48:24 Internal on call agent for upstream data pipelines 53:51 Team structure, MCP access, and hardest engineering challenges 57:33 Stakeholder adoption and closing thoughts Source File content/podcasts/s26/e02.yaml"
+    },
+    {
       "id": "podcast_summary:scaling-data-engineering-teams-self-service-platforms",
       "graph_id": "podcast:scaling-data-engineering-teams-self-service-platforms",
       "level": "podcast_summary",
@@ -56053,8 +56066,8 @@
       "title": "Madhu Gurramkonda",
       "segment_title": "",
       "url": "https://datatalks.club/people/madhugurramkonda.html",
-      "related_terms": "person",
-      "text": "Madhu Gurramkonda Madhu Gurramkonda's DataTalks.Club profile. person"
+      "related_terms": "person s26e02-from-ad-hoc-sql-to-ai-agents",
+      "text": "Madhu Gurramkonda Madhu Gurramkonda's DataTalks.Club person index record. person s26e02 from ad hoc sql to ai agents"
     },
     {
       "id": "person:madihakhalid",

@@ -5,9 +5,9 @@ Use it before opening full podcast source files.
 
 ## Counts
 
-- Episodes: 216
+- Episodes: 217
 - People: 460
-- Topic candidates: 1105
+- Topic candidates: 1116
 
 ## Episode Summaries
 
@@ -5532,6 +5532,31 @@ Use it before opening full podcast source files.
   - 54:17 - [How PostHog gets recommended by AI assistants (SEO and word of mouth)](https://www.youtube.com/watch?v=gmalsS9G7yw&t=3257)
   - 1 more chapter clips in the source file.
 
+### From Ad-Hoc SQL to AI Agents
+
+- Local page: [https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
+- Original episode: https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html
+- Source file: `content/podcasts/s26/e02.yaml`
+- Guests: [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html)
+- Source topics: No source topics.
+- Topic candidates: orchestration, amazon fuse b2b, fuse b2b partnerships, ad-hoc sql requests, sql requests query, requests query banks, query banks ai, banks ai agents, early poc training, poc training sql
+- Short summary: Madhu Gurramkonda explains how his team moved from writing one-off SQL queries to running AI agents for business analytics. He covers how the team keeps its data and instructions up to date, checks answers before people see them, and gets feedback from business users.
+- Chapter summary:
+  - 0:48 - [Welcome and introduction to Madhu Gurramkonda](https://www.youtube.com/watch?v=yvCRnYpspdc&t=48)
+  - 2:59 - [Career background and Amazon Fuse B2B partnerships](https://www.youtube.com/watch?v=yvCRnYpspdc&t=179)
+  - 6:52 - [From ad-hoc SQL requests and query banks to AI agents](https://www.youtube.com/watch?v=yvCRnYpspdc&t=412)
+  - 11:38 - [Early POC: training on SQL queries and structured instructions](https://www.youtube.com/watch?v=yvCRnYpspdc&t=698)
+  - 16:55 - [Current two-part architecture: user-facing vs internal agents](https://www.youtube.com/watch?v=yvCRnYpspdc&t=1015)
+  - 21:18 - [User profiles, memory, and dataset knowledge base files](https://www.youtube.com/watch?v=yvCRnYpspdc&t=1278)
+  - 25:04 - [CI/CD updates and LLM-as-a-judge validation](https://www.youtube.com/watch?v=yvCRnYpspdc&t=1504)
+  - 29:52 - [Escalating to human on-call when the judge blocks a query](https://www.youtube.com/watch?v=yvCRnYpspdc&t=1792)
+  - 33:25 - [How the LLM judge evaluates queries online](https://www.youtube.com/watch?v=yvCRnYpspdc&t=2005)
+  - 39:17 - [Building trust through business-user hackathons](https://www.youtube.com/watch?v=yvCRnYpspdc&t=2357)
+  - 44:09 - [Multi-agent orchestration and on-the-fly HTML dashboards](https://www.youtube.com/watch?v=yvCRnYpspdc&t=2649)
+  - 48:24 - [Internal on-call agent for upstream data pipelines](https://www.youtube.com/watch?v=yvCRnYpspdc&t=2904)
+  - 53:51 - [Team structure, MCP access, and hardest engineering challenges](https://www.youtube.com/watch?v=yvCRnYpspdc&t=3231)
+  - 57:33 - [Stakeholder adoption and closing thoughts](https://www.youtube.com/watch?v=yvCRnYpspdc&t=3453)
+
 ## People Index
 
 - [Rahul Jain](https://datatalks.club/people/16rahuljain.html): [https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html](https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html)
@@ -5784,7 +5809,7 @@ Use it before opening full podcast source files.
 - [Luís Oliveira](https://datatalks.club/people/luisoliveira.html): No podcast appearances found.
 - [Luis Serrano](https://datatalks.club/people/luisserrano.html): No podcast appearances found.
 - [Luke Whipps](https://datatalks.club/people/lukewhipps.html): [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html](https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html)
-- [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html): No podcast appearances found.
+- [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html): [https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
 - [Madiha Khalid](https://datatalks.club/people/madihakhalid.html): No podcast appearances found.
 - [Magdalena Konkiewicz](https://datatalks.club/people/magdalenakonkiewicz.html): No podcast appearances found.
 - [Magdalena Kuhn](https://datatalks.club/people/magdalenakuhn.html): No podcast appearances found.
@@ -6013,7 +6038,7 @@ Use it before opening full podcast source files.
 - `llms` (35): llms. Episodes: [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html](https://datatalks.club/podcast/how-to-grow-your-ml-engineering-career.html), [https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html](https://datatalks.club/podcast/from-startup-engineering-to-freelance-data-science.html), [https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html](https://datatalks.club/podcast/building-production-ml-platform-and-mlops-team.html), [https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html](https://datatalks.club/podcast/building-explainable-and-actionable-ai-ml-systems.html)
 - `software-engineering` (29): software engineering. Episodes: [https://datatalks.club/podcast/technical-writing-for-data-scientists.html](https://datatalks.club/podcast/technical-writing-for-data-scientists.html), [https://datatalks.club/podcast/machine-learning-decision-optimization.html](https://datatalks.club/podcast/machine-learning-decision-optimization.html), [https://datatalks.club/podcast/data-science-interview-and-cv-guide.html](https://datatalks.club/podcast/data-science-interview-and-cv-guide.html), [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html)
 - `data-quality` (29): data quality. Episodes: [https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html](https://datatalks.club/podcast/data-quality-data-observability-data-reliability.html), [https://datatalks.club/podcast/cloud-data-governance.html](https://datatalks.club/podcast/cloud-data-governance.html), [https://datatalks.club/podcast/analytics-engineer-skills-tools.html](https://datatalks.club/podcast/analytics-engineer-skills-tools.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
-- `orchestration` (21): orchestration. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html](https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html), [https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html](https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html), [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html)
+- `orchestration` (22): orchestration. Episodes: [https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html](https://datatalks.club/podcast/mlops-kubeflow-model-monitoring.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html](https://datatalks.club/podcast/production-ml-pipelines-with-aws-and-kafka.html), [https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html](https://datatalks.club/podcast/data-engineering-tools-modern-data-stack.html), [https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html](https://datatalks.club/podcast/scaling-data-engineering-teams-self-service-platforms.html)
 - `computer-vision` (21): computer vision. Episodes: [https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html](https://datatalks.club/podcast/from-physics-to-computer-vision-career-transition.html), [https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html](https://datatalks.club/podcast/from-software-engineer-to-machine-learning.html), [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html), [https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html](https://datatalks.club/podcast/nlp-team-hiring-and-production-mlops.html), [https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html](https://datatalks.club/podcast/data-science-for-public-policy-ethical-ai-social-impact.html)
 - `reproducibility` (19): reproducibility. Episodes: [https://datatalks.club/podcast/devrel-data-science-open-source-tools.html](https://datatalks.club/podcast/devrel-data-science-open-source-tools.html), [https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html](https://datatalks.club/podcast/dataops-principles-and-scalable-data-platforms.html), [https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html](https://datatalks.club/podcast/big-data-engineer-vs-data-scientist.html), [https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html](https://datatalks.club/podcast/machine-learning-engineering-production-best-practices.html), [https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html](https://datatalks.club/podcast/human-centered-mlops-and-model-monitoring.html)
 - `freelance` (19): freelance. Episodes: [https://datatalks.club/podcast/launch-and-build-retail-startup.html](https://datatalks.club/podcast/launch-and-build-retail-startup.html), [https://datatalks.club/podcast/freelancing-in-machine-learning.html](https://datatalks.club/podcast/freelancing-in-machine-learning.html), [https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html](https://datatalks.club/podcast/from-math-graduate-to-data-analytics.html), [https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html](https://datatalks.club/podcast/freelance-data-engineering-pricing-and-clients.html), [https://datatalks.club/podcast/how-to-break-into-data-science.html](https://datatalks.club/podcast/how-to-break-into-data-science.html)

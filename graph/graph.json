@@ -8,13 +8,13 @@
     "roadmaps": 12,
     "transitions": 16,
     "how_tos": 4,
-    "podcasts": 216,
+    "podcasts": 217,
     "persons": 461,
     "books": 100,
     "events": 221,
     "topics": 61,
-    "nodes": 1749,
-    "links": 27808
+    "nodes": 1750,
+    "links": 27812
   },
   "nodes": [
     {
@@ -10676,7 +10676,7 @@
       "title": "Madhu Gurramkonda",
       "url": "https://datatalks.club/people/madhugurramkonda.html",
       "count": 1,
-      "search": "Madhu Gurramkonda Madhu Gurramkonda's DataTalks.Club profile."
+      "search": "Madhu Gurramkonda Madhu Gurramkonda's DataTalks.Club person index record."
     },
     {
       "id": "person:madihakhalid",
@@ -13757,6 +13757,16 @@
       "url": "https://datatalks.club/podcast/from-academic-research-to-data-engineering-freelancing.html",
       "count": 1,
       "search": "From Academic Research to Lean Data Consulting: MVP Strategy, Problem First Thinking & Freelance Practice Building"
+    },
+    {
+      "id": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "From Ad-Hoc SQL to AI Agents",
+      "title": "From Ad-Hoc SQL to AI Agents",
+      "url": "https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html",
+      "count": 1,
+      "search": "From Ad Hoc SQL to AI Agents"
     },
     {
       "id": "podcast:production-ml-mlops-and-data-team-building",
@@ -106119,6 +106129,12 @@
       "weight": 4
     },
     {
+      "source": "person:madhugurramkonda",
+      "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "kind": "person-podcast",
+      "weight": 4
+    },
+    {
       "source": "person:marcellolarocca",
       "target": "podcast:algorithms-data-structures-for-engineers",
       "kind": "person-podcast",
@@ -114473,6 +114489,24 @@
     {
       "source": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
       "target": "wiki:product-analytics",
+      "kind": "podcast-topic",
+      "weight": 2
+    },
+    {
+      "source": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "target": "person:madhugurramkonda",
+      "kind": "podcast-link",
+      "weight": 1
+    },
+    {
+      "source": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "target": "person:madhugurramkonda",
+      "kind": "podcast-person",
+      "weight": 4
+    },
+    {
+      "source": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "target": "wiki:orchestration",
       "kind": "podcast-topic",
       "weight": 2
     },
