@@ -105,6 +105,12 @@ asset. That might be a modeled table, dashboard query, metric definition, or
 approved analytical view. Otherwise it can become a parallel BI stack with its
 own unreviewed definition of revenue, active users, trips, or student-pass usage.
 
+Madhu Gurramkonda describes selecting business-specific single-source-of-truth
+datasets for analytics agents, then keeping one knowledge-base file per dataset
+with table and column descriptions plus sample queries. In his team's workflow,
+a schema change triggers a proposed knowledge-file update that a teammate
+reviews before merging, tying the agent's context to dataset changes.[[cite:s26e02-from-ad-hoc-sql-to-ai-agents@15:44=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@23:43=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@25:04=>From Ad-Hoc SQL to AI Agents]]
+
 This is the same trust problem as a broken KPI dashboard. Leaders may need to
 verify daily sales, revenue, or stock availability before using a dashboard. In
 that case, the organization has a data product problem rather than an interface

@@ -5534,8 +5534,8 @@ Use it before opening full podcast source files.
 
 ### From Ad-Hoc SQL to AI Agents
 
-- Local page: [https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
-- Original episode: https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html
+- Local page: [https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents](https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents)
+- Original episode: https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents
 - Source file: `content/podcasts/s26/e02.yaml`
 - Guests: [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html)
 - Source topics: No source topics.
@@ -5809,7 +5809,7 @@ Use it before opening full podcast source files.
 - [Luís Oliveira](https://datatalks.club/people/luisoliveira.html): No podcast appearances found.
 - [Luis Serrano](https://datatalks.club/people/luisserrano.html): No podcast appearances found.
 - [Luke Whipps](https://datatalks.club/people/lukewhipps.html): [https://datatalks.club/podcast/get-data-scientist-job.html](https://datatalks.club/podcast/get-data-scientist-job.html), [https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html](https://datatalks.club/podcast/machine-learning-data-science-interview-prep.html)
-- [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html): [https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
+- [Madhu Gurramkonda](https://datatalks.club/people/madhugurramkonda.html): [https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents](https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents)
 - [Madiha Khalid](https://datatalks.club/people/madihakhalid.html): No podcast appearances found.
 - [Magdalena Konkiewicz](https://datatalks.club/people/magdalenakonkiewicz.html): No podcast appearances found.
 - [Magdalena Kuhn](https://datatalks.club/people/magdalenakuhn.html): No podcast appearances found.

@@ -207,6 +207,12 @@ boundaries. Feedback needs to update both the model-facing evaluation set and
 the workflow rules around the agent.
 [[cite:production-ready-ai-engineering=>Production AI Engineering]][[cite:s23e09-starting-data-conference-data-makers-fest-story@14:03=>AI Observability R&D]]
 
+In Madhu Gurramkonda's deployment, when the LLM judge blocked a user-facing
+response, it notified an internal agent stack. Its on-call agent first checked
+upstream pipelines, data receipt, and pending changes; it then filed a ticket
+with an upstream team or alerted human on-call. Madhu described the human as
+responding to agent requests after these first checks.[[cite:s26e02-from-ad-hoc-sql-to-ai-agents@32:33=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@49:32=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@50:27=>From Ad-Hoc SQL to AI Agents]]
+
 Attention is an operating constraint too. When many agents run in parallel, the
 operator becomes the bottleneck. [[person:pauldomanski=>Paul Domanski]] built an inbox
 that surfaces only the agents needing a response, because with fast parallel work he

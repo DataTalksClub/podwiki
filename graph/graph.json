@@ -14,7 +14,7 @@
     "events": 221,
     "topics": 61,
     "nodes": 1750,
-    "links": 27812
+    "links": 27817
   },
   "nodes": [
     {
@@ -13764,7 +13764,7 @@
       "collection": "podcast",
       "label": "From Ad-Hoc SQL to AI Agents",
       "title": "From Ad-Hoc SQL to AI Agents",
-      "url": "https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html",
+      "url": "https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents",
       "count": 1,
       "search": "From Ad Hoc SQL to AI Agents"
     },
@@ -116564,6 +116564,12 @@
     },
     {
       "source": "wiki:agent-ops",
+      "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:agent-ops",
       "target": "wiki:agent-engineering",
       "kind": "wiki-chip",
       "weight": 1
@@ -135812,6 +135818,12 @@
     },
     {
       "source": "wiki:data-product-adoption",
+      "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:data-product-adoption",
       "target": "wiki:a-b-testing",
       "kind": "wiki-related",
       "weight": 3
@@ -135983,6 +135995,12 @@
       "target": "wiki:streaming",
       "kind": "wiki-related",
       "weight": 3
+    },
+    {
+      "source": "wiki:data-product-adoption",
+      "target": "wiki:text-to-sql",
+      "kind": "wiki-chip",
+      "weight": 1
     },
     {
       "source": "wiki:data-product-intake-and-prioritization",
@@ -156585,6 +156603,12 @@
     {
       "source": "wiki:llm-evaluation-workflows",
       "target": "podcast:s25e09-building-ai-evaluations-you-can-actually-trust",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:llm-evaluation-workflows",
+      "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -183069,6 +183093,12 @@
     {
       "source": "wiki:text-to-sql",
       "target": "podcast:production-ready-ai-engineering",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:text-to-sql",
+      "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
       "kind": "wiki-chip",
       "weight": 1
     },

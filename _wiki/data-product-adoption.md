@@ -220,6 +220,15 @@ Sit in the meetings where decisions happen. Before building the polished system,
 sketch reports or workflows on paper.
 [[cite:last-mile-data-delivery-and-data-product-adoption-modern-data-stack@26:21=>Last-Mile Data Delivery]]
 [[cite:last-mile-data-delivery-and-data-product-adoption-modern-data-stack@39:32=>Last-Mile Data Delivery]]
+
+Madhu Gurramkonda's team ran repeated hackathons where business users tried
+complex questions they asked regularly on its [[text-to-sql=>Text-to-SQL]] agent
+and attempted to break it; several rounds of user-acceptance testing helped
+participants gain confidence. They
+grouped sessions across EMEA, India/APAC, and the Americas to reflect regional
+differences in data use, and recruited a data champion in each region to rally
+participants.[[cite:s26e02-from-ad-hoc-sql-to-ai-agents@39:17=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@43:01=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@43:36=>From Ad-Hoc SQL to AI Agents]]
+
 That same research and prototyping habit bridges into the
 [[product-designer-to-data-product-manager=>product designer to data product manager]]
 transition. It also belongs in the

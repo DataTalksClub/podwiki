@@ -138,6 +138,13 @@ have different data, policies, and pass thresholds. That pushes LLM evaluation
 toward tenant-specific golden sets and [[agent-ops=>Agent Ops]] traces rather
 than one global benchmark.[[cite:s23e03-future-of-ai-agents@43:30=>The Future of AI Agents]]
 
+Madhu Gurramkonda describes an online judge for analytics queries that compares
+generated joins with earlier human-written queries and checks results against
+reference outputs, the underlying data, and deterministic reports or dashboards.
+His team used a score out of ten with a pass threshold around eight or nine; a
+blocked answer was logged for investigation. This is one team's implementation,
+not a universal threshold.[[cite:s26e02-from-ad-hoc-sql-to-ai-agents@28:02=>From Ad-Hoc SQL to AI Agents]][[cite:s26e02-from-ad-hoc-sql-to-ai-agents@34:27=>From Ad-Hoc SQL to AI Agents]]
+
 ## Human Review and Failure Analysis
 
 Human review is most useful when the team is learning the failure taxonomy.
@@ -283,6 +290,10 @@ repeated or reframed query after a bad answer.
 can become [[synthetic-data=>synthetic data]], human labeling work, or new gold
 cases. They can also lead to updated prompts, fine-tuning examples, or new
 guardrail tests.
+
+In Madhu's team's workflow, when a user reported an incorrect answer, the team
+investigated why the judge missed it and added a validation point so the judge
+could catch that failure in later queries.[[cite:s26e02-from-ad-hoc-sql-to-ai-agents@35:59=>From Ad-Hoc SQL to AI Agents]]
 
 Production feedback also needs traces. Logs and traces let the team reconstruct
 whether the wrong output came from retrieval,

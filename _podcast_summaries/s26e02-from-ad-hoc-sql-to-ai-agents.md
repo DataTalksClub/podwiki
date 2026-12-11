@@ -2,7 +2,7 @@
 layout: podcast_summary
 title: "From Ad-Hoc SQL to AI Agents"
 source_episode: "content/podcasts/s26/e02.yaml"
-source_url: "https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html"
+source_url: "https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents"
 season: 26
 episode: 2
 guests: ["madhugurramkonda"]
@@ -16,7 +16,7 @@ spotify_url: "https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50"
 
 ## Source
 
-- [DataTalks.Club episode](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
+- [DataTalks.Club episode](https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents)
 - [Watch on YouTube](https://www.youtube.com/watch?v=yvCRnYpspdc)
 - [Listen on Spotify](https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50)
 
@@ -31,9 +31,9 @@ spotify_url: "https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50"
 
 ## Agent Summary
 
-- Why it matters: From Ad-Hoc SQL to AI Agents
-- Useful for: Future agents triaging orchestration and Welcome and introduction to Madhu Gurramkonda; Career background and Amazon Fuse B2B partnerships; From ad-hoc SQL requests and query banks to AI agents.
-- Probably skip if: you do not need material from Madhu Gurramkonda or you are not working on orchestration.
+- Why it matters: Madhu Gurramkonda explains how his team built business-analytics agents over governed datasets and tested them with business users.
+- Useful for: Future agents researching governed text-to-SQL, LLM judging of actual queries, escalation to human on-call, and adoption through repeated testing.
+- Probably skip if: the work does not involve business analytics agents, data governance, or user adoption.
 
 ## Chapter Headers
 
