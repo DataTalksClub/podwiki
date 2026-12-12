@@ -2,7 +2,7 @@
 layout: podcast_summary
 title: "From Ad-Hoc SQL to AI Agents"
 source_episode: "content/podcasts/s26/e02.yaml"
-source_url: "https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents"
+source_url: "https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html"
 season: 26
 episode: 2
 guests: ["madhugurramkonda"]
@@ -10,15 +10,17 @@ topics: ["orchestration"]
 summary_status: source-index
 youtube_url: "https://www.youtube.com/watch?v=yvCRnYpspdc"
 spotify_url: "https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50"
+apple_url: "https://podcasts.apple.com/us/podcast/from-ad-hoc-sql-to-ai-agents/id1541710331?i=1000807029226"
 ---
 
 # Episode: From Ad-Hoc SQL to AI Agents
 
 ## Source
 
-- [DataTalks.Club episode](https://datatalks.club/podcast/s26/e02-from-ad-hoc-sql-to-ai-agents)
+- [DataTalks.Club episode](https://datatalks.club/podcast/s26e02-from-ad-hoc-sql-to-ai-agents.html)
 - [Watch on YouTube](https://www.youtube.com/watch?v=yvCRnYpspdc)
 - [Listen on Spotify](https://open.spotify.com/episode/0Vc2ZANNpq9udWvjdnSr50)
+- [Listen on Apple Podcasts](https://podcasts.apple.com/us/podcast/from-ad-hoc-sql-to-ai-agents/id1541710331?i=1000807029226)
 
 ## People
 
