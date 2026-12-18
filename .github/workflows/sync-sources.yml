@@ -21,6 +21,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           path: podwiki
+          fetch-depth: 0
       - name: Checkout website source (people, books, events)
         uses: actions/checkout@v6
         with:
