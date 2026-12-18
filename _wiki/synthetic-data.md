@@ -31,9 +31,7 @@ datasets and industrial tabular data tied to physical processes.
 Synthetic data sits between [[Machine Learning]], [[Generative AI]],
 [[Deep Learning]], and [[Evaluation]]. It also belongs close to [[Simulation and
 Digital Twins]], [[Privacy Engineering for ML]], [[Data Governance]], and
-[[Data Quality and Observability]]. Generation changes a dataset, but it does
-not remove the need to preserve the signal, protect sensitive records, and prove
-value on a real decision.
+[[Data Quality and Observability]]. Generation changes a dataset, but teams still need to preserve the signal, protect sensitive records, and prove value on a real decision.
 
 ## Generated Examples as a Data Intervention
 

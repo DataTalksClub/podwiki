@@ -125,8 +125,7 @@ too.
 
 A first transition project should begin from a familiar analysis or model, not
 from a large new platform. Keep the business problem and evaluation metric
-clear, keep the model simple enough to explain, and add the engineering surface
-around it. Rapid prototypes and timeboxed experiments belong in the same path
+clear, keep the model simple enough to explain, and prepare it for production. Rapid prototypes and timeboxed experiments belong in the same path
 from experiment to production. So do MVP delivery, feature work, and testing.
 [[cite:machine-learning-engineering-production-best-practices=>Machine Learning Engineering Production Best Practices]]
 

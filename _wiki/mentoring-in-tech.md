@@ -17,7 +17,7 @@ related:
 Mentoring in tech is a relationship for getting outside perspective on a career
 decision, workplace challenge, role transition, or technical growth path. It
 can be a one-off conversation, a longer relationship, a company program, or a
-paid coaching-like service. The useful boundary isn't the format. The mentee
+paid coaching-like service. The mentee
 needs context, questions, and judgment from someone who has seen a similar
 situation before.[[cite:mentoring-in-tech-how-to-find-and-become-a-mentor=>How to Find a Mentor and Become One]]
 

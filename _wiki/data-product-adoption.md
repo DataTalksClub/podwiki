@@ -138,8 +138,7 @@ evaluation cases, or retrain models.
 
 ## Trust Before Usage
 
-Adoption breaks when trust breaks, so small operational signals are
-trust-building work rather than polish. Teams tell users when a data job failed
+Teams tell users when a data job failed
 or when numbers are safe to use. They also provide confidence intervals, QA
 dashboards, and explanations that business users can look at when they suspect a
 number.

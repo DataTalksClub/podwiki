@@ -64,9 +64,7 @@ then ranking estimates which query-result pairs fit the task.
 
 Candidate recall sets the upper bound for the rest of the system. If the
 retriever never returns the relevant product or passage, the ranker can't
-rescue it. The same applies to records and graph paths. RAG has the same
-failure mode: the model can only answer from the context the retriever places in
-the prompt.
+rescue it. The same applies to records and graph paths. In RAG, the model can't use a source the retriever leaves out of the prompt.
 [[cite:modern-search-systems-vector-databases-llms-semantic-retrieval@38:24=>Modern Search Systems]]
 [[cite:modern-search-systems-vector-databases-llms-semantic-retrieval@42:49=>Modern Search Systems]]
 

@@ -43,7 +43,7 @@ The MLOps infrastructure path starts with what a company already has. Git,
 Kubernetes, and CI/CD come before more specialized platform work. Registries,
 object storage, and model registry options come next.[[cite:pragmatic-and-standardized-mlops=>Pragmatic MLOps]]
 
-The adoption path starts with developer experience and trust. An MLOps team can
+Adoption starts with developer experience and trust. An MLOps team can
 collect pain points and deliver quick wins.[[cite:mlops-at-scale-reproducibility-adoption=>MLOps at Scale]]
 
 Deployment frequency shows when product teams see enough value to

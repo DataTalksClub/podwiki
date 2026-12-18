@@ -117,7 +117,7 @@ or deep learning. Teams may need data collection, governance, dashboards, and
 databases. They also need standard operating procedures and people who can
 maintain them. [[cite:data-science-and-analytics-for-nonprofits-tech-for-good=>Nonprofits]]
 
-The tool examples are deliberately ordinary. KoboToolbox supports structured
+KoboToolbox supports structured
 humanitarian data collection, and PostgreSQL supports open data storage.
 Dashboards, Python or R, and version control belong in the same practical
 toolset. Privacy practices and cloud deployment options do too. [[cite:data-science-and-analytics-for-nonprofits-tech-for-good=>Nonprofits]]
@@ -174,7 +174,7 @@ to detect stagnant-water or low-lying areas. [[cite:from-computer-vision-researc
 Teams make [[volunteer-data-engineering-projects=>volunteer data engineering
 projects]] credible by leaving reviewed data and deployment evidence for field
 handoff.
-The value wasn't a new architecture. Field teams got better focus, saved time,
+Field teams got better focus, saved time,
 and used nonprofit resources more effectively. [[cite:from-computer-vision-research-to-autonomous-driving-ai=>Applied CV]]
 
 These examples are related to [[healthcare-ml-validation-and-adoption=>healthcare

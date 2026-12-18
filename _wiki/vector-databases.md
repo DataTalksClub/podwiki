@@ -113,9 +113,7 @@ framing treats the vector database as the similarity index inside a larger
 ranking system.
 
 Here, the focus stays on the vector index. Embeddings arrive, the database
-indexes them, and nearest-neighbor retrieval returns candidates. The separate
-infrastructure question is whether that index lives inside the search engine or
-in a dedicated service.
+indexes them, and nearest-neighbor retrieval returns candidates. Teams can put that index inside the search engine or in a dedicated service.
 
 ## RAG Storage Role
 

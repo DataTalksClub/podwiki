@@ -21,7 +21,7 @@ A portfolio project is public evidence of judgment, not a tool demo. It
 connects a real problem to data, code, and evaluation. It also shows operation
 and a defensible interview story.
 
-Choose a project by evidence type. A strong project is reviewable, grounded in a
+Choose a project by what it demonstrates. A strong project is reviewable, grounded in a
 decision, and easy to discuss.
 
 [[Data Engineering Portfolio Projects]] covers pipeline and platform proof.

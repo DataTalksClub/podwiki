@@ -93,8 +93,7 @@ use those layers reliably.
 
 When those conventions turn into an organization design question, use
 [[data-mesh-vs-centralized-data-platform=>Data Mesh vs Centralized Data Platform]].
-It helps decide whether shared execution should remain centralized or whether
-domain teams should own more of the data-product surface.
+Use it to decide which responsibilities domain teams should take on for data products and which should stay centralized.
 
 ## Composition Tradeoffs
 

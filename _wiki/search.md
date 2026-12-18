@@ -17,8 +17,7 @@ related:
   - A/B Testing
 ---
 
-Search turns queries, prompts, and intent signals into useful product surfaces.
-Those surfaces may be ranked results, generated answers, or recommendations. It
+Search uses queries, prompts, and clues about what users want. It can return ranked results, generated answers, or recommendations. It
 sits above
 [[information-retrieval=>Information Retrieval]], [[search-relevance=>Search
 Relevance]], and [[production-search-evaluation=>Production Search Evaluation]].
@@ -73,9 +72,7 @@ find similar items. It may then combine recency, filters, popularity, and
 product weights before displaying results.
 [[cite:building-production-search-systems@34:00=>Building Search Systems]]
 [[cite:building-production-search-systems@45:11=>Building Search Systems]]
-The product question isn't whether lexical search, vector search, or graph
-search is fashionable. The question is which mix produces useful results under
-the constraints the team can operate.
+Choose a mix of search methods that gives useful results within the team's operating constraints.
 
 ## Matching Links, Not Matching Mechanics
 

@@ -228,8 +228,7 @@ work, freelancers can use
 [[open-source-ml-contributions=>open-source ML contributions]] as the same kind
 of proof when the contribution is relevant to the offer.
 
-Public writing can become a business-development surface even when it starts as
-learning notes. A useful technical blog gives prospects a way to discover the
+Public writing can bring in business even when it starts as learning notes. A useful technical blog gives prospects a way to discover the
 freelancer. It also gives workshop audiences concrete follow-up material and
 turns repeated explanations into proof that can travel beyond one conversation.[[cite:production-ready-ai-engineering@53:10=>Production AI Engineering]].
 

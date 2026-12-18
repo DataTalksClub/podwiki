@@ -14,8 +14,7 @@ Production is the point where a data system, ML system, or AI system becomes
 part of normal work. People depend on it. Other systems call it. Failures have
 a cost.
 
-Production is less a deployment label than an
-operating commitment. The team can release the system and observe its behavior.
+The team can release the system and observe its behavior.
 It can change the system, recover from failures, and explain outcomes.
 
 The useful boundary is dependence. A production system has an owner, a release

@@ -20,8 +20,7 @@ a resume.
 [[cite:postdoc-to-data-science-lead-career-transition=>From Postdoc to Data Science Lead]]
 [[cite:from-large-hadron-collider-to-data-science-research-software-engineering=>From Collider Physics to Data Science]]
 
-The main question is translation. Researchers need to turn research judgment and
-experimental discipline into evidence that a hiring team can evaluate. They also
+Researchers need to show hiring teams how they design experiments and interpret the results. They also
 need to translate code, collaboration, publications, and grants for product teams
 or consulting clients. Researchers comparing academic and industry signals should
 also read

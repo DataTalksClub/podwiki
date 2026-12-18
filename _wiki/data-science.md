@@ -63,8 +63,7 @@ Management]].
 
 Data science and analytics differ by emphasis, not by a hard wall. Reporting and
 diagnostics can sit beside product analysis, prediction, and experimentation on
-the same team. Hiring screens may also use similar signals for analysts and data
-scientists.
+the same team. Hiring screens may also use similar criteria for analysts and data scientists.
 [[cite:hiring-data-scientists-and-analysts=>Hiring Data Scientists and Analysts]]
 The role-level boundary belongs in [[Data Scientist Role]]. The field-level
 boundary is whether the work stops at measurement or changes a decision,

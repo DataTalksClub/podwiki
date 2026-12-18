@@ -106,8 +106,7 @@ changes may cache old data and recalculate when new inputs arrive.
 When those source changes come from mutable database rows, [[cdc=>CDC]] belongs
 with the same recovery question. The team has to compare what changed, what
 arrived, and what needs a rerun.
-The broader DataOps point: teams need to know which transformation produced a
-dataset and whether a rerun should reproduce it.
+Teams need to know which transformation produced a dataset and whether a rerun should reproduce it.
 [[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101]]
 
 ## Tool and Role Boundaries

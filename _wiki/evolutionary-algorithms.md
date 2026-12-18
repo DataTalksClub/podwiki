@@ -29,8 +29,7 @@ Evolutionary algorithms sit near
 [[machine learning]],
 [[deep learning]], and
 [[reinforcement learning]].
-The shared structure is search under feedback. A team defines a fitness signal
-and generates candidate solutions. It keeps stronger candidates, then mutates or
+The shared structure is search under feedback. A team defines a fitness function and generates candidate solutions. It keeps stronger candidates, then mutates or
 combines them until the result converges or the compute budget runs out.
 [[cite:from-game-ai-to-modern-ai-agents=>From Game AI to LLM Agents]]
 
@@ -164,10 +163,7 @@ gives the decision-optimization boundary a physical engineering case.
 Collaborative agents can resemble evolutionary search when they generate
 candidate outputs, exchange feedback, and refine a result.
 [[cite:from-game-ai-to-modern-ai-agents=>From Game AI to LLM Agents]]
-The comparison stays modest: a [[multi-agent-systems=>multi-agent system]] does
-not become an evolutionary algorithm only because agents collaborate. The useful
-connection is narrower. Agents generate candidates, exchange feedback, and
-refine outputs while teams still set stopping rules and compute limits.
+The comparison stays modest: a [[multi-agent-systems=>multi-agent system]] doesn't become an evolutionary algorithm only because agents collaborate. Teams still set the stopping rules and compute limits.
 
 Use [[game-ai-to-llm-agents=>Game AI to LLM Agents]] for Lanham's transition
 from game AI into LLM agents. Use

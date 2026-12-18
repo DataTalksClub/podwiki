@@ -302,7 +302,7 @@ the candidate can follow a tutorial.
 
 ## Avoid Tool-List Hiring
 
-Tool-list hiring is expensive because it hides the actual problem. A company
+Hiring for a list of tools can leave the team's actual problem unsolved. A company
 can hire someone with Kafka, Spark, and Kubernetes experience and still fail to
 fix bad metric definitions. It can still have broken source contracts or
 missing ownership.

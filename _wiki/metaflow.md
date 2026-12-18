@@ -14,7 +14,7 @@ Metaflow is a human-centered tool for building full-stack
 [[machine learning]] applications
 and software, developed at Outerbounds.
 [[cite:devrel-open-source-machine-learning=>DevRel Role for Machine Learning]]
-It works less as a feature checklist and more as an anchor for
+It connects
 [[developer experience]],
 [[machine learning infrastructure]]
 and [[developer relations]]

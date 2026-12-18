@@ -36,8 +36,7 @@ covers the same lifecycle.
 
 Simon Stiebellehner frames MLOps as people, operating habits, and technology
 working together. Feature stores, experiment trackers, and model registries are
-tools inside that operating model. The harder boundary is often the handoff
-between model teams, platform teams, and production owners.
+tools inside that operating model. Teams often struggle to agree on who does what across model development, platform engineering, and production.
 When that handoff becomes shared-service ownership, the
 [[ml-platform-engineer-role=>ML platform engineer role]] owns the reusable path
 rather than a single model.
@@ -210,9 +209,7 @@ conventions when teams repeat the same work.
 [[cite:building-production-ml-platform-and-mlops-team@17:14=>Production ML Platforms]][[cite:mlops-at-scale-reproducibility-adoption=>MLOps at Scale]]
 
 Theofilos Papapanagiotou describes maturity as a path from manual training to
-pipeline automation and later data-driven retraining. The useful question isn't
-whether a team has a named MLOps platform. It's whether another person can
-reproduce the run and deploy the approved artifact. They also need to observe
+pipeline automation and later data-driven retraining. Check whether someone else can reproduce the run and deploy the approved artifact. They also need to observe
 production behavior and respond when the model or data changes.
 [[cite:mlops-kubeflow-model-monitoring@27:01=>Mastering MLOps]][[cite:mlops-kubeflow-model-monitoring@30:08=>Mastering MLOps]]
 [[MLOps Adoption at Scale]] covers the larger rollout sequence.

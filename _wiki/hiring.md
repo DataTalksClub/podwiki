@@ -333,7 +333,7 @@ The same idea also needs a 30-60-90 plan with active listening, feedback, and
 structured learning.
 [[cite:data-science-leadership-hiring-mlops@12:52=>Data Science Leadership]][[cite:data-science-leadership-hiring-mlops@44:17=>Data Science Leadership]]
 
-Retention signals should feed back into role design. Team structure and career
+Use what you learn about retention to improve how you design roles. Team structure and career
 ladders affect whether a role can retain people. Junior presence, remote
 support, and internal mobility matter too.
 [[cite:data-science-job-red-flags-and-mismatched-roles=>Data Science Jobs]]

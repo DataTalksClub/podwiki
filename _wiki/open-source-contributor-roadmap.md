@@ -51,7 +51,7 @@ context and outcome. [[Open Source]] covers the broader community and tooling
 definition. This path focuses on what to do next.
 
 Good-first issues, docs, and non-code work are valid entry points. Spaces demos
-and GitHub work become portfolio signals. Large codebases and PR workflow become
+and GitHub work become work to include in a portfolio. Large codebases and PR workflow become
 part of the learning path, along with tests and rejection.
 [[cite:hugging-face-contributions-and-nlp-portfolio=>Hugging Face Contributions]]
 
@@ -159,8 +159,7 @@ Demo-first technical content adds a simple standard. Define the goal, build a
 working walkthrough, and keep enough pace for viewers to finish the task.
 [[cite:practical-devrel-demofirst-education-and-open-source=>Developer Advocacy Through Community Impact]]
 
-For portfolio-facing ML work, [[person:mervenoyan=>Merve Noyan]] also points to
-a hosted demo as a lower-friction review surface. A Streamlit or Gradio app in
+For portfolio-facing ML work, [[person:mervenoyan=>Merve Noyan]] also recommends a hosted demo to make the work easier to review. A Streamlit or Gradio app in
 Hugging Face Spaces lets a reviewer see what the model does without cloning the
 repository or reconstructing its environment. The UI complements—not
 replaces—the code, tests, README, and contribution trail.

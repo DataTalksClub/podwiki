@@ -90,8 +90,7 @@ User research and observability metrics belong there too.[[cite:ml-product-manag
 
 ## From Bespoke Pipelines to Enablement
 
-Platform teams convert repeated hand-built paths into reusable
-services.[[cite:scaling-data-engineering-teams-self-service-platforms=>Self-Service Platforms]]
+Platform teams turn manual tasks they do repeatedly into reusable services.[[cite:scaling-data-engineering-teams-self-service-platforms=>Self-Service Platforms]]
 That makes [[Data Engineering Platforms]] shared product surfaces, not piles of
 isolated pipelines.
 

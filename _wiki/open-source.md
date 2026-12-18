@@ -418,7 +418,7 @@ project.
 
 ## Limits
 
-These episodes also put limits around the signal. Open source doesn't prove
+These episodes also show what open source can and can't demonstrate. Open source doesn't prove
 that a tool has product-market fit. It doesn't prove that a contributor can do
 every part of a paid role. It also doesn't remove the need for governance,
 support, security, or licensing decisions. Teams still need commercial

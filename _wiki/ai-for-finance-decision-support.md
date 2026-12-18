@@ -37,8 +37,7 @@ speed without adding complexity. The framing is AI that augments finance rather
 than automates it. Compliance, explainability, and trust stay in scope.
 [[cite:s22e06-from-black-box-systems-to-augmented-decision-making=>From Black-Box Systems to Augmented Decision-Making]]
 
-That distinction matters because the finance workflow isn't just data
-retrieval. In strategic finance roles, much of the work is chasing updates and
+In strategic finance roles, much of the work is chasing updates and
 stitching together spreadsheet numbers. Teams also ask whether data is complete
 or current.
 [[cite:s22e06-from-black-box-systems-to-augmented-decision-making=>From Black-Box Systems to Augmented Decision-Making]]

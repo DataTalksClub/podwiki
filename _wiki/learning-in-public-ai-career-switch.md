@@ -201,8 +201,7 @@ His LinkedIn advice is practical rather than generic branding. Timing and
 comments help distribution when the posts have a clear topic. Authentic formats
 matter only when the person has a niche and concrete work to reference.
 [[cite:how-to-stand-out-in-data-science@57:30=>Data Science Career Playbook]][[cite:how-to-stand-out-in-data-science@62:24=>Data Science Career Playbook]]
-For a switcher, visibility should route readers back to projects, notes, and
-role evidence rather than replace them.
+Share your projects and notes so readers can see the skills you bring to the new role.
 
 The DevRel route adds a nontraditional path. Blogging, tutorials, and visible
 portfolio work can help a learner enter community-facing technical roles even

@@ -143,7 +143,7 @@ tradeoff in more detail.
 
 ## Production Engineering
 
-Generative AI production work starts when the demo has to survive real users.
+Generative AI production work starts when the demo has to work for real users.
 Teams then have to handle cost limits, latency targets, data drift, and
 repeatable evaluation.
 

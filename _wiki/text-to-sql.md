@@ -151,8 +151,7 @@ expanding the prompt.
 ## Data Readiness Limits
 
 Text-to-SQL can widen access to analysis, but it can't repair weak data
-readiness. If ingestion is failing or upstream structures keep changing, the
-assistant will surface the same problem faster. The same risk applies when SQL
+readiness. If ingestion is failing or upstream structures keep changing, the assistant will expose the same problem faster. The same risk applies when SQL
 logic is wrong or lineage is unclear.[[cite:mindful-data-strategy-for-business-impact=>Mindful Data Strategy]]
 
 Reliability status should travel with the answer. A dashboard traffic-light

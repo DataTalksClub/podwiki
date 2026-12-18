@@ -68,7 +68,7 @@ DLT support for headless Delta Lake also makes Delta relevant outside a single
 large managed platform.
 [[cite:trends-in-modern-data-engineering@30:31=>Modern Data Engineering Trends]]
 
-The Databricks-adjacent evidence is narrower. A big-data engineering workflow
+A big-data engineering workflow
 mentions a Delta Lake introduction from Databricks. The same conversation later
 references Databricks training while discussing Spark learning paths.
 [[cite:big-data-engineer-vs-data-scientist=>Big Data Engineer vs Data Scientist]]

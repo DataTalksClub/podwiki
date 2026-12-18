@@ -33,8 +33,7 @@ covers file systems, data lakes, and SQL databases.
 [[cite:trends-in-modern-data-engineering@25:58=>Modern Data Engineering Trends]]
 
 That definition is narrower than "replace the warehouse". DuckDB gives teams a
-local OLAP engine and a portable way to query files. It doesn't provide the
-full operating surface of a warehouse, lakehouse, catalog, or governed platform.
+local OLAP engine and a portable way to query files. It doesn't provide the full operating capabilities of a warehouse, lakehouse, catalog, or governed platform.
 Teams still need ingestion and scheduling around it. They also need metadata,
 ownership, tests, and access controls.
 

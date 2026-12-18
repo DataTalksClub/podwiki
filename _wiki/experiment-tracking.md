@@ -154,8 +154,7 @@ control and CI/CD. It also sits near containers, registries, serving, and
 monitoring.
 [[cite:mlops-at-scale-reproducibility-adoption=>MLOps at Scale]]
 
-Maturity signals include version control and CI/CD. Other signals include
-registries, documentation, reproducibility, and traceability.[[cite:pragmatic-and-standardized-mlops=>Pragmatic MLOps]]
+Use version control and CI/CD. Registries and documentation also help teams reproduce and trace experiments.[[cite:pragmatic-and-standardized-mlops=>Pragmatic MLOps]]
 Tracking doesn't replace testing and packaging. It doesn't replace deployment or
 [[production]] monitoring either. It gives those later steps a recoverable
 model-history record.

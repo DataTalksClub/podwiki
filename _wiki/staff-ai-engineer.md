@@ -27,7 +27,7 @@ data science matters too. Annotation, UI engineering, and legal partners can be
 part of the same work.
 [[cite:from-academia-to-staff-ai-engineer-interviews-and-career-growth@07:30=>Transitioning from Academia to Industry as a Staff AI Engineer]]
 
-That makes the staff AI engineer a level concept as much as a job title. The
+The
 role sits above the general
 [[AI Engineer Role]] because it
 adds broader ownership. Staff AI engineers decide which AI systems should exist,

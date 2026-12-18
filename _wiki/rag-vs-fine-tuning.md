@@ -24,7 +24,7 @@ RAG and fine-tuning change different parts of an LLM system.
 answer time. Fine-tuning changes model behavior through examples, weights, or
 adapters.
 
-Before choosing a technique, ask where the failure lives. Use
+Before choosing a technique, identify the failure. Use
 [[retrieval-augmented-generation=>retrieval-augmented generation]]
 when the model lacks current, reviewable source context. Use fine-tuning when
 examples show a stable gap in tone, domain language, task behavior, or output

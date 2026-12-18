@@ -146,7 +146,7 @@ decision.[[cite:responsible-explainable-ai-bias-detection=>Responsible and Expla
 Fairness and business tradeoffs stay together. Accuracy versus interpretability
 and ethics versus profitability are product decisions. Human review and drift
 stay in scope too. Feedback loops, regulated-industry sensitivity, AutoML risk,
-and professional responsibility complete the review surface.[[cite:responsible-explainable-ai-bias-detection=>Responsible and Explainable AI]]
+and professional responsibility complete the review.[[cite:responsible-explainable-ai-bias-detection=>Responsible and Explainable AI]]
 
 Those controls connect
 [[responsible AI and governance]]

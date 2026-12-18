@@ -102,9 +102,7 @@ Nemanja Radojkovic described ML engineering as adapting model workflows to
 those existing processes, not bypassing them.
 [[cite:mlops-and-ml-engineering-in-finance@23:39=>MLOps and ML Engineering in Finance]]
 Release discipline transfers from DevOps through separated environments,
-controlled promotion, and operational handoff. MLOps adds model-specific
-approval evidence. That evidence covers model behavior, monitoring, and the risk
-of changing predictions even when the service deployment path looks familiar.
+controlled promotion, and operational handoff. MLOps adds model-specific approval checks covering model behavior, monitoring, and the risk of changing predictions even when the service deployment path looks familiar.
 
 At scale, MLOps practice starts with CI and repository structure.
 Parameterization and tests come with that base. Dependency management,
@@ -177,7 +175,7 @@ starts with experiment tracking and registries, then covers serving plus
 orchestration. Metadata, lineage, and logging stay in scope too.
 [[cite:building-production-ml-platform-and-mlops-team=>Building Production ML Platforms]]
 
-Ownership can't be a simple handoff from data scientist to software engineer.
+Data scientists and software engineers need to agree on what each team will do.
 Failures occur when data scientists hand model code or APIs to software
 engineers. The risk grows when shared vocabulary, expectations, and
 documentation are missing.

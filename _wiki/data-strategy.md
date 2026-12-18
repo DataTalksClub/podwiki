@@ -360,5 +360,5 @@ waste-collection routing and healthcare
 access.
 [[cite:data-science-and-analytics-for-nonprofits-tech-for-good=>Analytics for Nonprofits]]
 
-The strategy question is the same as in private-sector teams. Invest in people,
+Invest in people,
 processes, and technology together, or the data never changes decisions.

@@ -312,8 +312,7 @@ validation, and a repeatable run path.
 
 Don't self-filter too aggressively because Jeff says hiring teams often accept
 candidates with gaps. Job descriptions describe an ideal candidate, while the
-actual hire often has gaps. Your job is to make the strongest relevant evidence
-visible.[[cite:get-data-engineering-job-prep-and-interview=>job description gaps]]
+actual hire often has gaps. Your job is to show the strongest relevant work.[[cite:get-data-engineering-job-prep-and-interview=>job description gaps]]
 
 ## Related Pages
 

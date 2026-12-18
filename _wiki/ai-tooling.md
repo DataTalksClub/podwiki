@@ -152,7 +152,7 @@ Engineering]].[[cite:building-agentic-ai-engineering-tooling-retrieval-evaluatio
 
 Agent tooling shows up when a system must plan, call tools, and update state
 inside a workflow. Autonomy and objectives are only part of the system. Tools,
-memory, and knowledge stores define one side of the engineering surface.
+memory, and knowledge stores define one part of the engineering work.
 Single-step planning, multi-pass execution, and self-reflection define another
 side.[[cite:building-agentic-ai-engineering-tooling-retrieval-evaluation=>Building Agentic AI Systems]]
 

@@ -214,8 +214,7 @@ Open-source and freelance work can broaden data careers.[[cite:from-startup-engi
 The solo-business version of that broad data role is
 [[solopreneur-data-scientist=>solopreneur data scientist]].
 
-Textualize adds a hiring route. Public open-source work can become the hiring
-surface for the startup. Contributions and public code aren't mandatory for
+Textualize adds a hiring route. A startup can look at public open-source contributions when evaluating candidates. Contributions and public code aren't mandatory for
 every hire. They give the team real work and collaboration to evaluate before
 interviews become abstract.[[cite:open-source-turned-into-career-and-startup-creation@44:38=>Textualize hiring signals]]
 

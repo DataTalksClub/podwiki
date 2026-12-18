@@ -261,8 +261,7 @@ pipelines.
 
 ## Interview Story
 
-Your story shouldn't sound like an escape from data science. It should sound
-like a move toward upstream ownership
+Your story shouldn't sound like an escape from data science. Explain why you want to maintain the pipelines that supply the data
 ([[Career Transitions in Data]]).
 
 Use a concrete narrative:

@@ -55,7 +55,7 @@ happens when screening rewards tool matches instead of the actual problem and
 role fit.
 [[cite:how-to-stand-out-in-data-science=>Career Playbook]]
 
-The same keyword trap can swing the market from one noisy label to another. A
+A
 company can overcorrect from "data scientist" to "data engineer". It can still
 miss the capability it needs if the posting never names the work or team
 boundary.
@@ -85,9 +85,7 @@ decision support and deployed ML systems. For analysts, it should separate BI
 reporting and product analytics from stakeholder analysis and
 [[Analytics Engineering]].
 
-For teams trying to [[hire-data-engineers=>hire data engineers]], the
-description should name the operating surface, such as pipelines and platform
-infrastructure. It may also include data models, governance controls, or
+For teams trying to [[hire-data-engineers=>hire data engineers]], the description should explain what the engineer will work on, such as pipelines and platform infrastructure. It may also include data models, governance controls, or
 production ownership.
 
 Level matters as much as title. Junior data-engineering descriptions should

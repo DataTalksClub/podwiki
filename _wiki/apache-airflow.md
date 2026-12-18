@@ -178,7 +178,7 @@ pipeline service, use [[Orchestration]], [[ML platforms]], and
 
 ## Local Learning and Portfolio Use
 
-Airflow is a strong portfolio signal only when it coordinates a real pipeline.
+Include Airflow in your portfolio if it coordinates a real pipeline.
 It's weaker when the project is just a DAG screenshot. A useful Airflow project
 shows task order, logs, failure handling, and rerun or backfill evidence.
 [[Orchestration]] owns the same learning boundary across non-Airflow tools.
@@ -208,8 +208,7 @@ on AWS.
 [[cite:get-data-analytics-and-data-engineering-job@21:25=>Get a Data Analytics and Data Engineering Job]]
 [[cite:get-data-analytics-and-data-engineering-job@50:30=>Get a Data Analytics and Data Engineering Job]]
 
-The distinct Airflow signal comes from visible DAG behavior, not the Docker
-Compose file. Course projects are less convincing than a customized project with
+Show what the DAG does when it runs. Course projects are less convincing than a customized project with
 a specific purpose and candidate-owned choices.
 [[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101]]
 [[cite:production-ml-pipelines-with-aws-and-kafka@41:06=>From Notebooks to Production]]

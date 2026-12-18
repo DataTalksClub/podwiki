@@ -17,8 +17,7 @@ related_wiki:
 ---
 
 Data roles are easier to compare by ownership than by title. In
-practice, an analyst explains what happened. A data scientist turns ambiguous
-questions into evidence, experiments, and models.
+practice, an analyst explains what happened. A data scientist turns ambiguous questions into findings, experiments, and models.
 
 A data engineer makes data reliable enough for other people to use. An
 analytics engineer turns raw data into trusted business models. A machine

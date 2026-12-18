@@ -121,8 +121,7 @@ covered in [[Notebook to Production AI Systems]].
 
 ## Career Fit
 
-Choose a software engineering path when you want the center of gravity to be
-product code and interfaces. It fits people who want architecture,
+Choose a software engineering path when you want to focus on product code and interfaces. It fits people who want architecture,
 reliability, releases, and maintainability. Choose a machine learning path when
 you also want to own data-shaped behavior. That means metrics, features,
 labels, and baselines. It also means error analysis, model behavior, and

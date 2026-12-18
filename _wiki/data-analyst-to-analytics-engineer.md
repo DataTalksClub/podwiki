@@ -176,7 +176,7 @@ one-off analysis.
 
 ## Prove the Transition With Portfolio Work
 
-Portfolio evidence should show the move from one-off analysis to reusable data
+Portfolio projects should show the move from one-off analysis to reusable data
 work. A general analyst portfolio can show exploratory analysis and
 visualization. The transition project has to go further: it should turn
 analyst logic into a trusted model layer.[[cite:from-math-graduate-to-data-analytics=>How to Break into Data Analytics]]

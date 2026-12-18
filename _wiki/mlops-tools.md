@@ -28,9 +28,7 @@ selection starts with categories and selection criteria, after
 [[MLOps Architecture]] has named the component map. [[MLOps Engineer]] covers
 who keeps the path usable, and [[MLOps Roadmap]] covers rollout order.
 
-The useful stack isn't the longest vendor list. It's the smallest set of tools
-and conventions that makes the model lifecycle repeatable for the team running
-it. Choose tools by category and tradeoff, starting from the team's operating
+Choose the fewest tools and conventions your team needs to manage models consistently from training through production. Choose tools by category and tradeoff, starting from the team's operating
 constraints. New tools don't solve organizational problems by themselves. Large
 companies often already have Kubernetes plus existing version control, CI/CD,
 orchestration, and deployment infrastructure.
@@ -93,8 +91,7 @@ and deployment or rollback path.
 
 Teams with limited budget or strict governance can start a registry as a
 tactical solution, even an S3 bucket. The condition is that it creates a
-controlled path while the team works toward a strategic registry. The risk is
-letting that setup become invisible. Teams still need naming, ownership,
+controlled path while the team works toward a strategic registry. Teams still need naming, ownership,
 versioning, and links back to training and deployment evidence.
 [[cite:mlops-and-ml-engineering-in-finance=>MLOps in Finance]]
 

@@ -113,8 +113,7 @@ KPIs become useful when teams can see them and review them. They matter when
 teams change decisions after the numbers move. Sroka's operational section
 covers KPI prioritization, review cadence, and dashboard visibility. It also
 covers executive communication.[[cite:ml-engineering-kpis-and-metrics-strategy=>KPI Design and Metrics Strategy]]
-He recommends a small shortlist rather than a broad wall of numbers, because too
-many KPIs weaken the decision signal.
+He recommends tracking only the KPIs that guide a decision.
 
 Barak adds the reliability concern. In the mindful data strategy episode, core
 KPI diagnosis makes dashboard trust part of governance. The traffic-light

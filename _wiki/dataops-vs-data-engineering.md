@@ -140,7 +140,7 @@ Data Observability]] covers the model-facing boundary.
 Ownership and documentation belong there too, and [[person:barrmoses=>Barr Moses]]
 shows why the operating layer matters. A pipeline can run successfully while the
 data is wrong, so teams need logs and lineage. They also need ownership and SLAs
-to turn observability signals into action.
+to turn observability checks into action.
 [[cite:data-quality-data-observability-data-reliability=>Data Observability Explained]]
 
 The split is simple: data engineering changes the data path, while DataOps

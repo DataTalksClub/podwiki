@@ -44,9 +44,7 @@ The model lifecycle belongs with [[ML Platforms]], while the compute, serving,
 and monitoring components behind ML workloads belong with
 [[Machine Learning Infrastructure]].
 
-The platform question is which capabilities belong in the shared foundation,
-where teams draw ownership boundaries, and how adoption changes the
-architecture. [[Data Engineering]] covers the
+Teams must decide what to share, who will maintain each part of the platform, and how wider adoption will affect its design. [[Data Engineering]] covers the
 broader discipline. [[DataOps]] and
 [[DataOps Platforms]] cover the
 operating model. [[dataops-vs-data-engineering=>dataops vs data engineering]]

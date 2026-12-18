@@ -131,8 +131,7 @@ He defines public presence around purpose and positioning, covers Medium and
 LinkedIn publishing, and connects audience work to online courses and course
 design.
 
-For a solopreneur, public work isn't only attention because it tells buyers
-which problems the person can handle.
+Public work lets potential buyers see which problems a solopreneur can handle.
 
 Pauline Clavelloux gives the indie-hacker version. Twitter helped her launch and
 learn distribution for small products. Pieter Levels' many-projects model showed

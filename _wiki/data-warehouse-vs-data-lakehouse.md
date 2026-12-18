@@ -119,7 +119,7 @@ modeled schemas and permissions near the consumer-facing tables. Tests, BI
 semantics, and dbt-style documentation stay there too.
 [[cite:data-engineering-tools-modern-data-stack=>ETL vs ELT and the Modern Data Stack]][[cite:data-led-growth-event-tracking-and-reverse-etl=>Data-Led Growth Stack]]
 
-Lakehouse trust has more moving parts. Governance spans object storage,
+Governance spans object storage,
 catalogs, compute engines, and downstream consumers. Ingress and egress stay
 near that control path. Versioning and lineage do too.
 [[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101 for Scaling Data Platforms]]

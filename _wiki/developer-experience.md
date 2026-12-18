@@ -103,9 +103,7 @@ policy have to be usable too.
 
 ## Docs, Templates, and Examples
 
-Documentation, templates, and examples are developer-experience infrastructure.
-README files, guides, and examples are the minimum surface that helps people use
-and contribute to a project. API references belong in that surface too.
+Give developers README files, guides, templates, and examples to help them use and contribute to the project. API references belong in that surface too.
 [[cite:open-source-ml-contributions=>Contribute to Open Source ML]]
 
 Beyond docs, reproducible issues and tests turn

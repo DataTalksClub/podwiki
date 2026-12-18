@@ -35,8 +35,7 @@ team, and the expected level.
 The recruiter-side version starts from the job description and the
 hiring-manager discussion. It then checks profiles for matching keywords,
 experience, education, and concrete responsibilities.[[cite:hiring-data-scientists-and-analysts=>Hiring Data Scientists]]
-The strongest signal isn't a title. It's evidence of what the person personally
-did.
+A title matters less than what the person personally did.
 
 On the candidate side, the CV is a landing page for the next hiring step. The
 reader should see the relevant contribution quickly, without unrelated detail
@@ -85,7 +84,7 @@ parsing.
 
 ## Signals Recruiters Look For
 
-Personal contribution is the strongest signal. A profile with only company names
+Recruiters pay closest attention to what the candidate did. A profile with only company names
 gives the recruiter little to evaluate, and titles and company descriptions
 aren't enough either.[[cite:hiring-data-scientists-and-analysts=>Hiring Data Scientists]]
 

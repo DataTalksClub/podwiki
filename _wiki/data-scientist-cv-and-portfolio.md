@@ -47,9 +47,7 @@ the CV has to translate publications, lab code, or research software into
 data-science evidence.
 
 Candidates face the same rule in interviews because hiring teams use project
-walkthroughs to test ownership, impact, and business context. A portfolio item
-has to survive follow-up
-questions about method, metrics, tradeoffs, and results.[[cite:data-interview-behavioral-and-portfolio-prep-guide=>Ace Data Interviews]].
+walkthroughs to test ownership, impact, and business context. Be ready to explain your methods, metrics, tradeoffs, and results.[[cite:data-interview-behavioral-and-portfolio-prep-guide=>Ace Data Interviews]].
 Candidates can also target public portfolio work through unsolicited redesigns,
 product clones, and case studies. Swyx says those artifacts let a hiring team
 look at how someone thinks about a specific product or role.
@@ -224,7 +222,7 @@ with feedback and real-world impact.[[cite:applied-llm-research-and-career-growt
 
 A dataset can be the portfolio asset when the candidate finds a missing public
 resource, handles the collection and licensing work, and shows basic analysis.
-That helps other learners use it. The career signal isn't only the upvotes. The
+That helps other learners use it. The
 gap selection, collection effort, and reuse work matter too.[[cite:applied-llm-research-and-career-growth-in-practice@33:24=>Applied LLM Research and Career Growth]]
 [[cite:applied-llm-research-and-career-growth-in-practice@41:13=>Applied LLM Research and Career Growth]]
 

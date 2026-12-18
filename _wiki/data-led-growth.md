@@ -129,8 +129,7 @@ a product analytics tool can show directly.
 
 Experiments add another layer to product analytics, which shouldn't stop at
 before-and-after charts. Randomization follows the clinical-trial analogy.
-Assignment tracking and monitoring keep the test honest, and metric stability
-and seasonality affect the read.
+Track assignments and monitor the test, then account for seasonality and metric stability when interpreting the results.
 [[cite:ab-testing-and-product-experimentation=>Product Analytics and A/B Testing]]
 
 These details matter for data-led growth. A growth team can collect the right
@@ -217,8 +216,7 @@ activation, and experiment readouts.
 Product operations teams may own tools and prototypes when the company doesn't
 have a mature data team.
 
-The practical rule is to keep ownership close to both the product question and
-the data system. Product and growth teams should know what the event means.
+Product and growth teams should know what the event means.
 Engineers should know where and how the event fires. Data teams should know how
 it moves, how it's modeled, and where it's activated. Without those shared
 responsibilities, the stack can produce dashboards, campaigns, and alerts that

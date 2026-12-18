@@ -17,9 +17,7 @@ related:
 
 An ML platform is the shared internal product that helps teams move models from
 experiments into reliable production systems. It's more than a cluster or a
-notebook service. It's also more than a catalog of MLOps tools. The platform
-owns the supported operating surface for self-service workflows and lifecycle
-services. It also owns guardrails, adoption, and governance across teams.
+notebook service. It's also more than a catalog of MLOps tools. Teams use the platform to run self-service workflows and manage models throughout their lifecycle. It also owns guardrails, adoption, and governance across teams.
 
 The platform gives teams a reusable path for training and tracking. The same
 path then extends to registering, deploying, monitoring, and governing models
@@ -236,9 +234,7 @@ reference architecture alone isn't enough reason to add every component.
 
 In finance, that same standardization can show up as internal libraries and a
 FastAPI framework. Those shared pieces let teams reuse serving, integration,
-and operational patterns instead of rebuilding them project by project. The
-platform value is the shared path and governance surface around that reuse, not
-just the framework choice.[[cite:mlops-and-ml-engineering-in-finance@43:39=>ML Engineering in Finance]]
+and operational patterns instead of rebuilding them project by project. [[cite:mlops-and-ml-engineering-in-finance@43:39=>ML Engineering in Finance]]
 
 Tool-agnostic engineering fundamentals and a coherent user path matter more than
 a fixed universal stack.[[cite:pragmatic-and-standardized-mlops=>Pragmatic MLOps]]

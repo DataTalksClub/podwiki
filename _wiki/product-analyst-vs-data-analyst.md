@@ -151,7 +151,7 @@ that boundary, use [[Data Analyst vs Analytics Engineer]].
 ## Title Choice
 
 Both roles need SQL, metric definition, dashboard literacy, and communication.
-Choose the title from the decision surface, not the tool list. Use product
+Choose the title based on the decisions the analyst will support. Use product
 analyst when the work depends on user journeys and product events. The product
 title also fits cohorts, experiment design, guardrail metrics, and launch
 readouts.

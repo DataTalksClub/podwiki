@@ -116,8 +116,7 @@ if the serialized artifact can run untrusted code.
 
 ## Regulated Deployment and Trust
 
-Production controls must survive deployment and model updates in regulated
-finance.[[cite:mlops-and-ml-engineering-in-finance=>MLOps]]
+Production controls must keep working after deployment and model updates in regulated finance.[[cite:mlops-and-ml-engineering-in-finance=>MLOps]]
 Teams use release management and approvals to build trust. DevOps work supports
 the same trust.
 Finance and other regulated settings need auditable controls and change review.

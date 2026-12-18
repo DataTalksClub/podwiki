@@ -281,8 +281,7 @@ appears in stakeholder demos and user feedback. Teams also use it for RAG
 quality checks, LLM outputs, and incident investigation.
 
 Stakeholders need to see how the model behaves. A demo or report isn't enough
-when people own the workflow. User feedback channels and direct user testing
-are signals that automated monitoring can miss.
+when people own the workflow. User feedback channels and direct user testing reveal issues that automated monitoring can miss.
 [[cite:human-centered-mlops-and-model-monitoring=>Master Human-Centered MLOps]]
 
 RAG evaluation includes human-in-the-loop review.

@@ -115,8 +115,7 @@ Consumers need freshness, completeness, and change signals before they depend
 on a product. Producers need a release path that makes schema changes visible
 and reviewable.
 
-Without those signals, decentralization simply spreads uncertainty across more
-teams.
+Without those signals, decentralization spreads uncertainty across more teams.
 
 ## Self-Service Platform Layer
 

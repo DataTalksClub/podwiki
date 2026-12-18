@@ -185,7 +185,7 @@ contribution guides, issues, and project communication for open-source projects.
 [[cite:teaching-reproducible-research-and-open-science-coding-practices-for-academia=>Teaching Open Science and Reproducible Research]]
 
 Johanna connects open code to citations, collaboration, and career visibility.
-For data and ML learners, those are also portfolio signals. A good project
+A good project
 explains how to run, review, and extend the work.
 [[cite:teaching-reproducible-research-and-open-science-coding-practices-for-academia@36:05=>Open code benefits]]
 

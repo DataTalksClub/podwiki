@@ -230,9 +230,7 @@ next preparation track instead of ending the search.
 Recruiter attention is easier to earn when outreach shows company research.
 Before contacting a company or employee, candidates should understand the
 industry and product well enough to ask interesting questions. They should also
-know the likely technical challenges. A couple of relevant projects give the
-conversation a concrete proof surface, especially when they show recent skill
-practice. Personal Streamlit apps on top of machine learning work can be enough
+know the likely technical challenges. A couple of relevant projects give the conversation concrete examples, especially when they show recent skill practice. Personal Streamlit apps on top of machine learning work can be enough
 when they match the role.[[cite:how-to-break-into-data-science@54:31=>Data Science Career Playbook]]
 
 Use [[Machine Learning Portfolio Projects]] when that proof needs a clearer
@@ -288,7 +286,7 @@ to practice that structure around labels, serving, monitoring, and fallbacks.
 
 ## Career Changers and Juniors
 
-Career changers need a bridge story, not an apology. Results and transferable
+Explain how your previous work prepared you for the new role. Results and transferable
 skills make return-to-work and career-change experience easier to evaluate.
 [[cite:job-search-strategy-in-tech-projects-skills-cv-networking@53:30=>Tech Job Search Strategy]]
 For juniors choosing among [[Data Roles]], past experience becomes

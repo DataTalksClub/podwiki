@@ -181,7 +181,7 @@ In hiring, candidates turn private experience into public evidence. They have to
 explain what they did, why it mattered, what tradeoffs they made, and how they
 would reason through a new problem.
 
-Behavioral interviews look for signals beyond tool knowledge. Grid planning and
+Behavioral interviews look for more than tool knowledge. Grid planning and
 STAR stories help candidates prepare without improvising every answer.
 Candidates still need practiced delivery because the answer has to sound natural
 without rambling or burying the lead.

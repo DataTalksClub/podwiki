@@ -119,7 +119,7 @@ lineage.
 
 ## Research and Teaching
 
-In academia, reproducibility is a skill gap as much as a tooling gap. Academia
+Researchers need both reproducibility skills and the tools to apply them. Academia
 faces a reproducibility crisis. People publish papers that others can't
 recreate, especially in fields such as neuroimaging.
 [[cite:teaching-reproducible-research-and-open-science-coding-practices-for-academia=>Teaching Open Science and Reproducible Research]]
@@ -297,8 +297,7 @@ Ivan Brigida's walk-forward backtest trains on past market data. It predicts
 the next period before the window advances.
 
 The reproducible record keeps the chronological split and selection rule
-together with position sizing. It also preserves exit rules and fees. Changing
-any one can change whether the simulated strategy survived realistic costs.
+together with position sizing. It also preserves exit rules and fees. Changing any one can change whether the simulated strategy holds up after costs.
 [[cite:algorithmic-trading-with-python-and-machine-learning=>Algorithmic Trading with Python]]
 
 ## Data Boundaries and Governance

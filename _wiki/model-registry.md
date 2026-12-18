@@ -146,9 +146,7 @@ path as other services.
 
 Kubeflow-style serving shows the same boundary in a narrower form. The serving
 system needs a stable model name and artifact location before it can create an
-endpoint. That narrower example shows why model identity and storage location
-must survive outside the training job.
-[[cite:mlops-kubeflow-model-monitoring=>Mastering MLOps]]
+endpoint. [[cite:mlops-kubeflow-model-monitoring=>Mastering MLOps]]
 
 Feature stores use a neighboring registry concept, not a replacement. A
 feature-store registry tracks sources, entities, and transforms for training and
@@ -180,8 +178,7 @@ runtime systems that make the handoff work.
 
 ## Governance and Retention
 
-Registry metadata can become governance evidence when models affect regulated,
-financial, fraud, or fairness-sensitive decisions. Those releases may need
+Registry metadata can support governance when models affect regulated, financial, fraud, or fairness-sensitive decisions. Those releases may need
 auditability, explainability, fairness checks, and durable evidence about why a
 model version existed and how it reached production.
 [[cite:building-production-ml-platform-and-mlops-team=>Building Production ML Platforms]]

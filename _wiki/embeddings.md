@@ -164,7 +164,6 @@ helps if it preserves the distinction the downstream task needs.
 
 ## Production Evaluation
 
-Vector search has multiple moving parts, so embeddings create operational work.
 Teams have to manage model versioning, query-vector compatibility, and batch
 reindexing. They also have to manage latency and rollback.
 [[cite:production-ml-search-vector-search-embeddings-hybrid-search=>Production ML Search]]

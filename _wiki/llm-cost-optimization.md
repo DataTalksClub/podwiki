@@ -141,8 +141,7 @@ cost optimization, teams should match the model and infrastructure to the actual
 need, not the aspirational one.
 
 Cost awareness also affects hiring, where candidates who proactively built
-something to reduce cost stand out. Cost-awareness isn't just a technical skill
-but a signal of engineering judgment.
+something to reduce cost stand out.
 
 Cost optimization also needs ownership mechanics. In the FinOps discussion, Eddy
 Zulkifly ties cloud cost control to team accountability and regular reviews. He
@@ -182,8 +181,6 @@ risk, because users will try to call an API to get arbitrary answers, and he
 suggests cheaper models wherever they are good enough.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@34:46=>The Real Cost of a Useful AI Feature]]
 PostHog's Slack integration routes each request through a decision model that
 picks the model to use, so simple requests go to a cheaper model.[[cite:s26e01-the-real-cost-of-a-useful-ai-feature@35:38=>The Real Cost of a Useful AI Feature]]
-This is the same routing lever described above, applied at the product's front
-door.
 
 Pricing is the part PostHog has not settled. Vanagas says the team is still
 working out AI pricing, uses a 20% markup on AI tokens for now, and finds that

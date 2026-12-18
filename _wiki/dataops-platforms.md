@@ -78,8 +78,7 @@ Deployment automation and secrets need the same shared route. Infrastructure
 changes, catalog metadata, and access workflows need it too.
 [[cite:dataops-automation-and-reliable-data-pipelines@33:47=>Mastering DataOps]][[cite:data-quality-data-observability-data-reliability@29:00=>Data Observability Explained]]
 
-For tool selection, use [[DataOps Tools]]. The platform question is whether
-those tools are connected to owners, templates, and recovery paths.
+For tool selection, use [[DataOps Tools]]. Teams should check whether those tools are connected to owners, templates, and recovery paths.
 
 ## Reusable Release Services
 

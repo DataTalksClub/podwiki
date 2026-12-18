@@ -28,7 +28,7 @@ Data teams don't map to one job family. The coordination model spans
 It also reaches [[communication]] and
 [[leadership]].
 
-The recurring design question is where authority should sit. Leaders can
+Teams must decide where authority should sit. Leaders can
 centralize data work or embed it in product and business domains. They can also
 use a hybrid model with shared standards.
 
@@ -335,8 +335,7 @@ pipelines while making the platform harder to trust.
 
 ## Authority Placement
 
-Data teams need ownership, communication, and trustworthy delivery, so the hard
-organizational question is where authority should sit.
+Data teams need ownership, communication, and trustworthy delivery, so teams must decide where authority should sit.
 [[person:lisacohen=>Lisa Cohen]] and
 [[person:katiebauer=>Katie Bauer]] focus on reporting lines
 and careers in data science teams. Cohen weighs centralization against

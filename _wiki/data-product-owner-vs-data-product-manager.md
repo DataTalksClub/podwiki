@@ -59,9 +59,7 @@ release governance.
 - Shared surface: both roles need enough data literacy to connect technical
   quality with business impact.
 
-The practical question isn't which title sounds more senior. First ask whether a
-supported data product is missing consumer trust. If trust isn't the gap, ask
-where data work should go next.
+First ask whether a supported data product is missing consumer trust. If trust isn't the issue, ask where data work should go next.
 [[cite:building-data-products-product-owner-vs-product-manager=>Product Owners in Data Science]][[cite:product-designer-to-data-product-manager=>Product Designer to Data Product Manager]]
 
 ## Owner Accountability

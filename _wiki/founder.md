@@ -232,7 +232,7 @@ commercial model. Founders who raise money need to explain how community
 interest becomes a company. Open core, hosted services, enterprise licenses, or
 support revenue can be part of that model.[[cite:investing-in-open-source-developer-tools=>Early-Stage Investing in Open Source Developer Tools]]
 
-Textualize gives the founder-side version of that funding signal. A tweet about
+A tweet about
 the work drew investor attention and pre-seed money created room to hire. The
 fundraising evidence wasn't only a pitch deck. It combined a useful
 open-source project, developer interest, and a plausible product direction.[[cite:open-source-turned-into-career-and-startup-creation@28:08=>From Developer to Startup Founder]]

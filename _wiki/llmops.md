@@ -181,7 +181,7 @@ retraining when the knowledge changes frequently.
 
 ## Operating Ownership
 
-The shared operating requirement is ownership over changes and evidence.
+Decide who owns changes and who keeps the records.
 Production LLM teams need to know what context was supplied and which tools or
 models were called. They also need the release diff and cost data. Evaluation
 and feedback signals should change the next version.

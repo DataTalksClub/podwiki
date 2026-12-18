@@ -161,8 +161,7 @@ reacting to incidents one by one.
 Use [[Data Quality and Observability]] and
 [[data-quality-and-observability=>Data Observability]] for the monitoring layer.
 Use [[data-observability-for-data-engineering=>data observability for data engineering]]
-for the engineering view of where those checks belong. DataOps keeps those
-signals tied to review, release, repair, and prevention.
+for the engineering view of where those checks belong. DataOps keeps those checks tied to review, release, repair, and prevention.
 
 ## Boundaries With Data Engineering and MLOps
 

@@ -194,9 +194,7 @@ search-stack decision.
 
 ## Check Answers And Citations
 
-After retrieval passes, evaluate the generated answer. The answer should be
-correct, grounded in retrieved evidence, useful for the task, and honest about
-uncertainty. It should include citations when the product depends on source
+After retrieval passes, evaluate the generated answer. The answer should be correct, grounded in retrieved sources, useful for the task, and clear about uncertainty. It should include citations when the product depends on source
 trust.
 
 RAG references support explainability and user trust, while

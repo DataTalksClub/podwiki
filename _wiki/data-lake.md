@@ -79,7 +79,7 @@ The practical split is:
 
 ## Data Swamp Risk
 
-Kwong names the failure mode directly: a data lake can become a data swamp. The
+Kwong describes how a data lake can become a data swamp. The
 swamp is unused, low-quality, poorly understood data that people can't
 confidently use. She ties the fix to [[Data Governance]] through data origin,
 ownership, current usefulness, and cleanup rules.

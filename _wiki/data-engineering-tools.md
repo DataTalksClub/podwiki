@@ -139,9 +139,7 @@ exist, what each property means, and who owns changes to the event schema.[[cite
 ## Orchestration And DataOps
 
 Orchestration tools coordinate jobs by scheduling ingestion and triggering
-transformations. They also run checks and recover failed workflows. The
-selection question is whether the team needs a control plane for dependencies,
-retries, and backfills. The same decision covers visibility and ownership.
+transformations. They also run checks and recover failed workflows. Check whether the team needs a control plane for dependencies, retries, and backfills. The same decision covers visibility and ownership.
 Lighter automation is enough for some schedules.
 
 [[Apache Airflow]], Prefect, and Dagster represent different data-native orchestration
@@ -175,8 +173,7 @@ operating layer.
 
 ## Storage And Query Engines
 
-Storage tools are the biggest selection surface because they set the cost,
-governance, query, and interoperability constraints for everything downstream.
+Storage tools set the cost, governance, query, and interoperability constraints for everything downstream.
 Warehouses fit governed SQL analytics, BI, marts, and warehouse-side
 transformation. [[Modern Data Stack]] covers the warehouse-centered
 architecture. Tool selection still depends on whether the storage engine,

@@ -20,9 +20,7 @@ related_wiki:
   - Simulation and Digital Twins
 ---
 
-Camera-first and LiDAR-heavy autonomous-driving stacks aren't just competing
-sensor philosophies. They reflect product scope, cost, and production-system
-design. [[person:aishwaryajadhav=>Aishwarya Jadhav]] compares Tesla's
+Camera-first and LiDAR-heavy autonomous-driving stacks reflect product scope, cost, and production-system design. [[person:aishwaryajadhav=>Aishwarya Jadhav]] compares Tesla's
 camera-first approach with Waymo-style driverless systems while discussing
 [[Computer Vision]], real-time perception, safety validation, and large-scale
 sensor data.[[cite:from-computer-vision-research-to-autonomous-driving-ai=>Autonomous Driving AI]]
@@ -135,9 +133,7 @@ direct traffic.
 Those cases are rare in ordinary driving data, but they're essential for
 driverless behavior. Broken traffic lights, large crowds, game nights, and
 police-directed traffic all stress the stack. A camera-first system and a
-LiDAR-enabled system both need [[Computer Vision]] models. The production
-question is whether the whole stack can perceive, interpret, test, and deploy
-improvements for these uncommon cases.[[cite:from-computer-vision-research-to-autonomous-driving-ai@21:05=>rare cases]][[cite:from-computer-vision-research-to-autonomous-driving-ai@21:36=>events and crowds]]
+LiDAR-enabled system both need [[Computer Vision]] models. The stack must detect and interpret these uncommon cases, and teams must be able to test and deploy fixes.[[cite:from-computer-vision-research-to-autonomous-driving-ai@21:05=>rare cases]][[cite:from-computer-vision-research-to-autonomous-driving-ai@21:36=>events and crowds]]
 
 ## Validation and Release Tradeoffs
 

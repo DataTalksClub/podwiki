@@ -20,8 +20,7 @@ related:
 
 FinOps for data engineers is the practice of making cloud spend visible,
 explainable, and actionable inside data platforms. It isn't only a finance
-reporting task. Data engineers design the pipelines and warehouses that create
-the cost signal. They also own orchestration jobs, storage choices, and
+reporting task. Data engineers design the pipelines and warehouses that generate cloud costs. They also own orchestration jobs, storage choices, and
 dashboards.
 
 The main DataTalks.Club treatment comes from
@@ -199,8 +198,7 @@ with engineers, product owners, and infrastructure teams.
 FinOps a cross-functional operating concern, not a solo data engineering
 dashboard.
 
-The episode also gives a career signal: a path from analyst work to data
-engineering shows why business context can become an engineering advantage.
+Analysts who move into data engineering can apply what they know about the business.
 Cloud skills matter. Metric trees, stakeholder alignment, and translation matter
 too. Data engineers need to turn cost questions into reliable data systems.
 [[cite:finops-for-data-engineers=>FinOps for Data Engineers]]

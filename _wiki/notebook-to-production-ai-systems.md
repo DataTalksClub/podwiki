@@ -29,7 +29,7 @@ handoff, use the [[llm-rag-production-roadmap=>LLM and RAG Production Roadmap]].
 [[cite:s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products=>AI Engineering Skill Stack]]
 [[cite:production-ready-ai-engineering=>Production AI Engineering]]
 
-A notebook is a useful exploration surface, but it isn't the production system.
+A notebook is a useful exploration tool, but it isn't the production system.
 
 ## Owning the System
 
@@ -126,7 +126,7 @@ ownership. It also needs a path from prototype behavior to monitored system
 behavior.
 [[cite:production-ready-ai-engineering@42:05=>Production AI Engineering]]
 
-LLM prototypes can use demos as an intermediate feedback surface. A Streamlit
+LLM prototypes can use demos as an way to get early feedback. A Streamlit
 demo can turn a fresh [[applied-research=>applied research]] result into
 something leadership and stakeholders can react to before a full engineering
 handoff. Lavanya Gupta's

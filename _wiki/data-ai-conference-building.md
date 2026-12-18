@@ -124,7 +124,7 @@ an AI assistant. It's whether the proposal reflects a real practitioner
 perspective that will help the
 [[data teams]] in the room.
 
-That makes CFP review closer to editorial judgment than spam filtering. A good
+CFP review is closer to editorial judgment than spam filtering. A good
 proposal has to show a specific problem, a practitioner perspective, and a clear
 audience fit. A polished paragraph isn't enough if it doesn't reveal the
 speaker's own judgment.

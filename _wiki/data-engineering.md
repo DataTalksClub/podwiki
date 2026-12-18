@@ -246,9 +246,7 @@ sits between business questions, analytical modeling, and production systems.
 
 For role switches into this work, use
 [[devops-to-data-engineering=>DevOps to Data Engineering]] and
-[[qa-to-ml-and-data-engineering=>QA to ML and Data Engineering]]. Those paths
-matter when the prior role already includes operations, testing, or delivery
-evidence.
+[[qa-to-ml-and-data-engineering=>QA to ML and Data Engineering]]. Those paths matter when the prior role already includes operations, testing, or delivery experience.
 
 IoT and remote work add sensor-data platform work. The platform handles
 ingestion, storage, and delivery to internal stakeholders. Engineers start ETL by

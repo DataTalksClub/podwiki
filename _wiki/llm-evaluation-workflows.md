@@ -26,7 +26,7 @@ with [[LLM Production Patterns]],
 [[retrieval-augmented-generation=>Retrieval-Augmented Generation]], and
 [[Model Monitoring]]. It also connects to [[LLMOps]] and [[agent-ops=>Agent Ops]].
 
-A team should be able to tell what failed and where the next fix belongs. The
+Identify what failed and what you need to change. The
 fix may belong in prompting or data preparation. It may also belong in
 retrieval, tool use, guardrails, or the product boundary. New production
 failures then become future evaluation cases. For RAG-specific workflow details,

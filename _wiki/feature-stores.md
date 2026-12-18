@@ -243,8 +243,7 @@ decides whether to change a qualification schedule.
 After launch, teams can see data drift and concept drift. They also need to keep
 challenging whether a production model remains the right
 model. [[cite:feature-engineering-model-monitoring-and-data-governance=>Feature Engineering]]
-Feature stores expose feature-level signals that give those maintenance reviews
-specific data to look at.
+During those reviews, teams can look at feature-level data from the feature store.
 
 ## Feast and Tecton
 

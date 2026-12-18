@@ -136,8 +136,7 @@ weaker as a generic trust layer after investigation has stopped.
 
 ## Governance and Fairness
 
-Explainability supports governance when it gives reviewers evidence they can
-use. Data-level fairness checks, PII handling, and feature necessity come before
+Reviewers need explanations they can act on. Data-level fairness checks, PII handling, and feature necessity come before
 the explanation chart. A model explanation is weaker if the team never asked
 whether the input data was appropriate.[[cite:responsible-explainable-ai-bias-detection=>Responsible and Explainable AI]]
 

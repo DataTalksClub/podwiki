@@ -209,7 +209,7 @@ and distributed workload scheduling too.[[cite:ai-infrastructure-hybrid-cloud-on
 
 ## Relationship to MLOps and AI Engineering
 
-AI infrastructure supplies the runtime substrate for LLM and AI product systems.
+AI infrastructure provides the systems that run models and the products that use them.
 [[MLOps]] defines the operating discipline around reproducible releases and
 registries, plus monitoring, governance, and adoption.
 [[AI Engineering]] uses the AI infrastructure layer to build product behavior

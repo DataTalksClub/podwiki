@@ -34,8 +34,7 @@ change when it arrives.
 ## From Data To Business Action
 
 Activation starts with collection, storage, and analysis, but the payoff happens
-outside the analytical layer. Customer-facing teams need the signal where they
-already work, and growth, product, and leadership teams do too.
+outside the analytical layer. Give customer-facing, growth, product, and leadership teams access to the data in the tools they already use.
 
 Arpit Choudhury describes this path in the data-led growth stack. His
 walkthrough moves product events through tracking, warehousing, analytics, and

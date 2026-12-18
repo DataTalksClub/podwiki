@@ -45,8 +45,7 @@ incentives, onboarding, or deeper investigation.
 
 RFM turns customer actions into reusable recency, frequency, and value features.
 Retention, experimentation, and growth-stack practices then interpret or test
-those segments after they're built. RFM starts with observable behavior and ends
-with a stakeholder choice, not just a ranked customer list.
+those segments after they're built.
 
 In one team, "a big RFM analysis" ran as user-behavior analysis over several
 months. The team experimented with options and presented insights. That work sat

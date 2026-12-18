@@ -19,7 +19,7 @@ related_wiki:
   - Search and RAG Project Checklist
 ---
 
-Graph RAG and vector RAG differ at the moment retrieval becomes LLM context.
+Graph RAG and vector RAG differ in what retrieval sends as LLM context.
 Vector RAG usually sends text chunks or records. Graph RAG sends entities and
 typed relationships. It can also send neighborhoods, paths, or query results.
 In both designs, the system retrieves evidence first and then asks the model to

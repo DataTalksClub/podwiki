@@ -69,9 +69,7 @@ metadata and lineage.
 [[cite:trends-in-modern-data-engineering@18:17=>Modern Data Engineering Trends]]
 
 He also describes vendor recapture risk around catalogs and notes that DLT can
-support both Delta Lake and Iceberg. That makes the choice less about a single
-magic tool. It's more about which metadata boundary, catalog boundary, and
-engine boundary the team wants to standardize.
+support both Delta Lake and Iceberg. Decide what the team will standardize across metadata, catalogs, and query engines.
 [[cite:trends-in-modern-data-engineering@19:11=>Modern Data Engineering Trends]][[cite:trends-in-modern-data-engineering@30:31=>Modern Data Engineering Trends]]
 
 In Roksolana Diachuk's Delta example, Spark tracks Delta Lake data versions.

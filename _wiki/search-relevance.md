@@ -102,7 +102,7 @@ the best result if it's just outside the window. A softer freshness signal can
 keep that result and still favor new content when relevance is
 similar.[[cite:building-production-search-systems=>Building Search Systems]]
 
-This is where search relevance becomes product design. A marketplace may care
+A marketplace may care
 about seller contact, order delivery, or revenue proxies. A support search
 product may care about solved tickets, escalation rate, and current policy. A
 RAG assistant may care about source correctness, citation usefulness, and

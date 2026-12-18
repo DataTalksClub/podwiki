@@ -18,7 +18,7 @@ must finish first, and what should retry after a transient failure. It also
 keeps run history that the team can look at later.
 [[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101 for Scaling Data Platforms]]
 
-The broader concept spans several operating surfaces. Workflow engines and
+Workflow engines and
 CI/CD systems can coordinate work, and cloud schedulers can cover narrower jobs.
 Analytics refresh jobs, batch-processing services, and ML pipeline services can
 do the same. Across those tools, teams coordinate schedules and dependency
@@ -219,7 +219,7 @@ history.
 
 ## Operating Cost
 
-Every orchestrator adds an operating surface. The tool may need worker
+Every orchestrator adds operational work. The tool may need worker
 capacity, secrets, connections, and logs. It may also need deployment
 discipline and alert owners. Backups, upgrades, and managed access can become
 part of the same surface. Those responsibilities are part of the

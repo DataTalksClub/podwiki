@@ -35,8 +35,7 @@ effect appeared, and which assumption was wrong.
 
 ## Product and ML Experiment Shapes
 
-Experimentation turns an uncertain decision into evidence the team can act on.
-The evidence may be statistical, behavioral, technical, or organizational. It
+Teams use experiments to collect statistical, behavioral, technical, or organizational results. It
 has to connect to a rollout, prioritization, or design decision.
 
 In [[product analytics]], the live-test format usually compares a control group
@@ -82,8 +81,7 @@ experimentation culture connects discovery work to measurable prioritization.
 [[cite:ai-ml-product-design-and-experimentation@54:11=>AI Product Design]]
 
 The same measurement habit turns qualitative product discovery into a decision
-system. If a team can't define the signal it will learn from, the roadmap bet
-isn't ready.
+system. Before committing to the work, decide what you need to measure.
 [[cite:ai-ml-product-design-and-experimentation@56:36=>AI Product Design]]
 
 When the decision depends on whether the action caused the outcome, the team

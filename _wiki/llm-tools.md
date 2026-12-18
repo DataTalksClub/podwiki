@@ -20,8 +20,7 @@ LLM tools sit around a language model and cover model access, serving,
 retrieval, and prompts. They also cover evaluation and observability, with
 agent frameworks and review workflows beside those pieces.
 
-They're product infrastructure, not a shopping list, so start from the workflow
-you want to improve. Add only the tools needed to make that workflow reliable.
+Start with the workflow you want to improve. Add only the tools needed to make that workflow reliable.
 Teams actually adopt a mix of managed APIs, self-hosting, integration
 frameworks, and observability. For a snapshot, see the community survey on
 [how professionals use LLM tools and frameworks](https://datatalks.club/blog/how-do-professionals-use-llm-tools-and-frameworks.html).

@@ -149,7 +149,7 @@ Long tech lists and vague responsibilities give candidates a way to evaluate the
 employer. Team-context questions matter as much as the employer's evaluation of
 the candidate.
 
-Recruiters also can't turn the wrong interview into a useful signal. If the
+If the
 role needs product analytics, a narrow algorithm puzzle may miss the point. If
 it needs production ML, a dashboard-only interview may miss it too.
 

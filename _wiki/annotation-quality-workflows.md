@@ -168,8 +168,7 @@ deployment context and review path are visible.
 
 ## Measuring Agreement, Throughput, and Fatigue
 
-Inter-annotator agreement is the central quality signal for repeated human
-labeling. Low agreement can mean the task is ambiguous, too hard, or poorly
+Inter-annotator agreement is the central quality measure for repeated human labeling. Low agreement can mean the task is ambiguous, too hard, or poorly
 explained. Agreement has to be read with throughput, fatigue, and model metrics.
 Otherwise a team may make labeling faster by sacrificing quality.[[cite:nlp-dataset-creation-annotation-tools-workflows=>NLP Dataset Creation]]
 

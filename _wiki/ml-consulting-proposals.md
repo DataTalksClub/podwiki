@@ -263,7 +263,7 @@ work.
 The proposal should make it possible to
 say "continue," "change data," "ship a simpler solution," or "stop."
 
-Pitch material is another written proposal surface. Weber builds a longer deck
+Weber builds a longer deck
 from her strengths, customer problems, evidence, and rates. She then shortens it
 for specific audiences. The reusable deck keeps positioning consistent, while
 the short version keeps the buyer's problem visible. That links proposal writing

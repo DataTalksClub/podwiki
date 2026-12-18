@@ -63,8 +63,7 @@ inferring business meaning from raw tables. The semantic layer can live in a BI
 tool, a metrics store, dbt models, or warehouse marts. It can also live in
 documentation or a catalog. The product label isn't the main issue.
 
-What matters is shared definitions for revenue, churn, active users, and
-conversion. Teams also need shared meaning for cost, cohort, and other decision
+Use the same definitions for revenue, churn, active users, and conversion. Teams also need shared meaning for cost, cohort, and other decision
 terms.
 
 The event-data version depends on tracking plans with events, properties, and

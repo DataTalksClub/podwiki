@@ -356,7 +356,7 @@ bad feature table can quarantine scoring inputs and page the owner. A broken
 lineage record can block regulated or customer-facing outputs until someone
 checks impact manually.
 
-Monitoring production also shows which operating gaps matter. Feed incident
+Use production monitoring to identify failures that need fixes. Feed incident
 learnings back into CI/CD checks, orchestration tasks, and runbooks.
 [[cite:dataops-for-data-engineering@50:29=>DataOps for Data Engineering]]
 

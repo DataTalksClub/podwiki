@@ -20,8 +20,7 @@ related_wiki:
   - Job Search
 ---
 
-Becoming a data engineer with no experience means replacing missing job history
-with evidence a hiring manager can look at. You make beginner work credible,
+Becoming a data engineer with no experience means showing hiring managers what you can do through projects and reviewed work. You make beginner work credible,
 get reviewed experience, explain your background, and turn projects into CV and
 interview proof.
 

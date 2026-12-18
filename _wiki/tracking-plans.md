@@ -131,8 +131,7 @@ That platform analogy connects tracking plans to [[Streaming]].
 Naming conventions turn the review into visible checks. A plan should prevent
 duplicate names, inconsistent casing, vague verbs, and properties that repeat
 the same idea under several labels. Change control needs the same discipline.
-Before a product release changes the signal, the plan should name the owner
-and affected consumers. It should also define the review path for a renamed
+Before a product release changes an event, the plan should name the owner and affected consumers. It should also define the review path for a renamed
 event, removed property, or changed capture rule.
 
 Tracking plans are therefore a front-door [[data governance]] and

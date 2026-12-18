@@ -61,7 +61,7 @@ and examples.
 
 Developer-facing communities add product knowledge to that exchange. Elle
 O'Brien describes DevRel work that includes support, community management, and
-repeated user questions as product signal.
+repeated user questions as product feedback.
 [[cite:devrel-data-science-open-source-tools=>DevRel for Data Science]]
 That example belongs on this page because community channels can reveal how
 people actually use tools. [[Developer Relations]] covers the role-specific
@@ -116,7 +116,7 @@ path through reproducible issues and documentation. Tests, CI, and small
 maintainer-friendly fixes give maintainers something reviewable.
 [[cite:open-source-ml-contributions=>Contribute to Open Source ML]]
 [[Open Source Contributor Roadmap]] covers the individual contribution sequence,
-and [[Open Source Portfolio Evidence]] covers the hiring-evidence question.
+and [[Open Source Portfolio Evidence]] covers hiring evidence.
 
 ## Learning Communities
 

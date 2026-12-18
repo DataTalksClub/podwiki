@@ -112,13 +112,11 @@ search result may need semantic relevance and freshness at the same time.
 [[cite:building-production-search-systems=>Building Search Systems]]
 
 A hard one-month filter can remove a relevant article, while pure vector
-similarity can ignore recency. The search system has to decide which signals
-are mandatory. It also has to decide which signals are soft. Query-time weights
+similarity can ignore recency. Teams need to decide which conditions are required and which factors affect ranking. Query-time weights
 make that decision operational.
 
 Hybrid systems combine vector similarity with filters, recency, and metadata.
-They can also use behavior, popularity, and time encoding. Normalization and
-query-time weighting affect which candidates survive the matching stage. [[Search
+They can also use behavior, popularity, and time encoding. Normalization and query-time weighting affect which candidates pass the matching stage. [[Search
 Relevance]] covers how the final order serves product objectives.
 [[cite:production-ml-search-vector-search-embeddings-hybrid-search=>Production ML Search]]
 

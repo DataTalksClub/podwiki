@@ -49,8 +49,7 @@ repeated action is a user-facing ranking or recommendation, the business case
 belongs close to
 [[machine-learning-personalization=>machine learning personalization]].
 
-The business question is whether that action improves enough to justify the data
-and product work. It also has to justify the operations work.
+Check whether the improvement justifies the cost of the data and product work. It also has to justify the operations work.
 
 This business-ML guide covers a broader question than
 [[machine learning for startups]]. Startup teams often validate a narrow product
@@ -331,8 +330,7 @@ data-quality failures would make the model unsafe to use.
 ## Pick Metrics Leaders Can Act On
 
 Business ML metrics have to connect model behavior to money, risk, time, or
-customer value. Accuracy, recall, and precision still matter. Ranking quality,
-latency, and drift signals matter too. They aren't enough by themselves when the
+customer value. Accuracy, recall, and precision still matter. Ranking quality, latency, and drift metrics matter too. They aren't enough by themselves when the
 output doesn't give the business a concrete action.
 [[cite:from-software-engineering-to-vp-of-machine-learning-applied-ml-leadership@34:09=>Actionability over accuracy]]
 

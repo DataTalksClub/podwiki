@@ -139,7 +139,7 @@ Meta outreach.[[cite:nonlinear-path-to-machine-learning-freelancing-and-public-l
 His notes in Notion or Google Docs became posts. Publishing them made him
 process the material more carefully and grow an audience.[[cite:nonlinear-path-to-machine-learning-freelancing-and-public-learning=>Notes Becoming Public Posts]]
 
-These candidates used public posts as a study method, portfolio surface, and
+These candidates used public posts as a study method, way to build a portfolio, and
 weak-tie network. For the AI-switcher version of that mechanism, see
 [[learning-in-public-ai-career-switch=>learning in public for an AI career switch]].
 
@@ -214,8 +214,7 @@ Then move through four increasingly credible artifacts:
 
 This order keeps the old advantage visible while adding the missing proof. A
 real-estate, healthcare, manufacturing, or research background supplies the
-problem context; the evaluated, explainable, runnable artifact supplies the AI
-engineering evidence.
+problem context; the evaluated, explainable, runnable artifact supplies examples of their AI engineering skills.
 
 ## Making the Route Legible
 

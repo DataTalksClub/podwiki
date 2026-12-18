@@ -22,8 +22,7 @@ Industrial ML applications are production [[machine learning]]
 systems where data comes from physical processes or operational environments.
 Data may come from a semiconductor fab, sensor device, or vehicle.
 It may also come from a production tool or infrastructure system. The model is
-only one part of the system. Teams still have to turn messy signals into
-decisions that operators, customers, or embedded systems can trust.
+only one part of the system. Teams still have to turn messy data into decisions that operators, customers, or embedded systems can trust.
 
 Semiconductor yield work depends on fab tools that produce millisecond-level
 logs. In that setting, predictive maintenance isn't just a model score. The
@@ -175,8 +174,7 @@ classifier score.
 For industrial AI adoption, Shtylenko recommends proving one complete path
 before spreading pilots across many teams. The successful POC should cover data
 collection, experiments, and model selection. It should also cover
-infrastructure change, monitoring, and retraining. That makes validation an
-operating proof, not only an offline model score. It links industrial ML
+infrastructure change, monitoring, and retraining. Validate how the whole system runs alongside measuring the model offline. It links industrial ML
 directly to [[mlops-adoption-at-scale=>MLOps adoption at scale]].
 [[cite:building-and-scaling-data-science-practice-industrial-ai-mlops@32:00=>Industrial AI POC wedge]]
 

@@ -159,7 +159,7 @@ owner and a test or decision that will close them. [[cite:software-engineering-f
 
 ## Constraints, Diagrams, and Serving
 
-Constraints should appear before architecture hardens. Mobile and edge ML can
+Write down constraints before choosing the architecture. Mobile and edge ML can
 make latency and energy use first-class design inputs. Teams may also need to
 account for frames per second. Model size, offline behavior, and runtime choice
 may matter too.

@@ -116,8 +116,7 @@ daily repetition as a way to build confidence and opportunity signals for remote
 work.
 [[cite:remote-data-engineering-work-and-building-iot-platforms@32:17=>Data newsletter]][[cite:remote-data-engineering-work-and-building-iot-platforms@38:10=>Newsletter as opportunity signal]]
 
-That ownership changes the role of technical writing. Social posts can help a
-piece find readers, but the durable asset is the body of work a writer controls.
+Social posts can help a piece find readers, while a writer can keep the full body of work on a site they control.
 A writer controls the domain, newsletter, and mailing list. Reusable posts become
 part of the same distribution decision.
 [[cite:developer-personal-brand-learn-in-public@25:54=>Learn in Public]]

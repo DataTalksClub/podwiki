@@ -21,8 +21,7 @@ related_wiki:
 
 MLOps architecture is the component and interface map for machine learning in
 production. It names data schemas and training records. It also names artifact
-promotion and release controls. It names serving runtimes, monitoring signals,
-and feedback routes. It's narrower than [[MLOps]] as an operating topic because
+promotion and release controls. It names serving runtimes, monitoring metrics, and feedback routes. It's narrower than [[MLOps]] as an operating topic because
 architecture work focuses on how the parts connect.
 
 The diagram should show data entering training, training output entering

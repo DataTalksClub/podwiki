@@ -48,7 +48,7 @@ When that route becomes independent client work, pair it with
 [[data-freelancing-strategy=>Data Freelancing Strategy]].
 
 Candidates should also check role clarity and data maturity.[[cite:data-science-job-red-flags-and-mismatched-roles=>Data Science Jobs]]
-Data team signals matter too. Candidates should ask whether the team has data
+Candidates should ask whether the team has data
 engineering support and analytics context. They should also check whether
 objectives and career-stage expectations are realistic.
 For data engineers targeting this field,
@@ -158,7 +158,7 @@ apprenticeship-like forcing function, not a shortcut around the whole roadmap.
 
 Graduate degrees can help for research-heavy or specialized roles. Practical
 experience and portfolio evidence still matter for many applied data science
-paths. Treat a master's or PhD as one signal, not a substitute for proof.
+paths. Hiring teams also look for practical work alongside a graduate degree.
 [[cite:how-to-break-into-data-science@61:42=>Data Science Career Playbook]]
 Researchers can use
 [[academic-researcher-to-data-science=>Researcher to Data Science]] to keep

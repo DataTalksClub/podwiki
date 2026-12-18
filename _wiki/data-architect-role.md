@@ -182,7 +182,7 @@ the durable structure across many such systems. For the broader craft, see
 [[Data Engineering]] and [[Data Engineering Platforms]].
 
 The boundary with a [[data-team-lead-role=>data team lead]] is people-management
-emphasis. A team lead owns hiring, delegation, adoption, and execution cadence. A
+emphasis. A team lead owns hiring, delegation, adoption, and execution schedule. A
 data architect may influence those choices, but the core job is the structure and
 quality of the data system. In small [[Data Teams]], one person may hold both
 responsibilities.

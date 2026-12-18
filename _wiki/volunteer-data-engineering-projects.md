@@ -136,11 +136,9 @@ Volunteer data projects often fail because teammates can't pick up tasks, not
 because the data task is impossible. Agita's NGO and open-source examples make
 documentation, ticketing, planning, and task pickup part of the technical work.
 [[cite:from-devops-to-data-engineering-automation-open-source-volunteering@21:03=>Volunteer process design]]
-Hiring teams can read handoff evidence as data engineering evidence because
-pipelines need ownership, reruns, and handoff.
+Hiring teams can see how a candidate documents pipelines so another person can run and maintain them.
 
-Show handoff evidence with lightweight files and discussions, such as task
-boards or issue threads. Add a README, runbook, data dictionary, or
+Use a task board or issue discussion to show how another person can take over the work. Add a README, runbook, data dictionary, or
 pull-request discussion. Keep the scope small enough for volunteers to finish.
 Agita notes that volunteer work depends on motivation and agreed ways of
 working more than formal management.

@@ -262,7 +262,7 @@ same definitions.
 [[cite:data-led-growth-event-tracking-and-reverse-etl=>Choudhury's warehouse and reverse ETL discussion]]
 
 In that flow, analysts own interpretation and decisions. Analytics engineers
-own modeled data that can survive reuse in BI and activation. The broader
+own modeled data that can be reused in BI and activation. The broader
 adoption surface belongs to [[data-led-growth=>Data-Led Growth]],
 [[Data Activation]], and [[Data Product Adoption]].
 

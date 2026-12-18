@@ -23,8 +23,7 @@ machine learning advisory projects. It can also grow into courses and books,
 [[technical-writing=>technical writing]], open-source services, or small software
 products.
 
-For data and AI workers, solopreneurship isn't a quick job escape. It combines
-technical work with positioning and audience building, and pricing matters too.
+For data and AI workers, solopreneurship combines technical work with positioning, audience building, and pricing.
 Start with a small buyer problem before selling a larger model or product. [[cite:solopreneur-developer-and-data-professional=>Becoming a Solopreneur in Data]]
 [[cite:data-freelancing-career-strategy-market-demand-and-client-acquisition=>Taking Your Freelance Career to the Next Level]]
 

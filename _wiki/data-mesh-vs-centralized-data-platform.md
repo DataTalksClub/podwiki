@@ -111,9 +111,7 @@ operating context. Versioning adds the change history teams need before they
 split responsibility across many domains.[[cite:dataops-principles-and-scalable-data-platforms=>DataOps 101 for Scaling Data Platforms]]
 
 Data Mesh pushes reliability closer to product owners, but the platform still
-needs common observability, validation, and deployment paths. The question is
-who responds when a product breaks and who's allowed to change the release
-path.[[cite:data-mesh-architecture-decentralized-data-products@39:36=>Data Mesh Implementation]]
+needs common observability, validation, and deployment paths. Teams must decide who responds when a product breaks and who's allowed to change the release path.[[cite:data-mesh-architecture-decentralized-data-products@39:36=>Data Mesh Implementation]]
 
 Use [[Data Quality and Observability]] as the trust layer. A central team can own
 most reliability practices, or the organization can split them between central

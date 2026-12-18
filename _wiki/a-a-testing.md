@@ -18,8 +18,7 @@ experience. Then it checks whether assignment, exposure logging, metrics, and
 analysis behave as if nothing changed.
 
 A/A testing sits between [[event tracking]], [[product analytics]], and
-[[a-b-testing=>A/B testing]]. It doesn't answer whether a feature works. It
-answers whether the experiment system is trustworthy enough to test a feature.
+[[a-b-testing=>A/B testing]]. It checks whether the experiment system is trustworthy enough to test a feature.
 
 An A/A test is a traffic split where both groups see the exact same thing. A
 planned 50/50 split might become 60/40. One identical group might also appear to

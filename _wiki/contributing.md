@@ -103,7 +103,7 @@ conventions. It can also show PR workflow, tests, and maintainer feedback.
 Open-source work can also demonstrate quality when maintainers review it.
 [[cite:open-source-ml-tools-strategy-and-business-models=>Open Source ML Tools]]
 
-Keep the evidence specific by naming one concrete contribution. That could be an
+Name one contribution and explain what you did. That could be an
 issue with a clean reproduction or a merged pull request with tests. A
 documentation improvement or demo can work when it helps someone solve a real
 problem. [[Open Source Portfolio Evidence]] covers the evaluator-facing

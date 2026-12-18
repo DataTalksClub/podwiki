@@ -65,7 +65,7 @@ strategy, observability, and adoption. That puts the role close to
 [[ML Platforms]], [[MLOps]], [[Platform Adoption]], and
 [[Self-Service Data Platforms]].[[cite:ml-product-manager-and-mlops-platform-strategy=>ML Product Manager and MLOps Platform Strategy]]
 
-The technical surface can include [[Machine Learning Infrastructure]],
+The technical scope can include [[Machine Learning Infrastructure]],
 [[Model Registry]], and [[Model Monitoring]]. It can also include CI/CD,
 Kubernetes, and cloud services. Event streaming and big data systems may matter
 too. Database infrastructure may matter, though the PM doesn't own those

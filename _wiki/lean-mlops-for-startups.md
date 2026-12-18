@@ -45,7 +45,7 @@ debt notes.
 
 ## First Principles
 
-Start from the product constraint, not from the MLOps landscape. A startup
+Start by identifying what the product needs for its first release. A startup
 doesn't need every tool in the
 [[MLOps Tools]] map before customers
 can use the product. It needs enough
@@ -225,8 +225,7 @@ recover why a model changed before customers experience the change.
 [[cite:lean-mlops-for-startups=>Lean MLOps for Startups]][[cite:mlops-and-ml-engineering-in-finance=>MLOps in Finance]]
 
 Evaluate with the smallest set of checks that can block a bad release. Keep the
-offline metric, a baseline comparison, and a data-quality check. Add one
-product or business signal when labels or outcomes exist.
+offline metric, a baseline comparison, and a data-quality check. Add one product or business metric when labels or outcomes exist.
 
 Scale-up practice supports this order. Standardize CI, repository structure,
 parameterization, and tests before adding heavier governance. Prioritize

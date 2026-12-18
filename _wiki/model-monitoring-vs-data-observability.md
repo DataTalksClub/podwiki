@@ -21,8 +21,7 @@ that feeds analytics and products, including models that depend on that path. It
 checks whether data is fresh and complete, and whether schema, distribution, and
 lineage still make sense.
 
-The two overlap because production model failures often begin before inference.
-Model problems often start earlier in the data pipeline. Drift can come from the
+The two overlap because production model failures often begin in the data pipeline before inference. Drift can come from the
 real world, while data quality problems often come from something upstream of
 the model. That makes [[data-pipelines=>data pipelines]] part of the monitoring
 story, even when the alert first appears in a model dashboard.
@@ -188,9 +187,7 @@ Use the boundary this way:
 
 This is why [[MLOps]] and
 [[DataOps]] are neighboring disciplines
-rather than substitutes. DataOps and MLOps adapt the same DevOps and Lean
-principles to different surfaces. Production monitoring is the model-specific
-surface for those principles.
+rather than substitutes. Both disciplines borrow from DevOps and Lean. In MLOps, teams apply those principles when monitoring production models.
 [[cite:dataops-automation-and-reliable-data-pipelines=>Mastering DataOps]][[cite:mlops-model-monitoring-data-observability=>MLOps Architect Guide]]
 
 ## Healthcare and Regulated Safeguards

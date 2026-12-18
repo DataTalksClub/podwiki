@@ -241,8 +241,7 @@ for the warehouse and lakehouse boundary.
 Use dbt when the main problem is maintaining warehouse-side SQL models with
 clear dependencies and repeatable runs. It's a strong fit for analytics
 engineering teams that need reviews, tests, and documentation. Those teams
-also need trusted marts, shared metrics, and BI-ready tables. dbt helps
-transformation logic survive beyond one analyst's query.
+also need trusted marts, shared metrics, and BI-ready tables. With dbt, teams can reuse transformation logic across queries.
 [[cite:analytics-engineer-skills-tools=>Analytics Engineer Skills and Tools]][[cite:s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices=>Foundations of the Analytics Engineer Role]]
 
 Don't expect dbt to solve every data-platform problem. Teams still need

@@ -92,8 +92,7 @@ operational handoff that keeps the work usable after modeling.
 [[cite:data-science-leadership-hiring-mlops@36:12=>Data Science Leadership, Hiring, and MLOps]]
 
 His start-simple advice turns that lifecycle into staged risk reduction. Ship a
-small production test. Learn from the product signal before funding a more
-complex model or MLOps path.
+small production test. Learn from product feedback before funding a more complex model or MLOps path.
 [[cite:data-science-leadership-hiring-mlops@33:36=>Data Science Leadership, Hiring, and MLOps]]
 
 Data product work uses the same definition. The operating model starts with

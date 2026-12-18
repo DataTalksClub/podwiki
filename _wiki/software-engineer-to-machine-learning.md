@@ -301,8 +301,7 @@ into ML tooling and projects.
 Deployment and APIs come next, with Docker, cloud, and monitoring after
 that.[[cite:from-software-engineer-to-machine-learning=>From Software Engineer to Machine Learning]]
 
-In interviews, frame prior software work as production judgment and then name
-the ML gaps honestly. A credible transition story should say what the engineer
+In interviews, explain how you kept software working in production and which ML skills you had to learn. A credible transition story should say what the engineer
 had to learn about data cleaning, feature work, and train-validation splits. It
 should also cover baselines, metrics, and leakage. Error analysis, model
 monitoring, and retraining complete the story.
@@ -323,8 +322,7 @@ too.[[cite:research-to-production-ml-systems-roadmap=>From Research to Productio
 
 ## Related Pages
 
-This transition sits between software delivery, ML fundamentals, production
-ownership, and the project evidence that proves the move.
+Start with ML fundamentals, then build a project you can deploy and monitor.
 
 - [[career-transitions-in-data=>Career Transition]]
 - [[Software Engineering]]

@@ -189,8 +189,7 @@ evaluation evidence, and operating constraints justify it.
 
 ## Career and Portfolio Signals
 
-For career evidence, deep learning is something to demonstrate through
-projects. End-to-end computer vision pet projects, Kaggle teams, Kaggle versus
+Show your deep learning skills in projects. End-to-end computer vision pet projects, Kaggle teams, Kaggle versus
 internships, and interview preparation all feature.
 [[cite:from-physics-to-computer-vision-career-transition=>Switch to Computer Vision and Deep Learning]]
 A credible project shows the data source, labeling path, deployment route, and

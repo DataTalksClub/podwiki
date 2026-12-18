@@ -92,7 +92,7 @@ mature around them.[[cite:s23e03-future-of-ai-agents=>The Future of AI Agents]]
 
 A text-only agent can read logs and API responses, while a multimodal agent can
 interpret screenshots and diagrams. It can work with video feeds and visual
-interfaces too. This wider input surface changes agent governance. Teams need to
+interfaces too. Teams need to
 audit which agent interacts with which system and how data moves through the
 organization.[[cite:s23e03-future-of-ai-agents=>The Future of AI Agents]]
 

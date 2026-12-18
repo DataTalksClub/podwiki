@@ -37,8 +37,7 @@ needs to prove demand and data/product fit. It doesn't need to settle the
 
 Inside a [[startups=>startup]], ML is one product bet among others. The team
 tests customers, trust, data access, and distribution before it scales modeling.
-ML startup ideas work best as problem-first work, with customer discovery and
-product-market fit signals checked before deeper modeling.[[cite:building-mlops-startup=>ML Startup]]
+Start by talking to customers and checking whether the product solves their problem before investing more in modeling.[[cite:building-mlops-startup=>ML Startup]]
 
 [[Machine Learning for Business]] covers the broader revenue and operating model
 question. [[Machine Learning System Design]] covers baseline, evaluation, and
@@ -214,8 +213,7 @@ expert. Once the product workflow, data access, and customer problem stabilize,
 the same team can move from broad ownership toward specialist hiring.
 [[cite:data-science-manager-vs-expert-hiring-guide@38:37=>Manager Hiring]]
 
-Startups create end-to-end ownership because fewer people cover more of the
-product and infrastructure surface. Teams accept a learning-curve tradeoff when
+At startups, fewer people handle more of the product and infrastructure. Teams accept a learning-curve tradeoff when
 they work this way.[[cite:lean-mlops-for-startups=>Lean MLOps]]
 Broad ownership works when the team has enough senior judgment. It's risky when
 junior people have no mentorship, which is why pairing and mentorship matter for

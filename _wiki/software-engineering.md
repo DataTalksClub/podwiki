@@ -224,7 +224,7 @@ possible for internal data and ML projects too.[[cite:open-source-ml-contributio
 
 Deployment turns engineering work into an owned running system.
 
-The deployment surface differs by system type:
+Deployment differs by system type:
 
 - Data teams promote pipelines, schedule jobs, and plan rollback.
 - ML teams register artifacts, serve models, define schemas, and monitor predictions.

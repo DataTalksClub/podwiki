@@ -18,8 +18,7 @@ HubSpot, and Intercom.
 
 It's a warehouse-centered form of [[data activation]], but it doesn't own the
 whole activation workflow. Reverse ETL explains how trusted warehouse data gets
-from a model to a downstream tool. [[data-activation=>Data activation]] asks
-which business decision the signal should change.
+from a model to a downstream tool. [[data-activation=>Data activation]] asks which business decision the data should inform.
 
 Useful syncs depend on [[analytics engineering]], [[event tracking]], and
 [[tracking plans]].
@@ -125,7 +124,7 @@ customer data, send it to other tools, and create audiences. It can also
 support segmentation inside one product.
 [[cite:data-led-growth-event-tracking-and-reverse-etl=>Data-Led Growth]]
 
-The tools differ in who owns the technical path. A CDP bundles collection,
+A CDP bundles collection,
 segmentation, and delivery for customer data workflows. Reverse ETL assumes the
 warehouse already contains the trusted model, then moves selected fields into
 business tools. The warehouse-centered path gives analysts and engineers more

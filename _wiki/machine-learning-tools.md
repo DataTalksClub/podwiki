@@ -161,8 +161,7 @@ features with SQL, Python, PySpark, or warehouse tools. Online inference usually
 needs API or key-value retrieval.
 [[cite:mlops-feature-stores-feature-stores-feast-tecton=>Feature Stores for MLOps]]
 
-Comparing Feast and Tecton clarifies where a feature store helps and where it's
-overkill. Online tabular use cases, repeated feature reuse, and training-serving
+Comparing Feast and Tecton clarifies where a feature store helps and where it's unnecessary. Online tabular use cases, repeated feature reuse, and training-serving
 parity justify the tool. Simple batch analysis, one-off campaigns, or raw image
 storage usually don't.
 [[cite:mlops-feature-stores-feature-stores-feast-tecton=>Feature Stores for MLOps]]

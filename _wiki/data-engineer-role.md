@@ -92,8 +92,7 @@ data engineering.
 Platform data engineers build shared infrastructure, standards, and
 reliability. Product data engineers work closer to domains, metrics,
 stakeholders, and data products. That distinction matters for [[data-engineer-roadmap=>data engineering roadmaps]]
-because the two paths reward different projects, cost tradeoffs, and interview
-evidence. Hiring teams should treat [[modern-data-stack=>modern data stack]] and
+because the two paths reward different projects, cost tradeoffs, and interview examples. Hiring teams should treat [[modern-data-stack=>modern data stack]] and
 [[batch-vs-streaming=>batch versus streaming]] choices as role evidence too,
 not only architecture decisions.
 

@@ -51,9 +51,7 @@ experimentation and safety review.[[cite:ai-in-healthcare-and-digital-therapeuti
 A recommendation system turns behavioral data, item data, and context into a
 ranked product decision. The output may be a movie, product, brand, or article.
 In other domains, it may be an exercise, route, or next action. Teams need to
-know what they can recommend and whom they recommend to. They also need to know
-which signals must stay fresh and which outcome proves that the recommendation
-helped.
+know what they can recommend and whom they recommend to. They also need to know which inputs must stay fresh and which outcome proves that the recommendation helped.
 
 In the data-platform view, user information, ratings, and search history feed
 streaming and batch pipelines. Data scientists train the model after those

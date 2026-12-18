@@ -202,6 +202,4 @@ the model version, paid fees, and any manual override.
 The failure modes are mostly workflow failures. A project can use unreliable
 price adjustments, leak future data, or tune after seeing the holdout period. It
 can also ignore fees, chase accuracy instead of precision, or automate execution
-before the risk controls are clear. The conservative path is to make the
-historical simulation resemble the future operating path before trusting the
-strategy.
+before the risk controls are clear. The conservative approach is to make the historical simulation resemble future operation before trusting the strategy.

@@ -204,7 +204,7 @@ Pre-commit hooks, type checks, tests, and branch rules can destroy buy-in when
 they block work before users see value.
 [[cite:mlops-at-scale-reproducibility-adoption=>MLOps at Scale]]
 
-Adoption needs visible before-and-after evidence. Teams can show value through
+Teams can show value through
 saved deployment time, reduced risk, less pipeline debugging, and deployment
 count through the platform.
 [[cite:mlops-at-scale-reproducibility-adoption=>MLOps at Scale]]

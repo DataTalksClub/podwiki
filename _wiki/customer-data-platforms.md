@@ -153,8 +153,7 @@ send warehouse data into sales, marketing, and advertising systems. They can
 also sync support and product analytics tools. CDPs sit beside that
 warehouse-centric path.[[cite:data-led-growth-event-tracking-and-reverse-etl=>Data-Led Growth]]
 
-The split is practical because a CDP can collect and activate customer data
-inside one product. It can also handle modeling and segmentation. Reverse ETL
+A CDP can collect and activate customer data inside one product. It can also handle modeling and segmentation. Reverse ETL
 assumes the team models data in the warehouse first and then syncs it into
 operational tools. CDPs can move faster for non-engineering teams.
 A warehouse-centered activation path gives analysts and engineers more control

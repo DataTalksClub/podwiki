@@ -266,7 +266,6 @@ the work. Use a search or RAG-style assistant when cited source answers matter.
 
 Use an automation or agent tool only for repeated actions with clear
 permissions and review. Keep a small evaluation set for important workflows.
-That habit lasts longer than chasing every new AI productivity tool.
 
 For ideation, use the assistant as a starting point and then ground the work in
 real context. Boyan describes asking ChatGPT for data-science use cases in a

@@ -172,8 +172,7 @@ Spectral classification is the ML boundary for water identification.
 Gravitational-wave detection shows the broader scientific requirement: separate
 real signal from noise and instrument glitches before turning detections into
 claims. In Daynan's LIGO example, an automated pipeline missed a valid signal
-until scientists reexamined the glitch and detector geometry. Scientific ML
-pipelines need the same reviewable intermediate evidence.
+until scientists reexamined the glitch and detector geometry. Scientific ML pipelines need the same reviewable intermediate outputs.
 [[cite:machine-learning-for-asteroid-mining-and-water-detection@19:35=>Asteroid Mining]][[cite:machine-learning-for-asteroid-mining-and-water-detection@07:20=>Asteroid Mining]]
 
 Ground truth is scarce because returned samples and meteorite analogs are the

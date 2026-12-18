@@ -152,8 +152,7 @@ dependency model and
 [[How to Build Data Pipelines]]
 for an implementation path.
 
-For Airflow specifically, reviewer evidence should show the DAG graph and a
-task log. It should also show a failed data check and the rerun command or UI
+For Airflow specifically, reviewers should see the DAG graph and a task log. It should also show a failed data check and the rerun command or UI
 step. A green DAG alone isn't enough because Airflow can report success even
 when no records were inserted.
 [[cite:dataops-and-gitops-best-practices-for-data-teams@62:50=>DataOps and GitOps Best Practices for Data Teams]]
@@ -216,8 +215,7 @@ context.
 The DataOps side covers CI/CD pipelines and regression tests, realistic test
 data, deployment automation, and data versioning.
 [[cite:dataops-for-data-engineering=>DataOps for Data Engineering]]
-Reviewers get stronger evidence when tests run in CI and the README explains how
-to recover from a bad load.
+Run the tests in CI and document how to recover from a bad load in the README.
 
 Use the README to document common failure cases:
 

@@ -128,9 +128,7 @@ Use the record to choose the next route:
   can test demand. Zingg's proof of concept and later open-source adoption show
   how that evidence can precede a larger company commitment.[[cite:building-open-source-data-product-for-identity-resolution@21:51=>Zingg founder transition]][[cite:building-open-source-data-product-for-identity-resolution@23:00=>Zingg public release]]
 
-Do not cross the product gate on enthusiasm alone. Advance only when the record
-names the repeated problem, target user, smallest testable offer, success
-signal, and what remains service work. If one of those is missing, run another
+Do not cross the product gate on enthusiasm alone. Advance only when the record names the repeated problem, target user, smallest testable offer, success measure, and what remains service work. If one of those is missing, run another
 discovery or paid spike and keep the service revenue that is funding learning.
 
 ## Product Discipline After the First Offer

@@ -310,8 +310,7 @@ and stakeholder disagreement also matter.
 Balance tool knowledge with the concept. Avoid choosing tools without
 requirements, cost, and architecture in mind.[[cite:s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices=>Foundations of Analytics Engineer Role]][[cite:trends-in-modern-data-engineering=>Trends in Modern Data Engineering]]
 
-The practical boundary is simple: learn enough to build the next reliable model,
-then let the model reveal the next topic.
+Learn what you need to build the next reliable model. Then use what you struggled with to choose what to study next.
 
 ## Related Pages
 

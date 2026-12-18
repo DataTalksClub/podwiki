@@ -18,8 +18,7 @@ window. The topic sits near [[LLMs]] and [[evaluation]].
 It also belongs with [[prompt engineering]]
 and [[retrieval-augmented-generation=>retrieval-augmented generation]].
 
-The practical question is whether a system should put more material in the
-prompt. The alternatives are to retrieve a smaller set of passages, summarize
+Decide whether to add more material to the prompt. The alternatives are to retrieve a smaller set of passages, summarize
 first, or redesign the task.
 
 [[person:lavanyagupta=>Lavanya Gupta]] gives the

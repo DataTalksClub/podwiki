@@ -27,8 +27,7 @@ then moves toward machine learning and data science.
 
 The move is strongest when the project manager doesn't hide the PM background.
 Planning, business language, stakeholder communication, and success measures
-become part of the data-science story. The candidate still needs technical
-evidence. That evidence includes analysis and statistics. It also includes
+become part of the data-science story. Candidates still need to demonstrate technical skills in analysis and statistics. It also includes
 programming, ML practice, and enough production awareness to work with engineers.
 [[cite:project-manager-to-data-scientist@22:32=>Transferable PM Skills]][[cite:project-manager-to-data-scientist@41:07=>Production Readiness]]
 

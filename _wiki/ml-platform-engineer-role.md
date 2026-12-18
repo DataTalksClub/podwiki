@@ -117,7 +117,7 @@ Feature stores are conditional lifecycle services. They fit tabular ML use
 cases when teams reuse features online. They also help teams validate and
 govern features.[[cite:mlops-feature-stores-feature-stores-feast-tecton=>Feature Stores for MLOps]]
 
-Without those needs, feature stores add platform surface area before teams have
+Without those needs, feature stores add infrastructure to maintain before teams have
 the shared lifecycle to justify it.
 
 ## Governance and Observability
@@ -209,7 +209,7 @@ don't all need the same depth in model training and user support.
 
 Ownership separates the role from machine learning engineering. The neighboring
 [[Machine Learning Engineer Role]] often owns one model-backed capability.
-Platform engineers own shared paths across teams. Data Team Roles gives the
+Platform engineers own shared services across teams. Data Team Roles gives the
 narrower role boundary. Machine learning engineers scale services.[[cite:data-team-roles@17:04=>Data Team Roles]]
 The boundary with [[MLOps]] is narrower: MLOps
 can describe the operating discipline around one model or one team. ML platform

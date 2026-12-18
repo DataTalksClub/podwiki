@@ -162,8 +162,7 @@ and [[knowledge-graph-vs-vector-search=>Knowledge Graph vs Vector Search]].
 
 RAG evaluation splits the architecture into retrieval quality and answer quality.
 A retriever can return chunks that are wrong, stale, too broad, or missing source
-metadata. The generator can also misuse good evidence or overstate what the
-sources support.
+metadata. The generator can also misuse good sources or overstate what they support.
 Multi-level evaluation keeps those failure sources separate.
 [[cite:modern-search-systems-vector-databases-llms-semantic-retrieval@48:09=>Modern Search Systems]][[cite:practical-llm-engineering-and-rag=>Practical LLM Engineering and RAG]]
 

@@ -93,7 +93,7 @@ on-the-job proof over credential-only proof.
 
 Her transition discussion treats courses and mentoring as useful support. Her
 case-study discussion is more decisive for hiring readiness. It turns discovery,
-tradeoffs, and product judgment into portfolio evidence.
+tradeoffs, and product judgment into portfolio examples.
 [[cite:product-designer-to-data-product-manager=>Product Designer to Data Product Manager]]
 
 Then add data product literacy:
@@ -213,7 +213,7 @@ general project standard and
 [[Data Roles]] for the role-specific
 portfolio structure.
 
-Good evidence includes:
+Good examples include:
 
 - a customer-discovery summary with user quotes or themes
 - a problem statement and rejected alternatives

@@ -34,7 +34,7 @@ a shifted population. It may also show a late feature table, a schema change, or
 a failed transformation upstream.
 [[cite:mlops-model-monitoring-data-observability=>MLOps Architect Guide]][[cite:data-quality-data-observability-data-reliability=>Data Observability Explained]]
 
-Keep the focus on model lifecycle ownership versus data delivery ownership. Use
+MLOps assigns responsibility for the model lifecycle. DataOps assigns responsibility for data delivery. Use
 [[DataOps vs Data Engineering]] for role boundaries inside data teams. Use
 [[Model Monitoring]] for deployed model signals, and use [[Data Quality and
 Observability]] for the upstream data reliability view.

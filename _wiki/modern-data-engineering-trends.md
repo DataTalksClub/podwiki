@@ -170,7 +170,7 @@ and metadata are harder to replace too. That keeps the
 platform-boundary decisions.
 [[cite:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for@51:04=>Data Engineer Career in 2026]]
 
-Data engineers stay more durable when they act as strategic builders. They need
+They need
 to understand the business context and platform boundary instead of waiting for
 tickets to turn into dbt models.
 

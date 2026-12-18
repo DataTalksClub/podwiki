@@ -69,7 +69,7 @@ An open table format doesn't remove vendor dependency. Vendors can still capture
 value through catalogs, so the dependency boundary moves from files and engines
 toward metadata, access, and discovery.
 [[cite:trends-in-modern-data-engineering@19:11=>Modern Data Engineering Trends]]
-That's the governance question Iceberg doesn't answer.
+Iceberg doesn't answer that governance question.
 
 Catalog ownership should be explicit before Iceberg becomes a lock-in reduction
 strategy. Useful catalog entries need technical metadata, lineage, and business

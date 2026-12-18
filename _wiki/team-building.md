@@ -320,8 +320,7 @@ Not everyone needs the same background, but the team needs the full mix.
 Teams shouldn't build a heavy ML platform before there's repeated model work and
 clear business value. When the need exists, useful platform pieces include
 self-service compute, experiment tracking, and a model registry. They also
-include orchestration and batch or online deployment paths. Metadata, lineage,
-and monitoring complete the platform surface.
+include orchestration and batch or online deployment paths. The platform also needs metadata, lineage, and monitoring.
 [[cite:building-production-ml-platform-and-mlops-team=>Building Production ML Platforms]]
 
 MLOps team building is

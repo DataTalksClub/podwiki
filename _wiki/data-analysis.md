@@ -15,7 +15,7 @@ related_wiki:
   - Algorithmic Trading
 ---
 
-Data analysis is the work of turning data into evidence for a decision. Analysts
+People analyze data to inform decisions. Analysts
 first find the right data and check what the
 numbers mean. They choose metrics, build dashboards or written readouts, and
 explain what a team should do next. It's close to

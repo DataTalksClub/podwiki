@@ -211,8 +211,7 @@ rollback. Also check ownership and handoff.
 ## Decide Whether to Take the Manager Track
 
 An individual contributor does not need to choose management because they have
-become senior or because a manager opening appeared. First identify the missing
-leverage. Choose the manager track when the team's bottleneck is prioritization,
+become senior or because a manager opening appeared. Identify what the team needs from you. Choose the manager track when the team's bottleneck is prioritization,
 coaching, conflict resolution, hiring, or stakeholder alignment. Choose the
 staff IC track when the bottleneck is technical judgment, architecture, design
 review, or cross-team engineering direction. A manager needs enough technical

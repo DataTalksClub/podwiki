@@ -28,8 +28,7 @@ boundary for those decisions sits in [[llm-deployment=>LLM Deployment]].
 model access, retrieval, evaluation, and review. It also includes agent
 orchestration and observability.
 
-The prompt-engineering question is what the model sees and how the team
-constrains the answer. It also covers how teams test prompt changes and when
+Prompt engineering covers what the model sees and how the team constrains the answer. It also covers how teams test prompt changes and when
 wording alone stops helping.
 
 The [[rag-vs-fine-tuning=>RAG vs Fine-Tuning]] comparison covers the boundary

@@ -96,8 +96,7 @@ many software engineers entering ML.
 
 ## Missing ML and Data Skills
 
-The biggest gap isn't Python syntax. Software engineers need to learn how data
-changes the engineering work.
+Software engineers need to learn how data changes the engineering work.
 
 Start with these skills:
 
@@ -258,7 +257,7 @@ Document:
 - how training and serving use the same transformations
 - what breaks if the upstream schema changes
 
-This is where ML stops feeling like a normal function call. The same code can
+The same code can
 behave badly when the input distribution changes. Labels can shift too, and
 features can arrive late. Connect this project to
 [[MLOps Roadmap]] when

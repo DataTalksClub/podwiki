@@ -35,8 +35,7 @@ tool identity and process steps. They also record pressure, gas amounts, and
 other details at millisecond resolution. That creates far more data than a
 technician can comfortably review by hand.[[cite:from-semiconductor-data-to-applied-machine-learning=>Semiconductor ML]]
 
-It makes manufacturing predictive maintenance a telemetry and workflow problem
-before it's an algorithm problem. A person needs to know which fab area
+Start by identifying what the equipment measures and how people use those measurements. A person needs to know which fab area
 produced the signal and which process step was running. They also need to know
 what the tool was supposed to do, plus which error messages or measurements
 matter. Production and process experience matters because walking wafers

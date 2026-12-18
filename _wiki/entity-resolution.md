@@ -110,7 +110,7 @@ The system then compares plausible candidates instead of every record against
 every other record.
 [[cite:building-open-source-data-product-for-identity-resolution=>Building an Open-Source Identity Resolution Tool]]
 
-This is where entity resolution differs from a fuzzy join in an ETL tool. Exact
+Exact
 joins are fine when the identifier is trusted and consistent. When identifiers
 vary across systems, teams still need to decide thresholds and candidate
 generation. They also need to handle transitive matches and scale.
@@ -133,8 +133,7 @@ same matching problem.
 
 The match depends on positional astronomy and uncertainty. In a 2D sky projection,
 two measurements may look close. One object can still be foreground while
-another is in the background. That makes entity resolution a judgment about
-evidence and uncertainty. It isn't just exact keys or string similarity.
+another is in the background. It isn't just exact keys or string similarity.
 [[cite:from-radio-astronomy-to-machine-learning-and-data-engineering@13:35=>Radio Astronomy to ML and Data Engineering]]
 
 When fields such as names, addresses, emails and KYC identifiers vary, teams get

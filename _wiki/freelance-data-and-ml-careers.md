@@ -15,8 +15,7 @@ related:
   - ML Consulting Proposals
 ---
 
-Freelance data and ML careers combine technical work with career-transition and
-practice-building paths. Freelancers use paid learning, public proof, and
+Freelance data and ML careers combine technical work with ways to switch careers or build a consulting practice. Freelancers use paid learning, public proof, and
 specialization to make independent work a career bridge. Portfolio visibility
 helps that proof travel. Use
 [[freelance=>Freelance Data Consulting]] for the operating playbook and

@@ -154,7 +154,7 @@ use it to detect sensitive content and extraction attempts. They can also block
 unsafe outputs while the LLM handles the user conversation.
 [[cite:generative-ai-chatbots-in-production-security@17:00=>Non-LLM Classifiers]]
 
-A filtering LLM can share the same manipulation surface as the answer LLM.
+A filtering LLM can be manipulated the same way as the answer LLM.
 Deterministic checks don't solve every case. Narrow classifiers give the team one
 control outside the model context the attacker is trying to manipulate. Query
 analysis and output checks add two more controls.

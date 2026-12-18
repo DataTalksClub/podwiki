@@ -229,9 +229,7 @@ continued investment.
 AI product measurement can combine feedback with observed use. In Kim's
 automation example, the team tracked engagement rather than relying only on
 ratings, and the resulting summaries sent actionable insights to leadership via
-Slack while saving about 30 hours at the executive level. A positive review is
-useful evidence, but continued use and time saved are stronger signals that the
-workflow solves a real problem.[[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@16:47=>Actionable Insights in Slack]][[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@18:00=>Engagement as an AI Metric]]
+Slack while saving about 30 hours at the executive level. Check whether users keep using the workflow and how much time it saves.[[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@16:47=>Actionable Insights in Slack]][[cite:s24e06-how-to-build-ai-that-actually-ships-in-production@18:00=>Engagement as an AI Metric]]
 
 TV ads and physical banners can be hard to attribute directly. Timely traffic
 spikes and post-purchase survey questions can become proxy evidence for campaign

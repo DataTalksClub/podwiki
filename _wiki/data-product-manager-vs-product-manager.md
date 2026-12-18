@@ -120,7 +120,7 @@ can also mean experimentation reporting, a recommender, or an MLOps platform.
 The title fits when someone must own the user problem and data trust together.
 
 Small teams may not have a formal data PM title. Someone still has to identify
-customers and validate problems. They also have to align mental models, define
+customers and validate problems. They also have to align expectations, define
 metrics, and connect the roadmap to adoption.[[cite:building-and-scaling-ai-data-products-with-mlops=>Build & Scale Data Products for AI]]
 
 ## Related Pages

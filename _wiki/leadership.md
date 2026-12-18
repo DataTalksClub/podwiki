@@ -448,7 +448,7 @@ Managers should ask:
 
 [[cite:data-science-manager-vs-expert-hiring-guide=>Data Science Manager vs Expert]]
 
-Healthy portfolio signals are practical. The team can explain the baseline and
+The team can explain the baseline and
 why a new approach should beat it. Data quality risks are visible before heavy
 modeling starts. The project has a decision owner, not only a technical sponsor.
 

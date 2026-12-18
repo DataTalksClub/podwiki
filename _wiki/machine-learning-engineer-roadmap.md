@@ -60,9 +60,7 @@ affects a user or business decision, you need [[MLOps]],
 [[Machine Learning System Design]], and [[Production ML Project Checklist]].
 
 Production ownership also changes what you practice. You need to explain who
-uses the prediction and what happens when the model is wrong. You also need to
-name the signals you watch after release and how the team rolls back or
-retrains. Lina Weichbrodt ties those questions to business cases and KPIs. She
+uses the prediction and what happens when the model is wrong. You also need to name the metrics you watch after release and how the team rolls back or retrains. Lina Weichbrodt ties those questions to business cases and KPIs. She
 also connects stakeholder fears, service levels, and incident response.
 [[cite:human-centered-mlops-and-model-monitoring@04:50=>Human-Centered MLOps]][[cite:human-centered-mlops-and-model-monitoring@18:29=>Human-Centered MLOps]][[cite:human-centered-mlops-and-model-monitoring@24:34=>Human-Centered MLOps]]
 

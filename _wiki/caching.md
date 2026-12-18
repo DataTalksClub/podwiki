@@ -138,8 +138,7 @@ The second tradeoff is speed of adoption versus long-term control. Teams can mov
 quickly with hosted APIs. Open-source or self-hosted models become important when
 cost, privacy, performance, or hardware choices matter.
 [[cite:deploying-llms-in-production-fine-tuning-retrieval-open-source-api=>Deploying LLMs in Production]]
-In that framing, caching isn't the first decision. It's one optimization among
-several once a team knows where the model runs.
+Caching is one optimization among several once a team knows where the model runs.
 
 Teams decide how much context to send by looking at usefulness first.
 Overloading the LLM raises latency and cost while creating garbage-in/garbage-out

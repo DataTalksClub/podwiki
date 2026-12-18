@@ -38,7 +38,7 @@ variance or baseline rate of the metric, chooses error levels, and calculates
 the required sample size. Then it turns that sample size into calendar time
 using real product traffic.
 
-The inputs are product choices, not abstract statistical decorations. The team
+The team
 decides which uplift would change the rollout decision. It also estimates metric
 noise and daily traffic on the experiment surface.
 [[cite:ab-testing-and-product-experimentation=>Product Analytics and A/B Testing]]
@@ -106,8 +106,7 @@ positive and false negative decisions.
 Traffic ties directly to stakeholder expectations. If the product surface gets
 enough traffic, the team may run the test for a few weeks. If the surface gets
 little traffic, the same effect size may require a duration the team can't
-afford. Low traffic doesn't make the product question unimportant. It changes
-what evidence an online test can produce.
+afford. Low traffic doesn't make the product question unimportant. It changes what an online test can show.
 [[cite:ab-testing-and-product-experimentation=>Product Analytics and A/B Testing]]
 
 Multi-arm tests raise the cost. Splitting traffic across more groups slows the

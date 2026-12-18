@@ -154,8 +154,7 @@ Customer development turns the design habit into data-product work. Useful
 interviews ask data practitioners about responsibilities, focus areas, tooling,
 and blockers. They also ask about current workarounds and whether the person
 can accomplish the job. [[cite:product-designer-to-data-product-manager=>Customer Development]]
-This gives a stronger transition signal than a generic design portfolio because
-it shows that the candidate can understand data teams as users.
+These interviews show that the candidate can identify what data teams need from a product.
 
 Documentation belongs to the same discovery system. Product docs, PRDs, and
 one-pagers can turn interviews into durable context. Customer-development
@@ -167,7 +166,7 @@ against the broader [[data-roles=>Data Roles Guide]].
 
 ## Add Data Lifecycle and Quality Literacy
 
-SQL is a real skill gap in this path. A data PM needs to know how to get data
+Product designers moving into this role need to learn SQL. A data PM needs to know how to get data
 and check the work. They also need to confirm that an output matches
 expectations. [[cite:product-designer-to-data-product-manager=>SQL]]
 Sara Menefee learned SQL and data engineering fundamentals, then used SQL

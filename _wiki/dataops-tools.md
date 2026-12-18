@@ -164,7 +164,7 @@ Terragrunt changes go through a branch and merge request. Atlantis adds the dry
 run and approved apply.
 [[cite:dataops-and-gitops-best-practices-for-data-teams@26:21=>DataOps and GitOps for Data Teams]]
 
-For tool selection, the key distinction isn't GitHub versus GitLab. Ask whether
+Ask whether
 a change to SQL, orchestration, infrastructure, or governance can be reviewed
 and reproduced. It should also be auditable and handoff-friendly without a
 private script on someone's laptop.

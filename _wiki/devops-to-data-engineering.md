@@ -198,8 +198,7 @@ building proof.
 
 ## Portfolio Proof
 
-The practical transition starts by turning infrastructure evidence into data
-evidence. A DevOps script becomes stronger when it ingests data and stores raw
+Start by adapting an infrastructure project to work with data. A DevOps script becomes stronger when it ingests data and stores raw
 inputs. It should also transform those inputs into useful tables, report
 failures, and support a rerun or backfill path. That mirrors the automation
 route and the advice to build around a concrete platform problem.

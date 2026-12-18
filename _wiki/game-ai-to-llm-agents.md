@@ -26,9 +26,8 @@ older AI problems rather than a clean break. Teams still define objectives and
 decompose behavior. They also search over alternatives, coordinate actors, and
 evaluate whether the system behaved consistently.[[cite:from-game-ai-to-modern-ai-agents=>From Game AI to LLM Agents]]
 
-The route is intentionally narrow. Use this page for Lanham's bridge from game
-AI and simulation into LLM-agent work. It also connects reinforcement learning
-and evolutionary search to that agent vocabulary.
+Lanham connects game AI and simulation to work on LLM agents, including
+reinforcement learning and evolutionary search.
 
 Use
 [[agent-engineering=>Agent Engineering]] for implementation choices

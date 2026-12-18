@@ -211,8 +211,7 @@ visualizations, Neo4j dumps, and reports for reproducible scientific work.
 [[cite:bioinformatics-worflows-tools-and-data-science@37:33=>Microbial Communities]]
 [[cite:bioinformatics-worflows-tools-and-data-science@38:31=>Bioinformatics Graph Tooling]]
 
-Product and portfolio work has narrower evidence in this archive. A freelance
-ML example mentions automating knowledge graph generation for a recommendation
+A freelance ML example mentions automating knowledge graph generation for a recommendation
 system with insurance applications. That connects graph construction to
 [[Recommendation Systems]],
 [[Machine Learning Portfolio Projects]], and

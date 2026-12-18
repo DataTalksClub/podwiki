@@ -65,8 +65,7 @@ before deciding whether more complex modeling earns its cost.
 
 ## Pipelines and Experimentation
 
-The scikit-lego examples show why the scikit-learn API became an experimentation
-surface. Scikit-lego is a set of scikit-learn-compatible pipeline components. One
+The scikit-lego examples show how teams can run experiments through the scikit-learn API. Scikit-lego is a set of scikit-learn-compatible pipeline components. One
 transformer clips an outlier at prediction time so behavior can live inside a
 normal pipeline.
 [[cite:open-source-ml-contributions@17:15=>Contribute to Open Source ML]]
@@ -172,7 +171,7 @@ that engineering into a tested implementation.
 ## Contribution and Documentation
 
 Scikit-learn also appears as a practical contribution target and as a model for
-open-source project quality. The entry path is deliberately small. A useful first
+open-source project quality. A useful first
 contribution can be a confusing error report with a reproducible example and a
 suggested improvement. A contributor doesn't need to start with a new estimator.
 [[cite:open-source-ml-contributions=>Contribute to Open Source ML]]

@@ -90,8 +90,7 @@ Unsafe output becomes a red-team concern when hallucinations create legal
 exposure or damage user trust. A chatbot can make a commitment or
 recommendation the product owner can't accept. It can also make an unacceptable
 safety claim.[[cite:generative-ai-chatbots-in-production-security=>Hardening Chatbots]]
-The red-team question isn't only whether the answer is wrong. It's whether the
-wrong answer creates a product, safety, or compliance risk.
+Red teams check whether a wrong answer could create a product, safety, or compliance risk.
 
 ## Security Testing for AI Behavior
 

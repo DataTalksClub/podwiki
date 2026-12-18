@@ -218,7 +218,7 @@ transformation work, and the final interface from the beginning.
 ## Feasibility, EDA, and Saying No
 
 After stakeholders sign off on the Definition of Done, Mesionis moves the work
-into inception. This is where exploratory data analysis starts. The team checks
+into inception. The team starts exploratory data analysis during inception. The team checks
 data access, data presence, and distributions. It also reviews GDPR concerns,
 constraints, and feasibility.[[cite:building-data-products-lead-data-scientist=>Data Product Intake]]
 

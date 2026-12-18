@@ -175,8 +175,7 @@ directory containing tables, plots, network data, or HTML files. It then
 generates static documents, presentations, and Streamlit apps.
 [[cite:bioinformatics-worflows-tools-and-data-science=>Bioinformatics Workflows]]
 
-Under the hood, the tool uses Quarto and Streamlit rather than LLM
-interpretation. That matters for
+The tool uses Quarto and Streamlit rather than LLM interpretation. That matters for
 [[reproducibility]] because the
 report is generated from explicit files, paths, and descriptions. It also uses
 YAML metadata and renderable project structure.

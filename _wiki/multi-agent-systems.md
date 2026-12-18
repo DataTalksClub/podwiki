@@ -241,7 +241,7 @@ That keeps multi-agent design close to [[ai-engineer-role=>AI Engineer Role]]
 work. Teams still own data and interfaces. They also own tests, traces,
 permissions, and the user-facing product.
 
-Fan-out research is one concrete production pattern. A solo consultant building AI
+A solo consultant building AI
 operating systems for clients uses a research skill that spawns five or six sub-agents
 on different models. Each gathers public information about a prospect, and the result
 frames the prospect's pain point before a prototype is built.[[cite:s25e03-running-company-on-multi-agent-dispatch-system@18:25=>Running a Company on a Multi Agent Dispatch System]]

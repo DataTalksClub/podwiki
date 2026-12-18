@@ -135,7 +135,7 @@ triggers a cascade of evaluations before the model reaches production vehicles.
 
 ## Model Release Cadence and Staged Deployment
 
-Teams set release cadence from project cycles and validation results. Some
+Teams set release timing from project cycles and validation results. Some
 improvements roll out every few weeks, while major updates take longer. Every
 release goes through multiple safety checks and real-world validation before
 deployment.[[cite:from-computer-vision-research-to-autonomous-driving-ai=>Autonomous Driving AI]]
