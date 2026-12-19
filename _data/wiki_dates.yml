@@ -16,7 +16,7 @@ academic-researcher-to-data-science:
   modified: "2026-08-30"
 agent-engineering:
   published: "2026-06-29"
-  modified: "2026-09-04"
+  modified: "2026-12-19"
 agent-ops:
   published: "2026-07-01"
   modified: "2026-12-11"
@@ -52,7 +52,7 @@ ai-powered-business-intelligence:
   modified: "2026-12-18"
 ai-product-feedback-loops:
   published: "2026-07-01"
-  modified: "2026-12-05"
+  modified: "2026-12-19"
 ai-red-teaming:
   published: "2026-06-29"
   modified: "2026-12-18"
@@ -373,7 +373,7 @@ developer-experience:
   modified: "2026-12-18"
 developer-relations:
   published: "2026-06-29"
-  modified: "2026-08-03"
+  modified: "2026-12-19"
 devops-to-data-engineering:
   published: "2026-06-29"
   modified: "2026-12-18"
@@ -508,7 +508,7 @@ llm-deployment:
   modified: "2026-08-03"
 llm-evaluation-workflows:
   published: "2026-06-29"
-  modified: "2026-12-18"
+  modified: "2026-12-19"
 llm-production-patterns:
   published: "2026-06-29"
   modified: "2026-12-18"
