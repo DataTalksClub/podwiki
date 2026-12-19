@@ -157,6 +157,11 @@ function, while growth tactics still need sustainable strategy.
 Content goals separate awareness, support, and open-source strategy.
 [[cite:devrel-open-source-machine-learning=>DevRel Role for Machine Learning]]
 
+A Storyblok example connected CMS content with PostHog analytics and linked
+sign-ups to content types. Technical tutorials brought more sign-ups than
+product announcements, although some visitors read an announcement before
+converting through a tutorial.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@12:18=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@14:28=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@14:56=>How Reliable Are AI Agents That Query Live Data]]
+
 Useful signals include successful first runs and activated users. DevRel teams
 can also track repeated usage and docs issues. They can track unanswered support
 questions and contribution flow. Event follow-up and product feedback also matter.
@@ -172,6 +177,10 @@ milestones, survey cadence, feedback cadence, and member connections.
 [[cite:mlops-community-building-and-meetups=>MLOps Community Playbook]]
 DevRel can borrow those signals, but it still needs product-facing signals that
 tell engineering where developers get stuck.
+
+When agents report changing content performance, retain measurements over
+time so shifts in the user journey remain visible. Choosing which numbers answer
+the product question still depends on domain knowledge.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@32:20=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@33:26=>How Reliable Are AI Agents That Query Live Data]]
 
 ## Boundaries with Marketing and Events
 

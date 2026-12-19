@@ -86,7 +86,10 @@ next action. A useful decision sequence is:
    low-confidence or conflicting results, sensitive requests, and irreversible
    writes or messages to a human. Chatbot security work treats human approval as
    a control for hallucinations, unsafe commitments, and legal or trust risk;
-   agent governance extends the same boundary to tool actions.[[cite:generative-ai-chatbots-in-production-security@25:34=>Human Review for Chatbots]][[cite:s23e03-future-of-ai-agents@43:30=>Agent Reliability]][[cite:s24e04-from-genai-pilots-to-production@43:00=>Human Escalation]]
+   agent governance extends the same boundary to tool actions. Set the threshold
+   by reversibility and blast radius: read-only queries can run without approval,
+   while sending an analytics report by email should pause for explicit
+   approval.[[cite:generative-ai-chatbots-in-production-security@25:34=>Human Review for Chatbots]][[cite:s23e03-future-of-ai-agents@43:30=>Agent Reliability]][[cite:s24e04-from-genai-pilots-to-production@43:00=>Human Escalation]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@52:58=>How Reliable Are AI Agents That Query Live Data]]
 5. Test the action boundary with mocked tools, integration tests, regression
    cases, and goal-based assertions. Verify the outcome and the trace rather
    than requiring one exact tool-call path. Promote a new permission only when
@@ -202,6 +205,11 @@ MCP-style protocols make tools discoverable and callable.[[cite:building-agentic
 These are [[Tools]] questions, but the agent page keeps the workflow-specific
 part. Tools should match the decisions the agent is allowed to make.
 
+Choose the interface by tool surface and client needs. A small, specific
+integration can use REST or a CLI; a broad set of tools or a need to move across
+agent clients can favor MCP because its descriptions travel with the tools. In
+this comparison, REST also had an HTTP-caching advantage.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@45:30=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@47:21=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@50:42=>How Reliable Are AI Agents That Query Live Data]]
+
 The [[game-ai-to-llm-agents=>Game AI to LLM Agents]] discussion places the
 OpenAI Agent SDK and MCP integration alongside scratchpads.
 It also mentions internal reasoning servers.[[cite:from-game-ai-to-modern-ai-agents=>Game AI]]
@@ -244,6 +252,13 @@ wrappers so retrieved information fits the agent's job.[[cite:building-agentic-a
 
 For the broader retrieval architecture, see
 [[retrieval-augmented-generation=>Retrieval-Augmented Generation]].
+
+For live-data agents, start locally with a small model, inspect the queries it
+actually runs, and make defaults explicit. A fixed current date and a bounded
+lookback such as 30 days constrain both the result and the query cost; update
+the harness with rules learned from observed mistakes. Those corrections can
+live in shared or skill-specific files; the system changes because people
+preserve the lessons in its context.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@36:07=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@37:16=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@38:27=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@39:50=>How Reliable Are AI Agents That Query Live Data]]
 
 Chunking strategies include fixed length and sliding windows. Retrieval memory
 is distinct from multi-turn conversation memory.[[cite:practical-llm-engineering-and-rag@57:41=>Agent Memory Design]]

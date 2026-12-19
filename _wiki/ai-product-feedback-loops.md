@@ -161,6 +161,11 @@ finance work by default. It has to learn which manual spreadsheet work,
 compliance needs, and decision workflows create enough friction to justify an
 AI-assisted product.[[cite:s22e06-from-black-box-systems-to-augmented-decision-making=>Augmented Decision-Making]]
 
+A behavioral test describes a scenario and its expected response. AI can help
+draft those tests, find edge cases, and automate checks, but it cannot establish
+whether other people need the product. That still requires putting the product
+in front of real users and collecting their feedback.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@20:54=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@23:00=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@23:55=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@24:29=>How Reliable Are AI Agents That Query Live Data]]
+
 Beta testing is the product version of the same discipline. The team behind AI
 Guide Dog used beta testing and iterative development under hardware constraints.
 That early product feedback is different from leaderboard performance. It

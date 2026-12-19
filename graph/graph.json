@@ -8,13 +8,13 @@
     "roadmaps": 12,
     "transitions": 16,
     "how_tos": 4,
-    "podcasts": 217,
+    "podcasts": 218,
     "persons": 461,
     "books": 100,
     "events": 221,
     "topics": 61,
-    "nodes": 1750,
-    "links": 27817
+    "nodes": 1751,
+    "links": 27824
   },
   "nodes": [
     {
@@ -14027,6 +14027,16 @@
       "url": "https://datatalks.club/podcast/get-data-analytics-and-data-engineering-job.html",
       "count": 1,
       "search": "How I Landed a Data Engineering Job: Bootcamp, Docker, Airflow, AWS & Interview Tips"
+    },
+    {
+      "id": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
+      "type": "podcast",
+      "collection": "podcast",
+      "label": "How Reliable Are AI Agents That Query Live Data",
+      "title": "How Reliable Are AI Agents That Query Live Data",
+      "url": "https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html",
+      "count": 1,
+      "search": "How Reliable Are AI Agents That Query Live Data"
     },
     {
       "id": "podcast:from-software-engineering-data-science-to-data-engineering-leadership",
@@ -105817,6 +105827,12 @@
       "weight": 4
     },
     {
+      "source": "person:edoardodusi",
+      "target": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
+      "kind": "person-podcast",
+      "weight": 4
+    },
+    {
       "source": "person:elenasamuylova",
       "target": "podcast:building-mlops-startup",
       "kind": "person-podcast",
@@ -114511,6 +114527,18 @@
       "weight": 2
     },
     {
+      "source": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
+      "target": "person:edoardodusi",
+      "kind": "podcast-link",
+      "weight": 1
+    },
+    {
+      "source": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
+      "target": "person:edoardodusi",
+      "kind": "podcast-person",
+      "weight": 4
+    },
+    {
       "source": "podcast:scaling-data-engineering-teams-self-service-platforms",
       "target": "person:mehdiouazza",
       "kind": "podcast-link",
@@ -116223,6 +116251,12 @@
     {
       "source": "wiki:agent-engineering",
       "target": "podcast:s24e09-engineering-your-own-ai-assistant",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:agent-engineering",
+      "target": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -119823,6 +119857,12 @@
     {
       "source": "wiki:ai-product-feedback-loops",
       "target": "podcast:s26e01-the-real-cost-of-a-useful-ai-feature",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-product-feedback-loops",
+      "target": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
       "kind": "wiki-chip",
       "weight": 1
     },
@@ -146558,6 +146598,12 @@
     },
     {
       "source": "wiki:developer-relations",
+      "target": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:developer-relations",
       "target": "podcast:technical-writing-for-data-scientists",
       "kind": "wiki-chip",
       "weight": 1
@@ -156609,6 +156655,12 @@
     {
       "source": "wiki:llm-evaluation-workflows",
       "target": "podcast:s26e02-from-ad-hoc-sql-to-ai-agents",
+      "kind": "wiki-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:llm-evaluation-workflows",
+      "target": "podcast:s26e03-how-reliable-are-ai-agents-that-query-live-data",
       "kind": "wiki-chip",
       "weight": 1
     },

@@ -5,9 +5,9 @@ Use it before opening full podcast source files.
 
 ## Counts
 
-- Episodes: 217
+- Episodes: 218
 - People: 460
-- Topic candidates: 1116
+- Topic candidates: 1128
 
 ## Episode Summaries
 
@@ -5557,6 +5557,30 @@ Use it before opening full podcast source files.
   - 53:51 - [Team structure, MCP access, and hardest engineering challenges](https://www.youtube.com/watch?v=yvCRnYpspdc&t=3231)
   - 57:33 - [Stakeholder adoption and closing thoughts](https://www.youtube.com/watch?v=yvCRnYpspdc&t=3453)
 
+### How Reliable Are AI Agents That Query Live Data
+
+- Local page: [https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html](https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html)
+- Original episode: https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html
+- Source file: `content/podcasts/s26/e03.yaml`
+- Guests: [Edoardo Dusi](https://datatalks.club/people/edoardodusi.html)
+- Source topics: No source topics.
+- Topic candidates: career journey developer, journey developer devrel, developer devrel storyblok, devrel storyblok aws, discovering edoardo via, edoardo via chatgpt, via chatgpt lightweight, chatgpt lightweight webmcp, wiring website analytics, website analytics signups
+- Short summary: Edoardo Dusi describes how he checks answers from an AI agent that queries live website analytics. We discuss how to verify answers against source data and build an evaluation set from real questions. We also cover when an agent should ask before taking an action, and when to connect it to tools through REST, a CLI, or MCP.
+- Chapter summary:
+  - 0:13 - [Welcome and introduction to Edoardo Dusi](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=13)
+  - 1:51 - [Career journey from developer to DevRel at Storyblok and AWS](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=111)
+  - 7:21 - [Discovering Edoardo via ChatGPT and lightweight WebMCP](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=441)
+  - 11:36 - [Wiring website analytics to signups at Storyblok](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=696)
+  - 15:54 - [Data-driven product promotion and identifying target personas](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=954)
+  - 21:49 - [Community feedback and running behavioral tests with AI](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=1309)
+  - 26:17 - [Scaling developer reach with cheap experiments and technical stories](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=1577)
+  - 31:03 - [Using AI agents to query and store live analytics data](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=1863)
+  - 36:07 - [Local testing, context injection, and iterative guardrails](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=2167)
+  - 40:33 - [Evaluation datasets and checking agent answers against live data](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=2433)
+  - 45:07 - [MCP vs REST APIs and CLI tools for agent integrations](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=2707)
+  - 51:02 - [Practical guardrails for non-recoverable actions](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=3062)
+  - 57:16 - [Where to find Edoardo and closing thoughts](https://www.youtube.com/watch?v=YzqJqlXTp-E&t=3436)
+
 ## People Index
 
 - [Rahul Jain](https://datatalks.club/people/16rahuljain.html): [https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html](https://datatalks.club/podcast/data-engineering-leadership-and-modern-data-platforms.html)
@@ -5677,7 +5701,7 @@ Use it before opening full podcast source files.
 - [Doug Turnbull](https://datatalks.club/people/dougturnbull.html): No podcast appearances found.
 - [Duygu Altinok](https://datatalks.club/people/duygualtinok.html): No podcast appearances found.
 - [Eddy Zulkifly](https://datatalks.club/people/eddyzulkifly.html): [https://datatalks.club/podcast/finops-for-data-engineers.html](https://datatalks.club/podcast/finops-for-data-engineers.html)
-- [Edoardo Dusi](https://datatalks.club/people/edoardodusi.html): No podcast appearances found.
+- [Edoardo Dusi](https://datatalks.club/people/edoardodusi.html): [https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html](https://datatalks.club/podcast/s26e03-how-reliable-are-ai-agents-that-query-live-data.html)
 - [Elena Samuylova](https://datatalks.club/people/elenasamuylova.html): [https://datatalks.club/podcast/building-mlops-startup.html](https://datatalks.club/podcast/building-mlops-startup.html)
 - [Eleni Stamatelou](https://datatalks.club/people/elenistamatelou.html): [https://datatalks.club/podcast/building-healthcare-machine-learning-systems.html](https://datatalks.club/podcast/building-healthcare-machine-learning-systems.html)
 - [Eleni Tzirita Zacharatou](https://datatalks.club/people/elenitziritazacharatou.html): [https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html](https://datatalks.club/podcast/big-data-analytics-and-postdoc-research.html)

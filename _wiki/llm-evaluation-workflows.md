@@ -265,6 +265,21 @@ such as SQuAD evaluate model capability, not the deployed system.
 Teams therefore need custom datasets that represent user goals, tool
 constraints, and product workflows.
 
+For a live-data agent, build a small set of facts that can be checked against
+the source system or dashboard, then rerun it after prompt or tool changes. For
+a small website or blog, five or ten known answers can be a useful starting set;
+the team still needs to choose the business question those facts answer.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@40:33=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@42:02=>How Reliable Are AI Agents That Query Live Data]]
+
+Verification can be layered by novelty and cost. A supervisor agent can review
+new questions, while deterministic checks or links to the underlying sources
+support cheaper verification; during initial setup, review every query and its
+sources until the harness is reliable.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@43:26=>How Reliable Are AI Agents That Query Live Data]][[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@44:20=>How Reliable Are AI Agents That Query Live Data]]
+
+Cross-source checks should include status and freshness, not only numeric
+values. An apparent 100% direct-traffic result came from an unpublished article,
+so analytics answers need to be checked against CMS publication state and dates
+before they are treated as user behavior.[[cite:s26e03-how-reliable-are-ai-agents-that-query-live-data@54:24=>How Reliable Are AI Agents That Query Live Data]]
+
 Agent testing is close to ordinary
 [[testing]] and
 [[orchestration]]. Teams can mock external tools, assert outputs, and check tool
