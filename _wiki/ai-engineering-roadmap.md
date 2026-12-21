@@ -34,6 +34,10 @@ and RAG in one shipping path. He also adds agents, evaluation, and LLMOps.
 applications need product discovery and context management, not only model calls.
 [[cite:s23e05-inside-ai-engineer-role-tools-skills-and-career-path=>Inside the AI Engineer Role]]
 
+For a guided run through this sequence, from RAG to agents, see
+[AI Engineering Buildcamp (live cohort)](https://aishippinglabs.com/courses/ai-buildcamp)
+at AI Shipping Labs.
+
 ## From Product App To AI System
 
 The first learning step is still product software. Ship a small interface or API
