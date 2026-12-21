@@ -14,7 +14,7 @@
     "events": 221,
     "topics": 61,
     "nodes": 1751,
-    "links": 27824
+    "links": 27702
   },
   "nodes": [
     {
@@ -25,7 +25,7 @@
       "title": "AI Engineering Roadmap",
       "url": "/wiki/ai-engineering-roadmap/",
       "count": 1,
-      "search": "AI Engineering Roadmap A roadmap for learning AI engineering through software foundations, LLM applications, RAG, evaluation, agents, LLMOps, and production ownership.",
+      "search": "AI Engineering Roadmap A free AI engineer roadmap from agentic RAG and vector search through orchestration, evaluation, monitoring, and a capstone project.",
       "keyword": "ai engineering roadmap"
     },
     {
@@ -146,7 +146,7 @@
       "title": "Data Engineer Roadmap",
       "url": "/wiki/data-engineer-roadmap/",
       "count": 1,
-      "search": "Data Engineer Roadmap A practical data engineer roadmap from SQL and Python fundamentals to pipelines, orchestration, DataOps, reviewable work, and interviews.",
+      "search": "Data Engineer Roadmap A free data engineering roadmap from Python and SQL to pipelines, orchestration, lakehouses, dbt, and a peer reviewed final project.",
       "keyword": "data engineer roadmap"
     },
     {
@@ -118428,144 +118428,6 @@
     },
     {
       "source": "wiki:ai-engineering-roadmap",
-      "target": "person:adityagautam",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:atitaarora",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:marianosemelman",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:meryemarik",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:micheallanham",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:nasserqadri",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:pauliusztin",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "person:ruslanshchuchkin",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:building-agentic-ai-engineering-tooling-retrieval-evaluation",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:deploying-llms-in-production-fine-tuning-retrieval-open-source-api",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:from-academia-to-staff-ai-engineer-interviews-and-career-growth",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:from-game-ai-to-modern-ai-agents",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:modern-search-systems-vector-databases-llms-semantic-retrieval",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:practical-llm-engineering-and-rag",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:production-ready-ai-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s23e03-future-of-ai-agents",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s23e04-how-to-become-ai-engineer-after-career-break",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s23e05-inside-ai-engineer-role-tools-skills-and-career-path",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s23e07-understanding-ai-engineer-role",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "podcast:s24e03-from-notebook-to-production-building-end-to-end-ai-systems",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:academic-researcher-to-ai-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:agent-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:agent-engineering",
       "kind": "article-wiki",
       "weight": 5
@@ -118573,26 +118435,8 @@
     {
       "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:agent-ops",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:agent-ops",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-coding-tools",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-engineer-role",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:ai-engineering-roadmap",
@@ -118603,68 +118447,14 @@
     {
       "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:ai-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-engineering",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-engineering-portfolio-projects",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-infrastructure",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:ai-infrastructure",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:ai-red-teaming",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:evaluation",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:evolutionary-algorithms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:game-ai-to-llm-agents",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-deployment",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-evaluation-workflows",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:ai-engineering-roadmap",
@@ -118675,50 +118465,8 @@
     {
       "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:llm-production-patterns",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-production-patterns",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-rag-production-roadmap",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-system-design-interview",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llm-tools",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:llms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:machine-learning-for-software-engineers",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:mlops",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:ai-engineering-roadmap",
@@ -118728,81 +118476,9 @@
     },
     {
       "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:multi-agent-systems",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:nontraditional-paths-to-ai-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:notebook-to-production-ai-systems",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:prompt-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:rag-portfolio-projects",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:rag-vs-fine-tuning",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:responsible-ai-and-governance",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:retrieval-augmented-generation",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:retrieval-augmented-generation",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:search-and-rag-project-checklist",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:security",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:software-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:ai-engineering-roadmap",
-      "target": "wiki:staff-ai-engineer",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:ai-for-finance-decision-support",
@@ -130506,187 +130182,7 @@
     },
     {
       "source": "wiki:data-engineer-roadmap",
-      "target": "person:christopherbergh",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:gloriaquiceno",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:jeffkatz",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:larsalbertsson",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:mehdiouazza",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:nataliekwong",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:rahuljain",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:santonatuli",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "person:slawomirtulski",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:data-engineering-career-path-and-skills",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:data-engineering-leadership-and-modern-data-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:data-engineering-tools-modern-data-stack",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:dataops-automation-and-reliable-data-pipelines",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:dataops-principles-and-scalable-data-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:datatalksclub-scaling-and-free-courses",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:from-devops-to-data-engineering-automation-open-source-volunteering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:from-radio-astronomy-to-machine-learning-and-data-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:get-data-analytics-and-data-engineering-job",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:get-data-engineering-job-prep-and-interview",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:how-to-transition-into-ml-and-data-engineering-from-qa",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:modern-data-pipelines-orchestration-ingestion-modeling",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:remote-data-engineering-work-and-building-iot-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:scaling-data-engineering-teams-self-service-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "podcast:trends-in-modern-data-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:analytics-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:apache-airflow",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:apache-iceberg",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:astroinformatics-scientific-data-pipelines",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:batch-vs-streaming",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:career-transitions-in-data",
+      "target": "wiki:analytics-engineering-roadmap",
       "kind": "article-chip",
       "weight": 1
     },
@@ -130698,27 +130194,9 @@
     },
     {
       "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:cv-screening",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-analyst-to-data-engineer",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
       "target": "wiki:data-analyst-to-data-engineer",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineer-role",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
@@ -130729,68 +130207,20 @@
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:data-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering",
       "kind": "article-wiki",
       "weight": 5
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:data-engineering-certification",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering-certification",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering-manager-role",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering-portfolio-projects",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:data-engineering-portfolio-projects",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-engineering-tools",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-lake",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-pipelines",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
@@ -130801,26 +130231,8 @@
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:data-quality-and-observability",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-quality-and-observability",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-roles",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-scientist-to-data-engineer",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
@@ -130830,87 +130242,15 @@
     },
     {
       "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-warehouse",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:data-warehouse-vs-data-lakehouse",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:dataops",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
       "target": "wiki:dataops",
       "kind": "article-wiki",
       "weight": 5
     },
     {
       "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:delta-lake",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:delta-lake-vs-apache-iceberg",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:devops-to-data-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
       "target": "wiki:devops-to-data-engineering",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:documentation",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:duckdb",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:elt",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:end-to-end-data-pipeline-project",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:etl-vs-elt",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:finops-for-data-engineers",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
@@ -130921,56 +130261,20 @@
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:hire-data-engineers",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:hire-data-engineers",
       "kind": "article-wiki",
       "weight": 5
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:how-to-become-a-data-engineer-with-no-experience",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:how-to-become-a-data-engineer-with-no-experience",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:how-to-build-data-pipelines",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:job-search",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:job-search",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:machine-learning-engineer-roadmap",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:modern-data-engineering-trends",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
@@ -130981,62 +130285,20 @@
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:modern-data-stack",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:modern-data-stack",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:orchestration",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:platform-engineering",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:qa-to-ml-and-data-engineering",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:qa-to-ml-and-data-engineering",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:self-service-data-platforms",
-      "kind": "article-chip",
-      "weight": 1
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:software-engineering",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
       "target": "wiki:teaching",
       "kind": "article-wiki",
       "weight": 5
-    },
-    {
-      "source": "wiki:data-engineer-roadmap",
-      "target": "wiki:volunteer-data-engineering-projects",
-      "kind": "article-chip",
-      "weight": 1
     },
     {
       "source": "wiki:data-engineer-role",
@@ -157291,6 +156553,12 @@
     {
       "source": "wiki:llm-rag-production-roadmap",
       "target": "wiki:ai-engineering-portfolio-projects",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:llm-rag-production-roadmap",
+      "target": "wiki:ai-engineering-roadmap",
       "kind": "article-chip",
       "weight": 1
     },

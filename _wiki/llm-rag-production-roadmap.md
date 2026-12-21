@@ -53,6 +53,8 @@ roadmap into a capstone or portfolio project. For broader shipped-work
 evidence, connect the same milestones to
 [[ai-engineering-portfolio-projects=>AI Engineering Portfolios]].
 
+For a sequence of free lessons and a capstone, follow the [[AI Engineering Roadmap]].
+
 ## Stage 1: Bound The Assistant
 
 Start with the smallest user workflow that can produce useful logs. Define the
