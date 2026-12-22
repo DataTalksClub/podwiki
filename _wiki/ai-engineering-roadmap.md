@@ -24,9 +24,9 @@ Follow the LLM Zoomcamp path from a first retrieval-augmented generation (RAG) a
 
 Set aside a session to check that you can work in Python and Git, run Docker locally, and access an LLM through a provider API key or a local setup. No machine learning background is required.
 
-[LLM Zoomcamp prerequisites](/docs/courses/llm-zoomcamp/prerequisites/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
+[LLM Zoomcamp prerequisites](https://datatalks.club/docs/courses/llm-zoomcamp/prerequisites/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
-[Set up your environment](/docs/courses/llm-zoomcamp/environment-setup/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
+[Set up your environment](https://datatalks.club/docs/courses/llm-zoomcamp/environment-setup/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
 ### AI Hero (optional)
 
@@ -41,7 +41,7 @@ Spend about two weeks learning LLM and RAG fundamentals. Use minsearch for keywo
 
 [LLM Zoomcamp module 1: Agentic RAG](https://github.com/DataTalksClub/llm-zoomcamp/tree/main/01-agentic-rag?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
-[Register for LLM Zoomcamp](/courses/llm-zoomcamp?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer#register)
+[Register for LLM Zoomcamp](https://datatalks.club/courses/llm-zoomcamp?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer#register)
 
 ### Vector search
 
@@ -84,7 +84,7 @@ Spend a few sessions exploring hybrid search with Elasticsearch and reranking wi
 
 Build an end-to-end RAG or agent application on your own knowledge base. Plan on two weeks to build and evaluate retrieval and answers, plus a week for peer review during a live cohort.
 
-[LLM Zoomcamp project guide](/docs/courses/llm-zoomcamp/project/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
+[LLM Zoomcamp project guide](https://datatalks.club/docs/courses/llm-zoomcamp/project/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
 [Optional fitness assistant project example](https://github.com/DataTalksClub/llm-zoomcamp/tree/main/07-project-example?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
@@ -98,7 +98,7 @@ Finished the free path and want live sessions and code review? Cohort 5 starts 2
 
 Full time, live, funded by Bildungsgutschein once approval is in place.
 
-[Explore the Academy](/academy/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer) · [Get the syllabus by email](/academy/ai-engineering/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer#syllabus)
+[Explore the Academy](https://datatalks.club/academy/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer) · [Get the syllabus by email](https://datatalks.club/academy/ai-engineering/?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer#syllabus)
 
 ## Frequently asked questions
 

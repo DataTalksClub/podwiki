@@ -34,9 +34,9 @@ Follow the Data Engineering Zoomcamp path to build and operate an end-to-end dat
 
 Spend a few sessions on the command line, basic Python, SQL (SELECT, JOIN and GROUP BY), and Git. No data engineering experience is required.
 
-[Data Engineering Zoomcamp prerequisites](/docs/courses/data-engineering-zoomcamp/prerequisites/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Data Engineering Zoomcamp prerequisites](https://datatalks.club/docs/courses/data-engineering-zoomcamp/prerequisites/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
-[Set up your environment](/docs/courses/data-engineering-zoomcamp/environment-setup/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Set up your environment](https://datatalks.club/docs/courses/data-engineering-zoomcamp/environment-setup/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
 ### Building data pipelines
 
@@ -88,11 +88,11 @@ Spend about a week packaging a job with Docker, testing a pull request in CI and
 
 Allow two to three weeks for an end-to-end pipeline and dashboard using a dataset you choose. During the cohort, submit your project for peer review.
 
-[Data Engineering Zoomcamp project guide](/docs/courses/data-engineering-zoomcamp/project/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Data Engineering Zoomcamp project guide](https://datatalks.club/docs/courses/data-engineering-zoomcamp/project/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
-[Browse Data Engineering Zoomcamp projects](/courses/projects?course=de-zoomcamp&utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Browse Data Engineering Zoomcamp projects](https://datatalks.club/courses/projects?course=de-zoomcamp&utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
-[Register for Data Engineering Zoomcamp](/courses/de-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering#register)
+[Register for Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering#register)
 
 ## Frequently asked questions
 
@@ -111,10 +111,10 @@ Yes. You can follow the course materials at your own pace or register for the fr
 
 ## Join Data Engineering Zoomcamp
 
-[Register for Data Engineering Zoomcamp](/courses/de-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering#register)
+[Register for Data Engineering Zoomcamp](https://datatalks.club/courses/de-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering#register)
 
-[Get the DataTalks.Club newsletter](/newsletter?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Get the DataTalks.Club newsletter](https://datatalks.club/newsletter?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
 ## After this path
 
-[Machine Learning Zoomcamp](/courses/ml-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering) takes you through building machine learning models. [MLOps Zoomcamp](/courses/mlops-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering) covers deploying and operating them.
+[Machine Learning Zoomcamp](https://datatalks.club/courses/ml-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering) takes you through building machine learning models. [MLOps Zoomcamp](https://datatalks.club/courses/mlops-zoomcamp?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering) covers deploying and operating them.
