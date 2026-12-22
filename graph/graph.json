@@ -14,7 +14,7 @@
     "events": 221,
     "topics": 61,
     "nodes": 1751,
-    "links": 27702
+    "links": 27708
   },
   "nodes": [
     {
@@ -118428,6 +118428,24 @@
     },
     {
       "source": "wiki:ai-engineering-roadmap",
+      "target": "podcast:s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-engineering-roadmap",
+      "target": "podcast:s23e04-how-to-become-ai-engineer-after-career-break",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-engineering-roadmap",
+      "target": "podcast:s25e09-building-ai-evaluations-you-can-actually-trust",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:ai-engineering-roadmap",
       "target": "wiki:agent-engineering",
       "kind": "article-wiki",
       "weight": 5
@@ -130179,6 +130197,24 @@
       "target": "wiki:streaming",
       "kind": "wiki-related",
       "weight": 3
+    },
+    {
+      "source": "wiki:data-engineer-roadmap",
+      "target": "podcast:modern-data-pipelines-orchestration-ingestion-modeling",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:data-engineer-roadmap",
+      "target": "podcast:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for",
+      "kind": "article-chip",
+      "weight": 1
+    },
+    {
+      "source": "wiki:data-engineer-roadmap",
+      "target": "podcast:s25e05-decoding-open-lakehouse",
+      "kind": "article-chip",
+      "weight": 1
     },
     {
       "source": "wiki:data-engineer-roadmap",
