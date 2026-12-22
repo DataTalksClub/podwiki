@@ -37,6 +37,7 @@ If LLMs are new to you, take this free seven-day crash course to build your firs
 ### Agentic RAG
 
 Spend about two weeks learning LLM and RAG fundamentals. Use minsearch for keyword retrieval, build prompts from retrieved context, then add function calls and an agent loop.
+[[cite:s23e01-ai-engineering-skill-stack-agents-llmops-and-how-to-ship-ai-products=>AI Engineering Skill Stack]]
 
 [LLM Zoomcamp module 1: Agentic RAG](https://github.com/DataTalksClub/llm-zoomcamp/tree/main/01-agentic-rag?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
@@ -63,6 +64,7 @@ Set aside a workshop session after orchestration to collect LLM traces with dlt 
 ### Evaluation
 
 Spend about a week comparing offline and online evaluation. Generate ground truth with an LLM, measure retrieval with Hit Rate and MRR, judge answer quality and evaluate agent trajectories.
+[[cite:s25e09-building-ai-evaluations-you-can-actually-trust=>Building AI Evaluations You Can Actually Trust]]
 
 [LLM Zoomcamp module 4: Evaluation](https://github.com/DataTalksClub/llm-zoomcamp/tree/main/04-evaluation?utm_source=ai-engineering-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=ai-engineer)
 
@@ -111,3 +113,4 @@ For example, build a fitness assistant that answers questions from a knowledge b
 ### Can I take LLM Zoomcamp now?
 
 Yes. The free LLM Zoomcamp is available self-paced, and the registration form also lets you express interest in the next live cohort.
+[[cite:s23e04-how-to-become-ai-engineer-after-career-break=>How to Become an AI Engineer After a Career Break]]

@@ -47,6 +47,7 @@ In about two weeks, ingest data with Python and DuckDB, practice joins, aggregat
 ### Workflow orchestration
 
 Spend about a week scheduling a pipeline in Kestra. Define tasks and dependencies, retry safely, backfill a missing month and debug a failed run.
+[[cite:modern-data-pipelines-orchestration-ingestion-modeling=>Modern Data Pipeline Architecture]]
 
 [Data Engineering Zoomcamp module 2: Workflow orchestration](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/02-workflow-orchestration?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
@@ -59,6 +60,7 @@ Branch off after orchestration. Set aside a workshop session to practice streami
 ### Warehouses and lakehouses
 
 Spend about a week comparing warehouses, lakes and lakehouses. Query Parquet, read query plans, examine object storage cost and access, and work with Iceberg tables, snapshots and catalogs.
+[[cite:s25e05-decoding-open-lakehouse=>Decoding the Open Lakehouse]]
 
 [Data Engineering Zoomcamp module 3: Warehouses and lakehouses](https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/03-warehouses-lakehouses?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
@@ -105,6 +107,7 @@ For example, pull a month's taxi trips into DuckDB, schedule the load in Kestra,
 ### Is the roadmap free?
 
 Yes. You can follow the course materials at your own pace or register for the free live cohort. The cohort has shared deadlines and peer review.
+[[cite:s23e06-data-engineer-career-in-2026-roles-specializations-and-what-companies-look-for=>Data Engineer Career in 2026]]
 
 ## Join Data Engineering Zoomcamp
 
