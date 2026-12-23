@@ -109,7 +109,7 @@ title: Podcast Wiki
 {% assign featured_cards = featured_cards | strip %}
 {% if featured_cards != "" %}
 <h2 class="wiki-section-head">Wiki pages</h2>
-<p class="wiki-section-lede">Foundational topic hubs that anchor the rest of the wiki. <a class="wiki-catalog-inline" href="{{ '/wiki/' | relative_url }}">Browse full catalog ({{ c_total }} topics A-Z)</a></p>
+<p class="wiki-section-lede">Foundational topic hubs that anchor the rest of the wiki. <a class="wiki-catalog-inline" href="{{ '/wiki' | relative_url }}">Browse full catalog ({{ c_total }} topics A-Z)</a></p>
 <div class="wiki-grid">
 {{ featured_cards }}
 </div>

@@ -24,8 +24,8 @@ one.
 
 Before you start, it's important to go through the course documentation:
 
-- [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics/)
-- [LLM Zoomcamp](https://datatalks.club/docs/courses/llm-zoomcamp/)
+- [Zoomcamp Logistics](https://datatalks.club/docs/courses/zoomcamp-logistics)
+- [LLM Zoomcamp](https://datatalks.club/docs/courses/llm-zoomcamp)
 
 Places where you can find me:
 

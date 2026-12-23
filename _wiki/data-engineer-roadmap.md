@@ -34,9 +34,9 @@ Follow the Data Engineering Zoomcamp path to build and operate an end-to-end dat
 
 Spend a few sessions on the command line, basic Python, SQL (SELECT, JOIN and GROUP BY), and Git. No data engineering experience is required.
 
-[Data Engineering Zoomcamp prerequisites](https://datatalks.club/docs/courses/data-engineering-zoomcamp/prerequisites/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Data Engineering Zoomcamp prerequisites](https://datatalks.club/docs/courses/data-engineering-zoomcamp/prerequisites?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
-[Set up your environment](https://datatalks.club/docs/courses/data-engineering-zoomcamp/environment-setup/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Set up your environment](https://datatalks.club/docs/courses/data-engineering-zoomcamp/environment-setup?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
 ### Building data pipelines
 
@@ -88,7 +88,7 @@ Spend about a week packaging a job with Docker, testing a pull request in CI and
 
 Allow two to three weeks for an end-to-end pipeline and dashboard using a dataset you choose. During the cohort, submit your project for peer review.
 
-[Data Engineering Zoomcamp project guide](https://datatalks.club/docs/courses/data-engineering-zoomcamp/project/?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
+[Data Engineering Zoomcamp project guide](https://datatalks.club/docs/courses/data-engineering-zoomcamp/project?utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
 [Browse Data Engineering Zoomcamp projects](https://datatalks.club/courses/projects?course=de-zoomcamp&utm_source=data-engineer-roadmap&utm_medium=wiki&utm_campaign=interactive-roadmap&utm_content=data-engineering)
 
