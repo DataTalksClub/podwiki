@@ -431,6 +431,8 @@ Evaluation and validation. Offline, replay held-out data and measure ranking qua
 
 Monitoring, drift and fallbacks. Watch for the two failure modes this design invites: the feedback loop, where the training data only contains reactions to what the system showed, and position bias, where items at the top collect clicks because they're at the top. Exploration slots for new items and logging the position of each shown item are the standard defences. If the ranker fails, the fallback is the stage-one list: popular items for everyone.
 
+Worked designs in this format are the subject of [[cite:machine-learning-system-design-interview=>ML System Design Interviews]].
+
 ## Related Pages
 
 ML system design links requirements to infrastructure and operations while

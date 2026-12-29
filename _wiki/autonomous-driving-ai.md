@@ -212,6 +212,8 @@ Tesla runs the opposite bet: cameras only, no lidar and no radar in the driving 
 
 In China, Pony.ai, WeRide and Baidu's Apollo Go each run fleets of more than 1,000 vehicles. The three markets differ in regulation. The technical split is the same everywhere: fused sensors with a modular stack against camera-first systems that rely on learned models.
 
+The path from computer vision research into production self-driving is traced in [[cite:from-computer-vision-research-to-autonomous-driving-ai=>Autonomous Driving AI]].
+
 ## Related Pages
 
 Neighboring topics:

@@ -213,6 +213,8 @@ Two lessons fall out of the arithmetic. Output tokens dominate the bill on the l
 
 Prompt caching cuts the repeated part of the input. On Claude Sonnet 5.5 a cached read costs $0.10 per million tokens against $2.00 fresh. The saving on the cached share is about 95%.
 
+Prompt caching as a cost lever is covered in [[cite:production-ready-ai-engineering@31:45=>Prompt caching]].
+
 ## Related Pages
 
 Cost, deployment, and prompt-efficiency neighbors:

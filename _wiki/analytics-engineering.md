@@ -399,6 +399,8 @@ The three roles divide the work between raw data and a business decision. Data e
 | Main tools | Pipelines, warehouses, orchestration | SQL, dbt, the warehouse, the BI stack | SQL, BI tools, spreadsheets |
 | Output | Data that is available and usable | Tested models and definitions everyone shares | Decisions and the analysis behind them |
 
+The foundations of the analytics engineer role, its skills and its scope are covered in [[cite:s23e02-foundations-of-analytics-engineer-role-skills-scope-and-modern-practices=>Foundations of the Analytics Engineer Role]].
+
 ## The Workflow: Load, Model, Test, Serve
 
 The daily workflow follows the data. Source data is loaded into the warehouse first. The analytics engineer then models it: staging models clean the raw tables, and marts combine them into business-facing datasets with a clear grain. Tests run on the models, on uniqueness, on accepted values and on relationships between tables, and the definitions are documented where the models live. The tested models then feed the BI layer, semantic interfaces and operational uses.
