@@ -23,7 +23,7 @@ agent frameworks and review workflows beside those pieces.
 Start with the workflow you want to improve. Add only the tools needed to make that workflow reliable.
 Teams actually adopt a mix of managed APIs, self-hosting, integration
 frameworks, and observability. For a snapshot, see the community survey on
-[how professionals use LLM tools and frameworks](https://datatalks.club/blog/how-do-professionals-use-llm-tools-and-frameworks.html).
+[how professionals use LLM tools and frameworks](https://datatalks.club/blog/how-do-professionals-use-llm-tools-and-frameworks.html). The survey post also groups the tools by category, with the adoption share for each one.
 
 Choose the model layer by control, privacy, fine-tuning needs, and hidden API
 changes. Keep latency and cost in the same decision.[[cite:deploying-llms-in-production-fine-tuning-retrieval-open-source-api=>Deploying LLMs in Production]]
