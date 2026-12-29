@@ -409,6 +409,28 @@ are two sides of the same discipline. Teams need shared tools once many systems
 repeat the same needs. Both fail when teams don't align around requirements,
 vocabulary, documentation, and responsibility.
 
+## A Worked Example: Designing a Recommendation System
+
+One concrete problem, worked through in the order of this page: recommendations for a streaming service with 100 million items in the catalogue.
+
+Requirements and constraints. The home screen must answer in about 100 milliseconds. From millions of items, the system narrows to roughly 1,000 candidates per request and shows 50. The business goal is completed plays and return visits, not clicks alone.
+
+Data, labels and features. The labels are implicit: plays, completions, skips and likes. They're abundant and biased, because you only observe reactions to what the system showed. Features come in three families.
+
+- User features: history and a taste embedding.
+- Item features: genre, metadata, popularity and an item embedding.
+- Context: time and device.
+
+Baselines and model choice. Start with best sellers for everyone: one list, no model, then add candidate generation.
+
+A two-tower model embeds users and items separately. Item embeddings are precomputed into an approximate nearest neighbour index. At request time the user embedding retrieves a few hundred candidates. A ranking model scores those candidates with fresh features from the online feature store.
+
+Serving and runtime. The request path does as little as possible: retrieve candidates and fetch features, rank them, then re-rank for diversity and freshness, removing items already watched. Everything heavy, item embeddings, the index and history features, is computed offline in batch.
+
+Evaluation and validation. Offline, replay held-out data and measure ranking quality, for example NDCG and recall at K for the candidate stage. Online, run an A/B test on completed plays and retention, with latency as a guardrail.
+
+Monitoring, drift and fallbacks. Watch for the two failure modes this design invites: the feedback loop, where the training data only contains reactions to what the system showed, and position bias, where items at the top collect clicks because they're at the top. Exploration slots for new items and logging the position of each shown item are the standard defences. If the ranker fails, the fallback is the stage-one list: popular items for everyone.
+
 ## Related Pages
 
 ML system design links requirements to infrastructure and operations while

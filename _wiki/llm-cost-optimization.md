@@ -196,6 +196,23 @@ and data risk as a key trade-off.[[cite:practical-llm-use-cases-and-product-patt
 For enterprise deployment, cost compounds at scale, making model choice and
 optimization a product-level concern rather than only an engineering detail.
 
+## A Worked Example: What One Workload Costs per Provider
+
+Techniques only help once you can price a request. The cost of a request is its input tokens times the input price, plus its output tokens times the output price. Prices are quoted per million tokens. Take one workload and run it through four models: 10,000 requests a month with 4,000 input tokens and 1,000 output tokens in each. That's 40 million input tokens and 10 million output tokens a month.
+
+| Model | Provider | Price per 1M tokens, input / output | Monthly cost for this workload |
+| --- | --- | --- | --- |
+| GPT-6 Luna | OpenAI | $0.10 / $0.50 | $9.00 |
+| DeepSeek V4.1 Flash | DeepSeek | $0.14 / $0.42 | $9.80 |
+| Claude Sonnet 5.5 | Anthropic | $2.00 / $10.00 | $180.00 |
+| Claude Opus 5.5 | Anthropic | $4.00 / $20.00 | $360.00 |
+
+Prices checked on 29 December 2026 against a published gateway pricing comparison that ran the same workload.
+
+Two lessons fall out of the arithmetic. Output tokens dominate the bill on the larger models, because output costs five times the input price there. And the model choice moves the total by a factor of 40 on identical work. That's why routing and caching come before everything else on this page.
+
+Prompt caching cuts the repeated part of the input. On Claude Sonnet 5.5 a cached read costs $0.10 per million tokens against $2.00 fresh. The saving on the cached share is about 95%.
+
 ## Related Pages
 
 Cost, deployment, and prompt-efficiency neighbors:

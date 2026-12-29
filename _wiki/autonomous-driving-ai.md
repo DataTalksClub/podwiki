@@ -202,6 +202,16 @@ The autonomous driving domain forces engineers to work across data, models, and
 hardware. It also exposes them to deployment and validation. Engineers can
 transfer that breadth to other AI engineering roles.
 
+## Deployment in Late 2026
+
+The stack on this page is no longer a research programme. Driverless services take paying passengers every day, and the operators split along the sensor line this page describes.
+
+Waymo is the largest deployment. Public reporting in late 2026 puts it at more than 500,000 paid rides a week across 14 US markets, with a fleet above 4,000 vehicles. Its sixth-generation Driver uses 13 cameras, 4 lidars and 6 radars, the full sensor mix from the perception sections of this page.
+
+Tesla runs the opposite bet: cameras only, no lidar and no radar in the driving stack. Its unsupervised service stays inside its own robotaxi zones, with unsupervised driving for customer cars targeted at 2027.
+
+In China, Pony.ai, WeRide and Baidu's Apollo Go each run fleets of more than 1,000 vehicles. The three markets differ in regulation. The technical split is the same everywhere: fused sensors with a modular stack against camera-first systems that rely on learned models.
+
 ## Related Pages
 
 Neighboring topics:
