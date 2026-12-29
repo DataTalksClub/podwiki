@@ -389,6 +389,26 @@ stakeholder request becomes repeated team work. Documentation does the same.
 [[Data Teams]] covers the broader org model. [[Team Building]] covers hiring
 order, adoption rituals, and management practice.
 
+## Analytics Engineer vs Data Engineer vs Data Analyst
+
+The three roles divide the work between raw data and a business decision. Data engineers make data available. Analytics engineers turn it into reusable, tested models and shared metric definitions. Data analysts use those models to answer business questions.
+
+|  | Data engineer | Analytics engineer | Data analyst |
+| --- | --- | --- | --- |
+| Owns | Ingestion, orchestration, raw storage, platform reliability | The modeled analytical layer, metric definitions, data tests | Reports, dashboards, answers to business questions |
+| Main tools | Pipelines, warehouses, orchestration | SQL, dbt, the warehouse, the BI stack | SQL, BI tools, spreadsheets |
+| Output | Data that is available and usable | Tested models and definitions everyone shares | Decisions and the analysis behind them |
+
+## The Workflow: Load, Model, Test, Serve
+
+The daily workflow follows the data. Source data is loaded into the warehouse first. The analytics engineer then models it: staging models clean the raw tables, and marts combine them into business-facing datasets with a clear grain. Tests run on the models, on uniqueness, on accepted values and on relationships between tables, and the definitions are documented where the models live. The tested models then feed the BI layer, semantic interfaces and operational uses.
+
+That loop removes the bottleneck the role exists for. Without it, every analyst rebuilds the same joins and reconciles dashboards that disagree.
+
+## Hiring an Analytics Engineer: The Signs
+
+The Spotify-origin story on this page names the first sign: analysts spend too much time cleaning and quality-checking data before they can analyse it. Two more signs come from the same bottleneck. Dashboards built by different people give different numbers for the same metric, because the definition lives in each dashboard instead of in one model. And data engineers spend their time on one-off business questions instead of the platform. A team with those three problems has the work of an analytics engineer, whether or not it has the title.
+
 ## Related Pages
 
 Analytics engineering connects role transitions, modeling tools, quality
