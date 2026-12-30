@@ -76,7 +76,7 @@ analytics-engineering-roadmap:
   modified: "2026-12-18"
 analytics-engineering:
   published: "2026-06-29"
-  modified: "2026-08-30"
+  modified: "2026-12-29"
 annotation-quality-workflows:
   published: "2026-07-01"
   modified: "2026-12-18"
@@ -94,7 +94,7 @@ astroinformatics-scientific-data-pipelines:
   modified: "2026-12-18"
 autonomous-driving-ai:
   published: "2026-07-02"
-  modified: "2026-12-18"
+  modified: "2026-12-29"
 batch-vs-streaming:
   published: "2026-06-29"
   modified: "2026-08-03"
@@ -502,7 +502,7 @@ learning-in-public-ai-career-switch:
   modified: "2026-12-18"
 llm-cost-optimization:
   published: "2026-07-01"
-  modified: "2026-12-18"
+  modified: "2026-12-29"
 llm-deployment:
   published: "2026-07-01"
   modified: "2026-08-03"
@@ -520,7 +520,7 @@ llm-system-design-interview:
   modified: "2026-08-03"
 llm-tools:
   published: "2026-06-29"
-  modified: "2026-12-18"
+  modified: "2026-12-29"
 llmops:
   published: "2026-07-01"
   modified: "2026-12-18"
@@ -562,7 +562,7 @@ machine-learning-system-design-interview:
   modified: "2026-08-03"
 machine-learning-system-design:
   published: "2026-06-29"
-  modified: "2026-08-30"
+  modified: "2026-12-29"
 machine-learning-tools:
   published: "2026-06-29"
   modified: "2026-12-18"
